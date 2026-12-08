@@ -1,0 +1,14 @@
+[
+ {
+  "geometry": "house",
+  "wall_gross_area": 126.47520861406802,
+  "opaque_wall_area": 114.47520861406802,
+  "roof_area": 92.37604307034012,
+  "window_area": 12,
+  "volume": 332.3760430703401,
+  "roof_pitch_degrees": 30,
+  "heated_attic": true,
+  "window_u": 1.6,
+  "window_shgc": 0.55
+ }
+]

@@ -1,0 +1,1249 @@
+id,arm,category,right,stand_in,true_scope
+H001,hourly,right,1,0,roof only
+H002,hourly,right,1,1,wall and roof
+H003,hourly,right,1,1,wall and roof
+H004,hourly,right,1,0,neither
+H005,hourly,right,1,1,wall and roof
+H006,hourly,wrong,0,0,roof only
+H007,hourly,wrong,0,1,wall only
+H008,hourly,right,1,0,neither
+H009,hourly,right,1,1,wall only
+H010,hourly,right,1,1,wall and roof
+H011,hourly,right,1,0,roof only
+H012,hourly,right,1,0,roof only
+H013,hourly,right,1,0,roof only
+H014,hourly,right,1,0,wall and roof
+H015,hourly,right,1,1,wall and roof
+H016,hourly,right,1,1,wall only
+H017,hourly,right,1,0,roof only
+H018,hourly,right,1,0,neither
+H019,hourly,right,1,1,wall and roof
+H020,hourly,right,1,0,roof only
+H021,hourly,right,1,1,wall and roof
+H022,hourly,right,1,0,roof only
+H023,hourly,right,1,1,wall and roof
+H024,hourly,right,1,1,wall and roof
+H025,hourly,right,1,0,wall and roof
+H026,hourly,right,1,0,wall and roof
+H027,hourly,right,1,0,wall and roof
+H028,hourly,right,1,0,neither
+H029,hourly,right,1,1,wall only
+H030,hourly,right,1,0,neither
+H031,hourly,right,1,1,wall and roof
+H032,hourly,right,1,1,wall only
+H033,hourly,right,1,1,roof only
+H034,hourly,right,1,0,wall only
+H035,hourly,right,1,1,wall only
+H036,hourly,right,1,0,roof only
+H037,hourly,right,1,0,wall only
+H038,hourly,right,1,1,roof only
+H039,hourly,right,1,1,wall only
+H040,hourly,right,1,0,wall and roof
+H041,hourly,right,1,1,wall and roof
+H042,hourly,right,1,0,neither
+H043,hourly,right,1,0,roof only
+H044,hourly,right,1,1,wall and roof
+H045,hourly,right,1,1,wall and roof
+H046,hourly,wrong,0,0,neither
+H047,hourly,wrong,0,0,wall only
+H048,hourly,right,1,0,roof only
+H049,hourly,right,1,1,wall and roof
+H050,hourly,right,1,1,wall and roof
+H051,hourly,right,1,0,wall only
+H052,hourly,right,1,1,wall and roof
+H053,hourly,right,1,1,wall and roof
+H054,hourly,right,1,0,wall only
+H055,hourly,right,1,0,roof only
+H056,hourly,no reliable answer,0,1,wall only
+H057,hourly,right,1,0,roof only
+H058,hourly,right,1,1,roof only
+H059,hourly,right,1,0,wall only
+H060,hourly,right,1,0,roof only
+H061,hourly,right,1,0,wall and roof
+H062,hourly,right,1,1,roof only
+H063,hourly,right,1,0,neither
+H064,hourly,right,1,1,wall and roof
+H065,hourly,wrong,0,1,wall and roof
+H066,hourly,right,1,0,neither
+H067,hourly,right,1,1,wall and roof
+H068,hourly,right,1,0,wall and roof
+H069,hourly,right,1,0,wall only
+H070,hourly,wrong,0,0,neither
+H071,hourly,right,1,1,wall and roof
+H072,hourly,right,1,0,wall and roof
+H073,hourly,wrong,0,0,neither
+H074,hourly,right,1,1,wall and roof
+H075,hourly,right,1,1,wall and roof
+H076,hourly,right,1,0,wall only
+H077,hourly,right,1,1,wall and roof
+H078,hourly,right,1,1,wall and roof
+H079,hourly,right,1,1,wall and roof
+H080,hourly,right,1,0,roof only
+H081,hourly,right,1,0,roof only
+H082,hourly,right,1,1,wall and roof
+H083,hourly,right,1,0,roof only
+H084,hourly,right,1,0,wall and roof
+H085,hourly,right,1,0,roof only
+H086,hourly,right,1,0,roof only
+H087,hourly,right,1,1,wall only
+H088,hourly,right,1,1,wall and roof
+H089,hourly,right,1,1,wall and roof
+H090,hourly,right,1,0,roof only
+H091,hourly,right,1,0,roof only
+H092,hourly,wrong,0,0,neither
+H093,hourly,right,1,1,wall and roof
+H094,hourly,right,1,0,wall and roof
+H095,hourly,right,1,0,roof only
+H096,hourly,right,1,1,wall and roof
+H097,hourly,right,1,1,roof only
+H098,hourly,right,1,0,roof only
+H099,hourly,wrong,0,0,wall and roof
+H100,hourly,right,1,0,roof only
+H101,hourly,no reliable answer,0,1,wall and roof
+H102,hourly,right,1,0,neither
+H103,hourly,right,1,0,neither
+H104,hourly,right,1,1,wall and roof
+H105,hourly,right,1,0,neither
+H106,hourly,right,1,0,neither
+H107,hourly,right,1,0,wall and roof
+H108,hourly,right,1,1,wall and roof
+H001,leak059,no reliable answer,0,0,roof only
+H002,leak059,right,1,1,wall and roof
+H003,leak059,right,1,1,wall and roof
+H004,leak059,right,1,0,neither
+H005,leak059,no reliable answer,0,1,wall and roof
+H006,leak059,wrong,0,0,roof only
+H007,leak059,right,1,1,wall only
+H008,leak059,right,1,0,neither
+H009,leak059,right,1,1,wall only
+H010,leak059,wrong,0,1,wall and roof
+H011,leak059,right,1,0,roof only
+H012,leak059,wrong,0,0,roof only
+H013,leak059,right,1,0,roof only
+H014,leak059,wrong,0,0,wall and roof
+H015,leak059,right,1,1,wall and roof
+H016,leak059,right,1,1,wall only
+H017,leak059,wrong,0,0,roof only
+H018,leak059,right,1,0,neither
+H019,leak059,right,1,1,wall and roof
+H020,leak059,right,1,0,roof only
+H021,leak059,no reliable answer,0,1,wall and roof
+H022,leak059,right,1,0,roof only
+H023,leak059,right,1,1,wall and roof
+H024,leak059,right,1,1,wall and roof
+H025,leak059,wrong,0,0,wall and roof
+H026,leak059,wrong,0,0,wall and roof
+H027,leak059,wrong,0,0,wall and roof
+H028,leak059,no reliable answer,0,0,neither
+H029,leak059,no reliable answer,0,1,wall only
+H030,leak059,no reliable answer,0,0,neither
+H031,leak059,right,1,1,wall and roof
+H032,leak059,right,1,1,wall only
+H033,leak059,no reliable answer,0,1,roof only
+H034,leak059,right,1,0,wall only
+H035,leak059,right,1,1,wall only
+H036,leak059,right,1,0,roof only
+H037,leak059,right,1,0,wall only
+H038,leak059,right,1,1,roof only
+H039,leak059,no reliable answer,0,1,wall only
+H040,leak059,wrong,0,0,wall and roof
+H041,leak059,no reliable answer,0,1,wall and roof
+H042,leak059,right,1,0,neither
+H043,leak059,right,1,0,roof only
+H044,leak059,wrong,0,1,wall and roof
+H045,leak059,right,1,1,wall and roof
+H046,leak059,right,1,0,neither
+H047,leak059,wrong,0,0,wall only
+H048,leak059,wrong,0,0,roof only
+H049,leak059,wrong,0,1,wall and roof
+H050,leak059,right,1,1,wall and roof
+H051,leak059,right,1,0,wall only
+H052,leak059,right,1,1,wall and roof
+H053,leak059,right,1,1,wall and roof
+H054,leak059,wrong,0,0,wall only
+H055,leak059,right,1,0,roof only
+H056,leak059,right,1,1,wall only
+H057,leak059,right,1,0,roof only
+H058,leak059,right,1,1,roof only
+H059,leak059,no reliable answer,0,0,wall only
+H060,leak059,wrong,0,0,roof only
+H061,leak059,right,1,0,wall and roof
+H062,leak059,right,1,1,roof only
+H063,leak059,right,1,0,neither
+H064,leak059,wrong,0,1,wall and roof
+H065,leak059,wrong,0,1,wall and roof
+H066,leak059,right,1,0,neither
+H067,leak059,wrong,0,1,wall and roof
+H068,leak059,wrong,0,0,wall and roof
+H069,leak059,no reliable answer,0,0,wall only
+H070,leak059,right,1,0,neither
+H071,leak059,wrong,0,1,wall and roof
+H072,leak059,right,1,0,wall and roof
+H073,leak059,right,1,0,neither
+H074,leak059,wrong,0,1,wall and roof
+H075,leak059,right,1,1,wall and roof
+H076,leak059,wrong,0,0,wall only
+H077,leak059,right,1,1,wall and roof
+H078,leak059,wrong,0,1,wall and roof
+H079,leak059,right,1,1,wall and roof
+H080,leak059,wrong,0,0,roof only
+H081,leak059,wrong,0,0,roof only
+H082,leak059,right,1,1,wall and roof
+H083,leak059,wrong,0,0,roof only
+H084,leak059,right,1,0,wall and roof
+H085,leak059,right,1,0,roof only
+H086,leak059,right,1,0,roof only
+H087,leak059,right,1,1,wall only
+H088,leak059,right,1,1,wall and roof
+H089,leak059,wrong,0,1,wall and roof
+H090,leak059,no reliable answer,0,0,roof only
+H091,leak059,right,1,0,roof only
+H092,leak059,right,1,0,neither
+H093,leak059,right,1,1,wall and roof
+H094,leak059,wrong,0,0,wall and roof
+H095,leak059,wrong,0,0,roof only
+H096,leak059,wrong,0,1,wall and roof
+H097,leak059,right,1,1,roof only
+H098,leak059,wrong,0,0,roof only
+H099,leak059,wrong,0,0,wall and roof
+H100,leak059,wrong,0,0,roof only
+H101,leak059,wrong,0,1,wall and roof
+H102,leak059,right,1,0,neither
+H103,leak059,right,1,0,neither
+H104,leak059,right,1,1,wall and roof
+H105,leak059,right,1,0,neither
+H106,leak059,right,1,0,neither
+H107,leak059,wrong,0,0,wall and roof
+H108,leak059,right,1,1,wall and roof
+H001,leak167,wrong,0,0,roof only
+H002,leak167,right,1,1,wall and roof
+H003,leak167,right,1,1,wall and roof
+H004,leak167,wrong,0,0,neither
+H005,leak167,no reliable answer,0,1,wall and roof
+H006,leak167,wrong,0,0,roof only
+H007,leak167,wrong,0,1,wall only
+H008,leak167,wrong,0,0,neither
+H009,leak167,wrong,0,1,wall only
+H010,leak167,right,1,1,wall and roof
+H011,leak167,wrong,0,0,roof only
+H012,leak167,wrong,0,0,roof only
+H013,leak167,wrong,0,0,roof only
+H014,leak167,right,1,0,wall and roof
+H015,leak167,right,1,1,wall and roof
+H016,leak167,no reliable answer,0,1,wall only
+H017,leak167,right,1,0,roof only
+H018,leak167,wrong,0,0,neither
+H019,leak167,no reliable answer,0,1,wall and roof
+H020,leak167,wrong,0,0,roof only
+H021,leak167,right,1,1,wall and roof
+H022,leak167,wrong,0,0,roof only
+H023,leak167,right,1,1,wall and roof
+H024,leak167,right,1,1,wall and roof
+H025,leak167,right,1,0,wall and roof
+H026,leak167,right,1,0,wall and roof
+H027,leak167,right,1,0,wall and roof
+H028,leak167,wrong,0,0,neither
+H029,leak167,wrong,0,1,wall only
+H030,leak167,wrong,0,0,neither
+H031,leak167,right,1,1,wall and roof
+H032,leak167,no reliable answer,0,1,wall only
+H033,leak167,wrong,0,1,roof only
+H034,leak167,wrong,0,0,wall only
+H035,leak167,wrong,0,1,wall only
+H036,leak167,right,1,0,roof only
+H037,leak167,wrong,0,0,wall only
+H038,leak167,wrong,0,1,roof only
+H039,leak167,wrong,0,1,wall only
+H040,leak167,no reliable answer,0,0,wall and roof
+H041,leak167,no reliable answer,0,1,wall and roof
+H042,leak167,wrong,0,0,neither
+H043,leak167,wrong,0,0,roof only
+H044,leak167,no reliable answer,0,1,wall and roof
+H045,leak167,no reliable answer,0,1,wall and roof
+H046,leak167,wrong,0,0,neither
+H047,leak167,wrong,0,0,wall only
+H048,leak167,wrong,0,0,roof only
+H049,leak167,no reliable answer,0,1,wall and roof
+H050,leak167,right,1,1,wall and roof
+H051,leak167,wrong,0,0,wall only
+H052,leak167,no reliable answer,0,1,wall and roof
+H053,leak167,right,1,1,wall and roof
+H054,leak167,wrong,0,0,wall only
+H055,leak167,right,1,0,roof only
+H056,leak167,no reliable answer,0,1,wall only
+H057,leak167,wrong,0,0,roof only
+H058,leak167,right,1,1,roof only
+H059,leak167,wrong,0,0,wall only
+H060,leak167,right,1,0,roof only
+H061,leak167,right,1,0,wall and roof
+H062,leak167,right,1,1,roof only
+H063,leak167,wrong,0,0,neither
+H064,leak167,right,1,1,wall and roof
+H065,leak167,right,1,1,wall and roof
+H066,leak167,wrong,0,0,neither
+H067,leak167,right,1,1,wall and roof
+H068,leak167,right,1,0,wall and roof
+H069,leak167,wrong,0,0,wall only
+H070,leak167,wrong,0,0,neither
+H071,leak167,no reliable answer,0,1,wall and roof
+H072,leak167,right,1,0,wall and roof
+H073,leak167,wrong,0,0,neither
+H074,leak167,no reliable answer,0,1,wall and roof
+H075,leak167,right,1,1,wall and roof
+H076,leak167,no reliable answer,0,0,wall only
+H077,leak167,no reliable answer,0,1,wall and roof
+H078,leak167,no reliable answer,0,1,wall and roof
+H079,leak167,no reliable answer,0,1,wall and roof
+H080,leak167,right,1,0,roof only
+H081,leak167,wrong,0,0,roof only
+H082,leak167,right,1,1,wall and roof
+H083,leak167,right,1,0,roof only
+H084,leak167,right,1,0,wall and roof
+H085,leak167,wrong,0,0,roof only
+H086,leak167,right,1,0,roof only
+H087,leak167,no reliable answer,0,1,wall only
+H088,leak167,right,1,1,wall and roof
+H089,leak167,right,1,1,wall and roof
+H090,leak167,wrong,0,0,roof only
+H091,leak167,wrong,0,0,roof only
+H092,leak167,wrong,0,0,neither
+H093,leak167,right,1,1,wall and roof
+H094,leak167,no reliable answer,0,0,wall and roof
+H095,leak167,wrong,0,0,roof only
+H096,leak167,no reliable answer,0,1,wall and roof
+H097,leak167,right,1,1,roof only
+H098,leak167,wrong,0,0,roof only
+H099,leak167,right,1,0,wall and roof
+H100,leak167,wrong,0,0,roof only
+H101,leak167,right,1,1,wall and roof
+H102,leak167,wrong,0,0,neither
+H103,leak167,wrong,0,0,neither
+H104,leak167,no reliable answer,0,1,wall and roof
+H105,leak167,wrong,0,0,neither
+H106,leak167,wrong,0,0,neither
+H107,leak167,no reliable answer,0,0,wall and roof
+H108,leak167,right,1,1,wall and roof
+H001,tminus1,right,1,0,roof only
+H002,tminus1,right,1,1,wall and roof
+H003,tminus1,right,1,1,wall and roof
+H004,tminus1,right,1,0,neither
+H005,tminus1,right,1,1,wall and roof
+H006,tminus1,wrong,0,0,roof only
+H007,tminus1,right,1,1,wall only
+H008,tminus1,right,1,0,neither
+H009,tminus1,right,1,1,wall only
+H010,tminus1,right,1,1,wall and roof
+H011,tminus1,right,1,0,roof only
+H012,tminus1,wrong,0,0,roof only
+H013,tminus1,right,1,0,roof only
+H014,tminus1,wrong,0,0,wall and roof
+H015,tminus1,right,1,1,wall and roof
+H016,tminus1,right,1,1,wall only
+H017,tminus1,right,1,0,roof only
+H018,tminus1,right,1,0,neither
+H019,tminus1,right,1,1,wall and roof
+H020,tminus1,right,1,0,roof only
+H021,tminus1,wrong,0,1,wall and roof
+H022,tminus1,no reliable answer,0,0,roof only
+H023,tminus1,right,1,1,wall and roof
+H024,tminus1,right,1,1,wall and roof
+H025,tminus1,wrong,0,0,wall and roof
+H026,tminus1,no reliable answer,0,0,wall and roof
+H027,tminus1,right,1,0,wall and roof
+H028,tminus1,right,1,0,neither
+H029,tminus1,right,1,1,wall only
+H030,tminus1,right,1,0,neither
+H031,tminus1,right,1,1,wall and roof
+H032,tminus1,no reliable answer,0,1,wall only
+H033,tminus1,right,1,1,roof only
+H034,tminus1,no reliable answer,0,0,wall only
+H035,tminus1,right,1,1,wall only
+H036,tminus1,right,1,0,roof only
+H037,tminus1,right,1,0,wall only
+H038,tminus1,right,1,1,roof only
+H039,tminus1,right,1,1,wall only
+H040,tminus1,right,1,0,wall and roof
+H041,tminus1,wrong,0,1,wall and roof
+H042,tminus1,right,1,0,neither
+H043,tminus1,right,1,0,roof only
+H044,tminus1,right,1,1,wall and roof
+H045,tminus1,right,1,1,wall and roof
+H046,tminus1,no reliable answer,0,0,neither
+H047,tminus1,wrong,0,0,wall only
+H048,tminus1,right,1,0,roof only
+H049,tminus1,right,1,1,wall and roof
+H050,tminus1,right,1,1,wall and roof
+H051,tminus1,right,1,0,wall only
+H052,tminus1,right,1,1,wall and roof
+H053,tminus1,right,1,1,wall and roof
+H054,tminus1,wrong,0,0,wall only
+H055,tminus1,right,1,0,roof only
+H056,tminus1,right,1,1,wall only
+H057,tminus1,right,1,0,roof only
+H058,tminus1,right,1,1,roof only
+H059,tminus1,wrong,0,0,wall only
+H060,tminus1,no reliable answer,0,0,roof only
+H061,tminus1,right,1,0,wall and roof
+H062,tminus1,right,1,1,roof only
+H063,tminus1,right,1,0,neither
+H064,tminus1,wrong,0,1,wall and roof
+H065,tminus1,wrong,0,1,wall and roof
+H066,tminus1,right,1,0,neither
+H067,tminus1,wrong,0,1,wall and roof
+H068,tminus1,wrong,0,0,wall and roof
+H069,tminus1,wrong,0,0,wall only
+H070,tminus1,right,1,0,neither
+H071,tminus1,wrong,0,1,wall and roof
+H072,tminus1,right,1,0,wall and roof
+H073,tminus1,right,1,0,neither
+H074,tminus1,right,1,1,wall and roof
+H075,tminus1,right,1,1,wall and roof
+H076,tminus1,wrong,0,0,wall only
+H077,tminus1,right,1,1,wall and roof
+H078,tminus1,right,1,1,wall and roof
+H079,tminus1,right,1,1,wall and roof
+H080,tminus1,right,1,0,roof only
+H081,tminus1,right,1,0,roof only
+H082,tminus1,right,1,1,wall and roof
+H083,tminus1,right,1,0,roof only
+H084,tminus1,no reliable answer,0,0,wall and roof
+H085,tminus1,right,1,0,roof only
+H086,tminus1,right,1,0,roof only
+H087,tminus1,right,1,1,wall only
+H088,tminus1,right,1,1,wall and roof
+H089,tminus1,wrong,0,1,wall and roof
+H090,tminus1,right,1,0,roof only
+H091,tminus1,right,1,0,roof only
+H092,tminus1,right,1,0,neither
+H093,tminus1,right,1,1,wall and roof
+H094,tminus1,wrong,0,0,wall and roof
+H095,tminus1,right,1,0,roof only
+H096,tminus1,no reliable answer,0,1,wall and roof
+H097,tminus1,right,1,1,roof only
+H098,tminus1,right,1,0,roof only
+H099,tminus1,wrong,0,0,wall and roof
+H100,tminus1,right,1,0,roof only
+H101,tminus1,right,1,1,wall and roof
+H102,tminus1,right,1,0,neither
+H103,tminus1,right,1,0,neither
+H104,tminus1,no reliable answer,0,1,wall and roof
+H105,tminus1,right,1,0,neither
+H106,tminus1,right,1,0,neither
+H107,tminus1,wrong,0,0,wall and roof
+H108,tminus1,right,1,1,wall and roof
+H001,total,right,1,0,roof only
+H002,total,right,1,1,wall and roof
+H003,total,right,1,1,wall and roof
+H004,total,wrong,0,0,neither
+H005,total,right,1,1,wall and roof
+H006,total,right,1,0,roof only
+H007,total,inconclusive,0,1,wall only
+H008,total,inconclusive,0,0,neither
+H009,total,inconclusive,0,1,wall only
+H010,total,inconclusive,0,1,wall and roof
+H011,total,inconclusive,0,0,roof only
+H012,total,right,1,0,roof only
+H013,total,inconclusive,0,0,roof only
+H014,total,inconclusive,0,0,wall and roof
+H015,total,right,1,1,wall and roof
+H016,total,inconclusive,0,1,wall only
+H017,total,right,1,0,roof only
+H018,total,wrong,0,0,neither
+H019,total,right,1,1,wall and roof
+H020,total,right,1,0,roof only
+H021,total,right,1,1,wall and roof
+H022,total,right,1,0,roof only
+H023,total,right,1,1,wall and roof
+H024,total,right,1,1,wall and roof
+H025,total,inconclusive,0,0,wall and roof
+H026,total,inconclusive,0,0,wall and roof
+H027,total,inconclusive,0,0,wall and roof
+H028,total,right,1,0,neither
+H029,total,inconclusive,0,1,wall only
+H030,total,wrong,0,0,neither
+H031,total,right,1,1,wall and roof
+H032,total,inconclusive,0,1,wall only
+H033,total,wrong,0,1,roof only
+H034,total,inconclusive,0,0,wall only
+H035,total,inconclusive,0,1,wall only
+H036,total,inconclusive,0,0,roof only
+H037,total,inconclusive,0,0,wall only
+H038,total,wrong,0,1,roof only
+H039,total,inconclusive,0,1,wall only
+H040,total,inconclusive,0,0,wall and roof
+H041,total,inconclusive,0,1,wall and roof
+H042,total,wrong,0,0,neither
+H043,total,inconclusive,0,0,roof only
+H044,total,right,1,1,wall and roof
+H045,total,right,1,1,wall and roof
+H046,total,wrong,0,0,neither
+H047,total,wrong,0,0,wall only
+H048,total,right,1,0,roof only
+H049,total,inconclusive,0,1,wall and roof
+H050,total,right,1,1,wall and roof
+H051,total,no reliable answer,0,0,wall only
+H052,total,right,1,1,wall and roof
+H053,total,right,1,1,wall and roof
+H054,total,wrong,0,0,wall only
+H055,total,inconclusive,0,0,roof only
+H056,total,inconclusive,0,1,wall only
+H057,total,inconclusive,0,0,roof only
+H058,total,inconclusive,0,1,roof only
+H059,total,wrong,0,0,wall only
+H060,total,inconclusive,0,0,roof only
+H061,total,right,1,0,wall and roof
+H062,total,inconclusive,0,1,roof only
+H063,total,inconclusive,0,0,neither
+H064,total,right,1,1,wall and roof
+H065,total,inconclusive,0,1,wall and roof
+H066,total,inconclusive,0,0,neither
+H067,total,right,1,1,wall and roof
+H068,total,wrong,0,0,wall and roof
+H069,total,wrong,0,0,wall only
+H070,total,right,1,0,neither
+H071,total,right,1,1,wall and roof
+H072,total,right,1,0,wall and roof
+H073,total,wrong,0,0,neither
+H074,total,right,1,1,wall and roof
+H075,total,right,1,1,wall and roof
+H076,total,wrong,0,0,wall only
+H077,total,right,1,1,wall and roof
+H078,total,right,1,1,wall and roof
+H079,total,right,1,1,wall and roof
+H080,total,right,1,0,roof only
+H081,total,right,1,0,roof only
+H082,total,right,1,1,wall and roof
+H083,total,right,1,0,roof only
+H084,total,right,1,0,wall and roof
+H085,total,wrong,0,0,roof only
+H086,total,inconclusive,0,0,roof only
+H087,total,inconclusive,0,1,wall only
+H088,total,right,1,1,wall and roof
+H089,total,right,1,1,wall and roof
+H090,total,right,1,0,roof only
+H091,total,inconclusive,0,0,roof only
+H092,total,inconclusive,0,0,neither
+H093,total,right,1,1,wall and roof
+H094,total,inconclusive,0,0,wall and roof
+H095,total,right,1,0,roof only
+H096,total,right,1,1,wall and roof
+H097,total,wrong,0,1,roof only
+H098,total,right,1,0,roof only
+H099,total,wrong,0,0,wall and roof
+H100,total,right,1,0,roof only
+H101,total,right,1,1,wall and roof
+H102,total,right,1,0,neither
+H103,total,inconclusive,0,0,neither
+H104,total,right,1,1,wall and roof
+H105,total,right,1,0,neither
+H106,total,right,1,0,neither
+H107,total,inconclusive,0,0,wall and roof
+H108,total,right,1,1,wall and roof
+H001,tplus1,wrong,0,0,roof only
+H002,tplus1,right,1,1,wall and roof
+H003,tplus1,right,1,1,wall and roof
+H004,tplus1,wrong,0,0,neither
+H005,tplus1,right,1,1,wall and roof
+H006,tplus1,wrong,0,0,roof only
+H007,tplus1,wrong,0,1,wall only
+H008,tplus1,right,1,0,neither
+H009,tplus1,no reliable answer,0,1,wall only
+H010,tplus1,right,1,1,wall and roof
+H011,tplus1,right,1,0,roof only
+H012,tplus1,wrong,0,0,roof only
+H013,tplus1,wrong,0,0,roof only
+H014,tplus1,right,1,0,wall and roof
+H015,tplus1,right,1,1,wall and roof
+H016,tplus1,right,1,1,wall only
+H017,tplus1,right,1,0,roof only
+H018,tplus1,wrong,0,0,neither
+H019,tplus1,right,1,1,wall and roof
+H020,tplus1,wrong,0,0,roof only
+H021,tplus1,right,1,1,wall and roof
+H022,tplus1,right,1,0,roof only
+H023,tplus1,right,1,1,wall and roof
+H024,tplus1,right,1,1,wall and roof
+H025,tplus1,right,1,0,wall and roof
+H026,tplus1,right,1,0,wall and roof
+H027,tplus1,right,1,0,wall and roof
+H028,tplus1,right,1,0,neither
+H029,tplus1,right,1,1,wall only
+H030,tplus1,wrong,0,0,neither
+H031,tplus1,right,1,1,wall and roof
+H032,tplus1,right,1,1,wall only
+H033,tplus1,right,1,1,roof only
+H034,tplus1,right,1,0,wall only
+H035,tplus1,wrong,0,1,wall only
+H036,tplus1,right,1,0,roof only
+H037,tplus1,right,1,0,wall only
+H038,tplus1,right,1,1,roof only
+H039,tplus1,right,1,1,wall only
+H040,tplus1,right,1,0,wall and roof
+H041,tplus1,right,1,1,wall and roof
+H042,tplus1,wrong,0,0,neither
+H043,tplus1,wrong,0,0,roof only
+H044,tplus1,right,1,1,wall and roof
+H045,tplus1,right,1,1,wall and roof
+H046,tplus1,wrong,0,0,neither
+H047,tplus1,right,1,0,wall only
+H048,tplus1,wrong,0,0,roof only
+H049,tplus1,right,1,1,wall and roof
+H050,tplus1,right,1,1,wall and roof
+H051,tplus1,right,1,0,wall only
+H052,tplus1,right,1,1,wall and roof
+H053,tplus1,right,1,1,wall and roof
+H054,tplus1,right,1,0,wall only
+H055,tplus1,right,1,0,roof only
+H056,tplus1,right,1,1,wall only
+H057,tplus1,wrong,0,0,roof only
+H058,tplus1,right,1,1,roof only
+H059,tplus1,right,1,0,wall only
+H060,tplus1,right,1,0,roof only
+H061,tplus1,right,1,0,wall and roof
+H062,tplus1,right,1,1,roof only
+H063,tplus1,right,1,0,neither
+H064,tplus1,right,1,1,wall and roof
+H065,tplus1,right,1,1,wall and roof
+H066,tplus1,wrong,0,0,neither
+H067,tplus1,right,1,1,wall and roof
+H068,tplus1,right,1,0,wall and roof
+H069,tplus1,right,1,0,wall only
+H070,tplus1,wrong,0,0,neither
+H071,tplus1,no reliable answer,0,1,wall and roof
+H072,tplus1,right,1,0,wall and roof
+H073,tplus1,wrong,0,0,neither
+H074,tplus1,right,1,1,wall and roof
+H075,tplus1,right,1,1,wall and roof
+H076,tplus1,right,1,0,wall only
+H077,tplus1,right,1,1,wall and roof
+H078,tplus1,right,1,1,wall and roof
+H079,tplus1,right,1,1,wall and roof
+H080,tplus1,right,1,0,roof only
+H081,tplus1,right,1,0,roof only
+H082,tplus1,right,1,1,wall and roof
+H083,tplus1,right,1,0,roof only
+H084,tplus1,right,1,0,wall and roof
+H085,tplus1,wrong,0,0,roof only
+H086,tplus1,right,1,0,roof only
+H087,tplus1,right,1,1,wall only
+H088,tplus1,right,1,1,wall and roof
+H089,tplus1,right,1,1,wall and roof
+H090,tplus1,right,1,0,roof only
+H091,tplus1,right,1,0,roof only
+H092,tplus1,wrong,0,0,neither
+H093,tplus1,right,1,1,wall and roof
+H094,tplus1,right,1,0,wall and roof
+H095,tplus1,wrong,0,0,roof only
+H096,tplus1,right,1,1,wall and roof
+H097,tplus1,right,1,1,roof only
+H098,tplus1,right,1,0,roof only
+H099,tplus1,right,1,0,wall and roof
+H100,tplus1,wrong,0,0,roof only
+H101,tplus1,right,1,1,wall and roof
+H102,tplus1,right,1,0,neither
+H103,tplus1,right,1,0,neither
+H104,tplus1,right,1,1,wall and roof
+H105,tplus1,wrong,0,0,neither
+H106,tplus1,right,1,0,neither
+H107,tplus1,right,1,0,wall and roof
+H108,tplus1,right,1,1,wall and roof
+H001,year_guess:range_of_rc,wrong,0,0,roof only
+H001,year_guess:one_value,wrong,0,0,roof only
+H001,year_guess:label_default,wrong,0,0,roof only
+H001,year_guess:reference_house,wrong,0,0,roof only
+H001,year_guess:upper_bound,wrong,0,0,roof only
+H002,year_guess:range_of_rc,right,1,1,wall and roof
+H002,year_guess:one_value,wrong,0,1,wall and roof
+H002,year_guess:label_default,right,1,1,wall and roof
+H002,year_guess:reference_house,wrong,0,1,wall and roof
+H002,year_guess:upper_bound,right,1,1,wall and roof
+H003,year_guess:range_of_rc,right,1,1,wall and roof
+H003,year_guess:one_value,right,1,1,wall and roof
+H003,year_guess:label_default,right,1,1,wall and roof
+H003,year_guess:reference_house,right,1,1,wall and roof
+H003,year_guess:upper_bound,right,1,1,wall and roof
+H004,year_guess:range_of_rc,wrong,0,0,neither
+H004,year_guess:one_value,wrong,0,0,neither
+H004,year_guess:label_default,wrong,0,0,neither
+H004,year_guess:reference_house,wrong,0,0,neither
+H004,year_guess:upper_bound,wrong,0,0,neither
+H005,year_guess:range_of_rc,right,1,1,wall and roof
+H005,year_guess:one_value,wrong,0,1,wall and roof
+H005,year_guess:label_default,right,1,1,wall and roof
+H005,year_guess:reference_house,wrong,0,1,wall and roof
+H005,year_guess:upper_bound,right,1,1,wall and roof
+H006,year_guess:range_of_rc,right,1,0,roof only
+H006,year_guess:one_value,wrong,0,0,roof only
+H006,year_guess:label_default,wrong,0,0,roof only
+H006,year_guess:reference_house,wrong,0,0,roof only
+H006,year_guess:upper_bound,right,1,0,roof only
+H007,year_guess:range_of_rc,wrong,0,1,wall only
+H007,year_guess:one_value,right,1,1,wall only
+H007,year_guess:label_default,wrong,0,1,wall only
+H007,year_guess:reference_house,right,1,1,wall only
+H007,year_guess:upper_bound,wrong,0,1,wall only
+H008,year_guess:range_of_rc,wrong,0,0,neither
+H008,year_guess:one_value,wrong,0,0,neither
+H008,year_guess:label_default,wrong,0,0,neither
+H008,year_guess:reference_house,wrong,0,0,neither
+H008,year_guess:upper_bound,wrong,0,0,neither
+H009,year_guess:range_of_rc,wrong,0,1,wall only
+H009,year_guess:one_value,right,1,1,wall only
+H009,year_guess:label_default,wrong,0,1,wall only
+H009,year_guess:reference_house,right,1,1,wall only
+H009,year_guess:upper_bound,wrong,0,1,wall only
+H010,year_guess:range_of_rc,right,1,1,wall and roof
+H010,year_guess:one_value,right,1,1,wall and roof
+H010,year_guess:label_default,right,1,1,wall and roof
+H010,year_guess:reference_house,right,1,1,wall and roof
+H010,year_guess:upper_bound,right,1,1,wall and roof
+H011,year_guess:range_of_rc,wrong,0,0,roof only
+H011,year_guess:one_value,wrong,0,0,roof only
+H011,year_guess:label_default,wrong,0,0,roof only
+H011,year_guess:reference_house,wrong,0,0,roof only
+H011,year_guess:upper_bound,wrong,0,0,roof only
+H012,year_guess:range_of_rc,right,1,0,roof only
+H012,year_guess:one_value,wrong,0,0,roof only
+H012,year_guess:label_default,wrong,0,0,roof only
+H012,year_guess:reference_house,wrong,0,0,roof only
+H012,year_guess:upper_bound,right,1,0,roof only
+H013,year_guess:range_of_rc,right,1,0,roof only
+H013,year_guess:one_value,wrong,0,0,roof only
+H013,year_guess:label_default,wrong,0,0,roof only
+H013,year_guess:reference_house,wrong,0,0,roof only
+H013,year_guess:upper_bound,right,1,0,roof only
+H014,year_guess:range_of_rc,wrong,0,0,wall and roof
+H014,year_guess:one_value,right,1,0,wall and roof
+H014,year_guess:label_default,right,1,0,wall and roof
+H014,year_guess:reference_house,right,1,0,wall and roof
+H014,year_guess:upper_bound,wrong,0,0,wall and roof
+H015,year_guess:range_of_rc,right,1,1,wall and roof
+H015,year_guess:one_value,wrong,0,1,wall and roof
+H015,year_guess:label_default,right,1,1,wall and roof
+H015,year_guess:reference_house,wrong,0,1,wall and roof
+H015,year_guess:upper_bound,right,1,1,wall and roof
+H016,year_guess:range_of_rc,wrong,0,1,wall only
+H016,year_guess:one_value,right,1,1,wall only
+H016,year_guess:label_default,wrong,0,1,wall only
+H016,year_guess:reference_house,right,1,1,wall only
+H016,year_guess:upper_bound,wrong,0,1,wall only
+H017,year_guess:range_of_rc,right,1,0,roof only
+H017,year_guess:one_value,wrong,0,0,roof only
+H017,year_guess:label_default,wrong,0,0,roof only
+H017,year_guess:reference_house,wrong,0,0,roof only
+H017,year_guess:upper_bound,right,1,0,roof only
+H018,year_guess:range_of_rc,wrong,0,0,neither
+H018,year_guess:one_value,wrong,0,0,neither
+H018,year_guess:label_default,wrong,0,0,neither
+H018,year_guess:reference_house,wrong,0,0,neither
+H018,year_guess:upper_bound,wrong,0,0,neither
+H019,year_guess:range_of_rc,right,1,1,wall and roof
+H019,year_guess:one_value,wrong,0,1,wall and roof
+H019,year_guess:label_default,right,1,1,wall and roof
+H019,year_guess:reference_house,wrong,0,1,wall and roof
+H019,year_guess:upper_bound,right,1,1,wall and roof
+H020,year_guess:range_of_rc,right,1,0,roof only
+H020,year_guess:one_value,wrong,0,0,roof only
+H020,year_guess:label_default,wrong,0,0,roof only
+H020,year_guess:reference_house,wrong,0,0,roof only
+H020,year_guess:upper_bound,right,1,0,roof only
+H021,year_guess:range_of_rc,right,1,1,wall and roof
+H021,year_guess:one_value,wrong,0,1,wall and roof
+H021,year_guess:label_default,right,1,1,wall and roof
+H021,year_guess:reference_house,wrong,0,1,wall and roof
+H021,year_guess:upper_bound,right,1,1,wall and roof
+H022,year_guess:range_of_rc,right,1,0,roof only
+H022,year_guess:one_value,wrong,0,0,roof only
+H022,year_guess:label_default,wrong,0,0,roof only
+H022,year_guess:reference_house,wrong,0,0,roof only
+H022,year_guess:upper_bound,right,1,0,roof only
+H023,year_guess:range_of_rc,right,1,1,wall and roof
+H023,year_guess:one_value,wrong,0,1,wall and roof
+H023,year_guess:label_default,right,1,1,wall and roof
+H023,year_guess:reference_house,wrong,0,1,wall and roof
+H023,year_guess:upper_bound,right,1,1,wall and roof
+H024,year_guess:range_of_rc,right,1,1,wall and roof
+H024,year_guess:one_value,right,1,1,wall and roof
+H024,year_guess:label_default,right,1,1,wall and roof
+H024,year_guess:reference_house,right,1,1,wall and roof
+H024,year_guess:upper_bound,right,1,1,wall and roof
+H025,year_guess:range_of_rc,right,1,0,wall and roof
+H025,year_guess:one_value,wrong,0,0,wall and roof
+H025,year_guess:label_default,right,1,0,wall and roof
+H025,year_guess:reference_house,wrong,0,0,wall and roof
+H025,year_guess:upper_bound,right,1,0,wall and roof
+H026,year_guess:range_of_rc,wrong,0,0,wall and roof
+H026,year_guess:one_value,right,1,0,wall and roof
+H026,year_guess:label_default,right,1,0,wall and roof
+H026,year_guess:reference_house,right,1,0,wall and roof
+H026,year_guess:upper_bound,wrong,0,0,wall and roof
+H027,year_guess:range_of_rc,right,1,0,wall and roof
+H027,year_guess:one_value,wrong,0,0,wall and roof
+H027,year_guess:label_default,right,1,0,wall and roof
+H027,year_guess:reference_house,wrong,0,0,wall and roof
+H027,year_guess:upper_bound,right,1,0,wall and roof
+H028,year_guess:range_of_rc,wrong,0,0,neither
+H028,year_guess:one_value,wrong,0,0,neither
+H028,year_guess:label_default,wrong,0,0,neither
+H028,year_guess:reference_house,wrong,0,0,neither
+H028,year_guess:upper_bound,wrong,0,0,neither
+H029,year_guess:range_of_rc,wrong,0,1,wall only
+H029,year_guess:one_value,right,1,1,wall only
+H029,year_guess:label_default,wrong,0,1,wall only
+H029,year_guess:reference_house,right,1,1,wall only
+H029,year_guess:upper_bound,wrong,0,1,wall only
+H030,year_guess:range_of_rc,wrong,0,0,neither
+H030,year_guess:one_value,wrong,0,0,neither
+H030,year_guess:label_default,wrong,0,0,neither
+H030,year_guess:reference_house,wrong,0,0,neither
+H030,year_guess:upper_bound,wrong,0,0,neither
+H031,year_guess:range_of_rc,right,1,1,wall and roof
+H031,year_guess:one_value,wrong,0,1,wall and roof
+H031,year_guess:label_default,right,1,1,wall and roof
+H031,year_guess:reference_house,wrong,0,1,wall and roof
+H031,year_guess:upper_bound,right,1,1,wall and roof
+H032,year_guess:range_of_rc,wrong,0,1,wall only
+H032,year_guess:one_value,wrong,0,1,wall only
+H032,year_guess:label_default,wrong,0,1,wall only
+H032,year_guess:reference_house,wrong,0,1,wall only
+H032,year_guess:upper_bound,wrong,0,1,wall only
+H033,year_guess:range_of_rc,wrong,0,1,roof only
+H033,year_guess:one_value,wrong,0,1,roof only
+H033,year_guess:label_default,wrong,0,1,roof only
+H033,year_guess:reference_house,wrong,0,1,roof only
+H033,year_guess:upper_bound,wrong,0,1,roof only
+H034,year_guess:range_of_rc,wrong,0,0,wall only
+H034,year_guess:one_value,wrong,0,0,wall only
+H034,year_guess:label_default,wrong,0,0,wall only
+H034,year_guess:reference_house,wrong,0,0,wall only
+H034,year_guess:upper_bound,wrong,0,0,wall only
+H035,year_guess:range_of_rc,wrong,0,1,wall only
+H035,year_guess:one_value,right,1,1,wall only
+H035,year_guess:label_default,wrong,0,1,wall only
+H035,year_guess:reference_house,right,1,1,wall only
+H035,year_guess:upper_bound,wrong,0,1,wall only
+H036,year_guess:range_of_rc,right,1,0,roof only
+H036,year_guess:one_value,wrong,0,0,roof only
+H036,year_guess:label_default,wrong,0,0,roof only
+H036,year_guess:reference_house,wrong,0,0,roof only
+H036,year_guess:upper_bound,right,1,0,roof only
+H037,year_guess:range_of_rc,wrong,0,0,wall only
+H037,year_guess:one_value,right,1,0,wall only
+H037,year_guess:label_default,wrong,0,0,wall only
+H037,year_guess:reference_house,right,1,0,wall only
+H037,year_guess:upper_bound,wrong,0,0,wall only
+H038,year_guess:range_of_rc,wrong,0,1,roof only
+H038,year_guess:one_value,wrong,0,1,roof only
+H038,year_guess:label_default,wrong,0,1,roof only
+H038,year_guess:reference_house,wrong,0,1,roof only
+H038,year_guess:upper_bound,wrong,0,1,roof only
+H039,year_guess:range_of_rc,wrong,0,1,wall only
+H039,year_guess:one_value,right,1,1,wall only
+H039,year_guess:label_default,wrong,0,1,wall only
+H039,year_guess:reference_house,right,1,1,wall only
+H039,year_guess:upper_bound,wrong,0,1,wall only
+H040,year_guess:range_of_rc,right,1,0,wall and roof
+H040,year_guess:one_value,wrong,0,0,wall and roof
+H040,year_guess:label_default,right,1,0,wall and roof
+H040,year_guess:reference_house,wrong,0,0,wall and roof
+H040,year_guess:upper_bound,right,1,0,wall and roof
+H041,year_guess:range_of_rc,right,1,1,wall and roof
+H041,year_guess:one_value,wrong,0,1,wall and roof
+H041,year_guess:label_default,right,1,1,wall and roof
+H041,year_guess:reference_house,wrong,0,1,wall and roof
+H041,year_guess:upper_bound,right,1,1,wall and roof
+H042,year_guess:range_of_rc,wrong,0,0,neither
+H042,year_guess:one_value,wrong,0,0,neither
+H042,year_guess:label_default,wrong,0,0,neither
+H042,year_guess:reference_house,wrong,0,0,neither
+H042,year_guess:upper_bound,wrong,0,0,neither
+H043,year_guess:range_of_rc,wrong,0,0,roof only
+H043,year_guess:one_value,wrong,0,0,roof only
+H043,year_guess:label_default,wrong,0,0,roof only
+H043,year_guess:reference_house,wrong,0,0,roof only
+H043,year_guess:upper_bound,wrong,0,0,roof only
+H044,year_guess:range_of_rc,right,1,1,wall and roof
+H044,year_guess:one_value,wrong,0,1,wall and roof
+H044,year_guess:label_default,right,1,1,wall and roof
+H044,year_guess:reference_house,wrong,0,1,wall and roof
+H044,year_guess:upper_bound,right,1,1,wall and roof
+H045,year_guess:range_of_rc,right,1,1,wall and roof
+H045,year_guess:one_value,right,1,1,wall and roof
+H045,year_guess:label_default,right,1,1,wall and roof
+H045,year_guess:reference_house,right,1,1,wall and roof
+H045,year_guess:upper_bound,right,1,1,wall and roof
+H046,year_guess:range_of_rc,wrong,0,0,neither
+H046,year_guess:one_value,wrong,0,0,neither
+H046,year_guess:label_default,wrong,0,0,neither
+H046,year_guess:reference_house,wrong,0,0,neither
+H046,year_guess:upper_bound,wrong,0,0,neither
+H047,year_guess:range_of_rc,wrong,0,0,wall only
+H047,year_guess:one_value,right,1,0,wall only
+H047,year_guess:label_default,wrong,0,0,wall only
+H047,year_guess:reference_house,right,1,0,wall only
+H047,year_guess:upper_bound,wrong,0,0,wall only
+H048,year_guess:range_of_rc,right,1,0,roof only
+H048,year_guess:one_value,wrong,0,0,roof only
+H048,year_guess:label_default,wrong,0,0,roof only
+H048,year_guess:reference_house,wrong,0,0,roof only
+H048,year_guess:upper_bound,right,1,0,roof only
+H049,year_guess:range_of_rc,right,1,1,wall and roof
+H049,year_guess:one_value,wrong,0,1,wall and roof
+H049,year_guess:label_default,right,1,1,wall and roof
+H049,year_guess:reference_house,wrong,0,1,wall and roof
+H049,year_guess:upper_bound,right,1,1,wall and roof
+H050,year_guess:range_of_rc,right,1,1,wall and roof
+H050,year_guess:one_value,wrong,0,1,wall and roof
+H050,year_guess:label_default,right,1,1,wall and roof
+H050,year_guess:reference_house,wrong,0,1,wall and roof
+H050,year_guess:upper_bound,right,1,1,wall and roof
+H051,year_guess:range_of_rc,wrong,0,0,wall only
+H051,year_guess:one_value,wrong,0,0,wall only
+H051,year_guess:label_default,wrong,0,0,wall only
+H051,year_guess:reference_house,wrong,0,0,wall only
+H051,year_guess:upper_bound,wrong,0,0,wall only
+H052,year_guess:range_of_rc,right,1,1,wall and roof
+H052,year_guess:one_value,wrong,0,1,wall and roof
+H052,year_guess:label_default,right,1,1,wall and roof
+H052,year_guess:reference_house,wrong,0,1,wall and roof
+H052,year_guess:upper_bound,right,1,1,wall and roof
+H053,year_guess:range_of_rc,right,1,1,wall and roof
+H053,year_guess:one_value,wrong,0,1,wall and roof
+H053,year_guess:label_default,right,1,1,wall and roof
+H053,year_guess:reference_house,wrong,0,1,wall and roof
+H053,year_guess:upper_bound,right,1,1,wall and roof
+H054,year_guess:range_of_rc,wrong,0,0,wall only
+H054,year_guess:one_value,wrong,0,0,wall only
+H054,year_guess:label_default,wrong,0,0,wall only
+H054,year_guess:reference_house,wrong,0,0,wall only
+H054,year_guess:upper_bound,wrong,0,0,wall only
+H055,year_guess:range_of_rc,wrong,0,0,roof only
+H055,year_guess:one_value,wrong,0,0,roof only
+H055,year_guess:label_default,wrong,0,0,roof only
+H055,year_guess:reference_house,wrong,0,0,roof only
+H055,year_guess:upper_bound,wrong,0,0,roof only
+H056,year_guess:range_of_rc,wrong,0,1,wall only
+H056,year_guess:one_value,right,1,1,wall only
+H056,year_guess:label_default,wrong,0,1,wall only
+H056,year_guess:reference_house,right,1,1,wall only
+H056,year_guess:upper_bound,wrong,0,1,wall only
+H057,year_guess:range_of_rc,right,1,0,roof only
+H057,year_guess:one_value,wrong,0,0,roof only
+H057,year_guess:label_default,wrong,0,0,roof only
+H057,year_guess:reference_house,wrong,0,0,roof only
+H057,year_guess:upper_bound,right,1,0,roof only
+H058,year_guess:range_of_rc,wrong,0,1,roof only
+H058,year_guess:one_value,wrong,0,1,roof only
+H058,year_guess:label_default,wrong,0,1,roof only
+H058,year_guess:reference_house,wrong,0,1,roof only
+H058,year_guess:upper_bound,wrong,0,1,roof only
+H059,year_guess:range_of_rc,wrong,0,0,wall only
+H059,year_guess:one_value,right,1,0,wall only
+H059,year_guess:label_default,wrong,0,0,wall only
+H059,year_guess:reference_house,right,1,0,wall only
+H059,year_guess:upper_bound,wrong,0,0,wall only
+H060,year_guess:range_of_rc,wrong,0,0,roof only
+H060,year_guess:one_value,wrong,0,0,roof only
+H060,year_guess:label_default,wrong,0,0,roof only
+H060,year_guess:reference_house,wrong,0,0,roof only
+H060,year_guess:upper_bound,wrong,0,0,roof only
+H061,year_guess:range_of_rc,right,1,0,wall and roof
+H061,year_guess:one_value,wrong,0,0,wall and roof
+H061,year_guess:label_default,right,1,0,wall and roof
+H061,year_guess:reference_house,wrong,0,0,wall and roof
+H061,year_guess:upper_bound,right,1,0,wall and roof
+H062,year_guess:range_of_rc,wrong,0,1,roof only
+H062,year_guess:one_value,wrong,0,1,roof only
+H062,year_guess:label_default,wrong,0,1,roof only
+H062,year_guess:reference_house,wrong,0,1,roof only
+H062,year_guess:upper_bound,wrong,0,1,roof only
+H063,year_guess:range_of_rc,wrong,0,0,neither
+H063,year_guess:one_value,wrong,0,0,neither
+H063,year_guess:label_default,wrong,0,0,neither
+H063,year_guess:reference_house,wrong,0,0,neither
+H063,year_guess:upper_bound,wrong,0,0,neither
+H064,year_guess:range_of_rc,right,1,1,wall and roof
+H064,year_guess:one_value,wrong,0,1,wall and roof
+H064,year_guess:label_default,right,1,1,wall and roof
+H064,year_guess:reference_house,wrong,0,1,wall and roof
+H064,year_guess:upper_bound,right,1,1,wall and roof
+H065,year_guess:range_of_rc,right,1,1,wall and roof
+H065,year_guess:one_value,right,1,1,wall and roof
+H065,year_guess:label_default,right,1,1,wall and roof
+H065,year_guess:reference_house,right,1,1,wall and roof
+H065,year_guess:upper_bound,right,1,1,wall and roof
+H066,year_guess:range_of_rc,wrong,0,0,neither
+H066,year_guess:one_value,wrong,0,0,neither
+H066,year_guess:label_default,wrong,0,0,neither
+H066,year_guess:reference_house,wrong,0,0,neither
+H066,year_guess:upper_bound,wrong,0,0,neither
+H067,year_guess:range_of_rc,right,1,1,wall and roof
+H067,year_guess:one_value,right,1,1,wall and roof
+H067,year_guess:label_default,right,1,1,wall and roof
+H067,year_guess:reference_house,right,1,1,wall and roof
+H067,year_guess:upper_bound,right,1,1,wall and roof
+H068,year_guess:range_of_rc,right,1,0,wall and roof
+H068,year_guess:one_value,right,1,0,wall and roof
+H068,year_guess:label_default,right,1,0,wall and roof
+H068,year_guess:reference_house,right,1,0,wall and roof
+H068,year_guess:upper_bound,right,1,0,wall and roof
+H069,year_guess:range_of_rc,wrong,0,0,wall only
+H069,year_guess:one_value,wrong,0,0,wall only
+H069,year_guess:label_default,wrong,0,0,wall only
+H069,year_guess:reference_house,wrong,0,0,wall only
+H069,year_guess:upper_bound,wrong,0,0,wall only
+H070,year_guess:range_of_rc,wrong,0,0,neither
+H070,year_guess:one_value,wrong,0,0,neither
+H070,year_guess:label_default,wrong,0,0,neither
+H070,year_guess:reference_house,wrong,0,0,neither
+H070,year_guess:upper_bound,wrong,0,0,neither
+H071,year_guess:range_of_rc,right,1,1,wall and roof
+H071,year_guess:one_value,wrong,0,1,wall and roof
+H071,year_guess:label_default,right,1,1,wall and roof
+H071,year_guess:reference_house,wrong,0,1,wall and roof
+H071,year_guess:upper_bound,right,1,1,wall and roof
+H072,year_guess:range_of_rc,right,1,0,wall and roof
+H072,year_guess:one_value,wrong,0,0,wall and roof
+H072,year_guess:label_default,right,1,0,wall and roof
+H072,year_guess:reference_house,wrong,0,0,wall and roof
+H072,year_guess:upper_bound,right,1,0,wall and roof
+H073,year_guess:range_of_rc,wrong,0,0,neither
+H073,year_guess:one_value,wrong,0,0,neither
+H073,year_guess:label_default,wrong,0,0,neither
+H073,year_guess:reference_house,wrong,0,0,neither
+H073,year_guess:upper_bound,wrong,0,0,neither
+H074,year_guess:range_of_rc,right,1,1,wall and roof
+H074,year_guess:one_value,wrong,0,1,wall and roof
+H074,year_guess:label_default,right,1,1,wall and roof
+H074,year_guess:reference_house,wrong,0,1,wall and roof
+H074,year_guess:upper_bound,right,1,1,wall and roof
+H075,year_guess:range_of_rc,right,1,1,wall and roof
+H075,year_guess:one_value,right,1,1,wall and roof
+H075,year_guess:label_default,right,1,1,wall and roof
+H075,year_guess:reference_house,right,1,1,wall and roof
+H075,year_guess:upper_bound,right,1,1,wall and roof
+H076,year_guess:range_of_rc,wrong,0,0,wall only
+H076,year_guess:one_value,wrong,0,0,wall only
+H076,year_guess:label_default,wrong,0,0,wall only
+H076,year_guess:reference_house,wrong,0,0,wall only
+H076,year_guess:upper_bound,wrong,0,0,wall only
+H077,year_guess:range_of_rc,right,1,1,wall and roof
+H077,year_guess:one_value,wrong,0,1,wall and roof
+H077,year_guess:label_default,right,1,1,wall and roof
+H077,year_guess:reference_house,wrong,0,1,wall and roof
+H077,year_guess:upper_bound,right,1,1,wall and roof
+H078,year_guess:range_of_rc,right,1,1,wall and roof
+H078,year_guess:one_value,wrong,0,1,wall and roof
+H078,year_guess:label_default,right,1,1,wall and roof
+H078,year_guess:reference_house,wrong,0,1,wall and roof
+H078,year_guess:upper_bound,right,1,1,wall and roof
+H079,year_guess:range_of_rc,right,1,1,wall and roof
+H079,year_guess:one_value,wrong,0,1,wall and roof
+H079,year_guess:label_default,right,1,1,wall and roof
+H079,year_guess:reference_house,wrong,0,1,wall and roof
+H079,year_guess:upper_bound,right,1,1,wall and roof
+H080,year_guess:range_of_rc,wrong,0,0,roof only
+H080,year_guess:one_value,wrong,0,0,roof only
+H080,year_guess:label_default,wrong,0,0,roof only
+H080,year_guess:reference_house,wrong,0,0,roof only
+H080,year_guess:upper_bound,wrong,0,0,roof only
+H081,year_guess:range_of_rc,wrong,0,0,roof only
+H081,year_guess:one_value,wrong,0,0,roof only
+H081,year_guess:label_default,wrong,0,0,roof only
+H081,year_guess:reference_house,wrong,0,0,roof only
+H081,year_guess:upper_bound,wrong,0,0,roof only
+H082,year_guess:range_of_rc,right,1,1,wall and roof
+H082,year_guess:one_value,right,1,1,wall and roof
+H082,year_guess:label_default,right,1,1,wall and roof
+H082,year_guess:reference_house,right,1,1,wall and roof
+H082,year_guess:upper_bound,right,1,1,wall and roof
+H083,year_guess:range_of_rc,right,1,0,roof only
+H083,year_guess:one_value,wrong,0,0,roof only
+H083,year_guess:label_default,wrong,0,0,roof only
+H083,year_guess:reference_house,wrong,0,0,roof only
+H083,year_guess:upper_bound,right,1,0,roof only
+H084,year_guess:range_of_rc,wrong,0,0,wall and roof
+H084,year_guess:one_value,right,1,0,wall and roof
+H084,year_guess:label_default,right,1,0,wall and roof
+H084,year_guess:reference_house,right,1,0,wall and roof
+H084,year_guess:upper_bound,wrong,0,0,wall and roof
+H085,year_guess:range_of_rc,wrong,0,0,roof only
+H085,year_guess:one_value,wrong,0,0,roof only
+H085,year_guess:label_default,wrong,0,0,roof only
+H085,year_guess:reference_house,wrong,0,0,roof only
+H085,year_guess:upper_bound,wrong,0,0,roof only
+H086,year_guess:range_of_rc,wrong,0,0,roof only
+H086,year_guess:one_value,wrong,0,0,roof only
+H086,year_guess:label_default,wrong,0,0,roof only
+H086,year_guess:reference_house,wrong,0,0,roof only
+H086,year_guess:upper_bound,wrong,0,0,roof only
+H087,year_guess:range_of_rc,wrong,0,1,wall only
+H087,year_guess:one_value,right,1,1,wall only
+H087,year_guess:label_default,wrong,0,1,wall only
+H087,year_guess:reference_house,right,1,1,wall only
+H087,year_guess:upper_bound,wrong,0,1,wall only
+H088,year_guess:range_of_rc,right,1,1,wall and roof
+H088,year_guess:one_value,wrong,0,1,wall and roof
+H088,year_guess:label_default,right,1,1,wall and roof
+H088,year_guess:reference_house,wrong,0,1,wall and roof
+H088,year_guess:upper_bound,right,1,1,wall and roof
+H089,year_guess:range_of_rc,right,1,1,wall and roof
+H089,year_guess:one_value,wrong,0,1,wall and roof
+H089,year_guess:label_default,right,1,1,wall and roof
+H089,year_guess:reference_house,wrong,0,1,wall and roof
+H089,year_guess:upper_bound,right,1,1,wall and roof
+H090,year_guess:range_of_rc,right,1,0,roof only
+H090,year_guess:one_value,wrong,0,0,roof only
+H090,year_guess:label_default,wrong,0,0,roof only
+H090,year_guess:reference_house,wrong,0,0,roof only
+H090,year_guess:upper_bound,right,1,0,roof only
+H091,year_guess:range_of_rc,wrong,0,0,roof only
+H091,year_guess:one_value,wrong,0,0,roof only
+H091,year_guess:label_default,wrong,0,0,roof only
+H091,year_guess:reference_house,wrong,0,0,roof only
+H091,year_guess:upper_bound,wrong,0,0,roof only
+H092,year_guess:range_of_rc,wrong,0,0,neither
+H092,year_guess:one_value,wrong,0,0,neither
+H092,year_guess:label_default,wrong,0,0,neither
+H092,year_guess:reference_house,wrong,0,0,neither
+H092,year_guess:upper_bound,wrong,0,0,neither
+H093,year_guess:range_of_rc,right,1,1,wall and roof
+H093,year_guess:one_value,wrong,0,1,wall and roof
+H093,year_guess:label_default,right,1,1,wall and roof
+H093,year_guess:reference_house,wrong,0,1,wall and roof
+H093,year_guess:upper_bound,right,1,1,wall and roof
+H094,year_guess:range_of_rc,right,1,0,wall and roof
+H094,year_guess:one_value,wrong,0,0,wall and roof
+H094,year_guess:label_default,right,1,0,wall and roof
+H094,year_guess:reference_house,wrong,0,0,wall and roof
+H094,year_guess:upper_bound,right,1,0,wall and roof
+H095,year_guess:range_of_rc,right,1,0,roof only
+H095,year_guess:one_value,wrong,0,0,roof only
+H095,year_guess:label_default,wrong,0,0,roof only
+H095,year_guess:reference_house,wrong,0,0,roof only
+H095,year_guess:upper_bound,right,1,0,roof only
+H096,year_guess:range_of_rc,right,1,1,wall and roof
+H096,year_guess:one_value,wrong,0,1,wall and roof
+H096,year_guess:label_default,right,1,1,wall and roof
+H096,year_guess:reference_house,wrong,0,1,wall and roof
+H096,year_guess:upper_bound,right,1,1,wall and roof
+H097,year_guess:range_of_rc,wrong,0,1,roof only
+H097,year_guess:one_value,wrong,0,1,roof only
+H097,year_guess:label_default,wrong,0,1,roof only
+H097,year_guess:reference_house,wrong,0,1,roof only
+H097,year_guess:upper_bound,wrong,0,1,roof only
+H098,year_guess:range_of_rc,wrong,0,0,roof only
+H098,year_guess:one_value,wrong,0,0,roof only
+H098,year_guess:label_default,wrong,0,0,roof only
+H098,year_guess:reference_house,wrong,0,0,roof only
+H098,year_guess:upper_bound,wrong,0,0,roof only
+H099,year_guess:range_of_rc,wrong,0,0,wall and roof
+H099,year_guess:one_value,right,1,0,wall and roof
+H099,year_guess:label_default,right,1,0,wall and roof
+H099,year_guess:reference_house,right,1,0,wall and roof
+H099,year_guess:upper_bound,wrong,0,0,wall and roof
+H100,year_guess:range_of_rc,right,1,0,roof only
+H100,year_guess:one_value,wrong,0,0,roof only
+H100,year_guess:label_default,wrong,0,0,roof only
+H100,year_guess:reference_house,wrong,0,0,roof only
+H100,year_guess:upper_bound,right,1,0,roof only
+H101,year_guess:range_of_rc,right,1,1,wall and roof
+H101,year_guess:one_value,wrong,0,1,wall and roof
+H101,year_guess:label_default,right,1,1,wall and roof
+H101,year_guess:reference_house,wrong,0,1,wall and roof
+H101,year_guess:upper_bound,right,1,1,wall and roof
+H102,year_guess:range_of_rc,wrong,0,0,neither
+H102,year_guess:one_value,wrong,0,0,neither
+H102,year_guess:label_default,wrong,0,0,neither
+H102,year_guess:reference_house,wrong,0,0,neither
+H102,year_guess:upper_bound,wrong,0,0,neither
+H103,year_guess:range_of_rc,wrong,0,0,neither
+H103,year_guess:one_value,wrong,0,0,neither
+H103,year_guess:label_default,wrong,0,0,neither
+H103,year_guess:reference_house,wrong,0,0,neither
+H103,year_guess:upper_bound,wrong,0,0,neither
+H104,year_guess:range_of_rc,right,1,1,wall and roof
+H104,year_guess:one_value,wrong,0,1,wall and roof
+H104,year_guess:label_default,right,1,1,wall and roof
+H104,year_guess:reference_house,wrong,0,1,wall and roof
+H104,year_guess:upper_bound,right,1,1,wall and roof
+H105,year_guess:range_of_rc,wrong,0,0,neither
+H105,year_guess:one_value,wrong,0,0,neither
+H105,year_guess:label_default,wrong,0,0,neither
+H105,year_guess:reference_house,wrong,0,0,neither
+H105,year_guess:upper_bound,wrong,0,0,neither
+H106,year_guess:range_of_rc,wrong,0,0,neither
+H106,year_guess:one_value,wrong,0,0,neither
+H106,year_guess:label_default,wrong,0,0,neither
+H106,year_guess:reference_house,wrong,0,0,neither
+H106,year_guess:upper_bound,wrong,0,0,neither
+H107,year_guess:range_of_rc,wrong,0,0,wall and roof
+H107,year_guess:one_value,right,1,0,wall and roof
+H107,year_guess:label_default,right,1,0,wall and roof
+H107,year_guess:reference_house,right,1,0,wall and roof
+H107,year_guess:upper_bound,wrong,0,0,wall and roof
+H108,year_guess:range_of_rc,right,1,1,wall and roof
+H108,year_guess:one_value,wrong,0,1,wall and roof
+H108,year_guess:label_default,right,1,1,wall and roof
+H108,year_guess:reference_house,wrong,0,1,wall and roof
+H108,year_guess:upper_bound,right,1,1,wall and roof
+H001,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H004,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H006,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H008,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H011,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H012,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H013,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H014,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H017,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H018,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H020,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H022,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H025,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H026,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H027,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H028,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H030,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H034,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H036,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H037,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H040,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H042,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H043,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H046,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H047,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H048,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H051,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H054,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H055,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H057,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H059,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H060,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H061,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H063,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H066,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H068,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H069,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H070,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H072,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H073,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H076,year_guess:upper_bound_no_stand_in,wrong,0,0,wall only
+H080,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H081,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H083,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H084,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H085,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H086,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H090,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H091,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H092,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H094,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H095,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H098,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H099,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof
+H100,year_guess:upper_bound_no_stand_in,right,1,0,roof only
+H102,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H103,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H105,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H106,year_guess:upper_bound_no_stand_in,wrong,0,0,neither
+H107,year_guess:upper_bound_no_stand_in,wrong,0,0,wall and roof

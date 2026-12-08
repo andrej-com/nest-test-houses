@@ -1,0 +1,6143 @@
+{
+ "houses": {
+  "H001": {
+   "wall_U": 0.552488346295439,
+   "roof_U": 0.577673372562082,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6399929287291384,
+   "roof_Rc_simulated": 1.5910820396045362,
+   "wall_Rc_real_element": 1.6399929287291384,
+   "roof_Rc_real_element": 1.5910820396045362,
+   "variants": {
+    "base": {
+     "wall_kWh": 884.1334436529087,
+     "roof_kWh": 819.9309329047605,
+     "wall_WK": 63.246218699011834,
+     "roof_WK": 53.363180344383515,
+     "heating_kWh": 2399.823391969131
+    },
+    "tplus1": {
+     "wall_kWh": 937.2460675381337,
+     "roof_kWh": 864.3569946860882,
+     "wall_WK": 63.246218699011834,
+     "roof_WK": 53.363180344383515,
+     "heating_kWh": 2548.0186906431327
+    },
+    "tminus1": {
+     "wall_kWh": 831.1649439143416,
+     "roof_kWh": 775.6217216197554,
+     "wall_WK": 63.246218699011834,
+     "roof_WK": 53.363180344383515,
+     "heating_kWh": 2251.927385293966
+    },
+    "leak167": {
+     "wall_kWh": 884.1334636545051,
+     "roof_kWh": 819.9309483797517,
+     "wall_WK": 63.246218699011834,
+     "roof_WK": 53.363180344383515,
+     "heating_kWh": 2883.665444701539
+    },
+    "leak059": {
+     "wall_kWh": 884.1334240063788,
+     "roof_kWh": 819.9309148746108,
+     "wall_WK": 63.246218699011834,
+     "roof_WK": 53.363180344383515,
+     "heating_kWh": 2103.740889557509
+    }
+   }
+  },
+  "H002": {
+   "wall_U": 1.1308593161233191,
+   "roof_U": 1.3460317158171544,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7142832930165743,
+   "roof_Rc_simulated": 0.6029245449784338,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1440.2699219425374,
+     "roof_kWh": 1526.060291682617,
+     "wall_WK": 129.45535612637926,
+     "roof_WK": 124.34108375436927,
+     "heating_kWh": 3562.5826502303516
+    },
+    "tplus1": {
+     "wall_kWh": 1539.8493179100965,
+     "roof_kWh": 1619.557833698311,
+     "wall_WK": 129.45535612637926,
+     "roof_WK": 124.34108375436927,
+     "heating_kWh": 3805.547211858814
+    },
+    "tminus1": {
+     "wall_kWh": 1341.1816094093838,
+     "roof_kWh": 1433.0217276004023,
+     "wall_WK": 129.45535612637926,
+     "roof_WK": 124.34108375436927,
+     "heating_kWh": 3320.614990888042
+    },
+    "leak167": {
+     "wall_kWh": 1440.269956323279,
+     "roof_kWh": 1526.0603205364478,
+     "wall_WK": 129.45535612637926,
+     "roof_WK": 124.34108375436927,
+     "heating_kWh": 4000.874579432847
+    },
+    "leak059": {
+     "wall_kWh": 1440.2698840220462,
+     "roof_kWh": 1526.0602571574857,
+     "wall_WK": 129.45535612637926,
+     "roof_WK": 124.34108375436927,
+     "heating_kWh": 3294.3740817502444
+    }
+   }
+  },
+  "H003": {
+   "wall_U": 1.0698294884711876,
+   "roof_U": 0.7852173353989051,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7647283943621934,
+   "roof_Rc_simulated": 1.133532759553737,
+   "wall_Rc_real_element": 0.5072476080547399,
+   "roof_Rc_real_element": 1.133532759553737,
+   "variants": {
+    "base": {
+     "wall_kWh": 1591.1717324004617,
+     "roof_kWh": 1050.9277636482902,
+     "wall_WK": 122.46895387422089,
+     "roof_WK": 72.53527039438697,
+     "heating_kWh": 3576.0589736434376
+    },
+    "tplus1": {
+     "wall_kWh": 1687.777673498963,
+     "roof_kWh": 1107.8921019557595,
+     "wall_WK": 122.46895387422089,
+     "roof_WK": 72.53527039438697,
+     "heating_kWh": 3796.432194990659
+    },
+    "tminus1": {
+     "wall_kWh": 1494.966947965121,
+     "roof_kWh": 994.1594875039159,
+     "wall_WK": 122.46895387422089,
+     "roof_WK": 72.53527039438697,
+     "heating_kWh": 3356.476737859751
+    },
+    "leak167": {
+     "wall_kWh": 1591.171770592629,
+     "roof_kWh": 1050.927785791821,
+     "wall_WK": 122.46895387422089,
+     "roof_WK": 72.53527039438697,
+     "heating_kWh": 4065.463892308605
+    },
+    "leak059": {
+     "wall_kWh": 1591.1716847328375,
+     "roof_kWh": 1050.9277340766932,
+     "wall_WK": 122.46895387422089,
+     "roof_WK": 72.53527039438697,
+     "heating_kWh": 3276.572137603546
+    }
+   }
+  },
+  "H004": {
+   "wall_U": 0.595463685904315,
+   "roof_U": 0.40275309209131777,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.5093635341193417,
+   "roof_Rc_simulated": 2.342910794818345,
+   "wall_Rc_real_element": 1.5093635341193417,
+   "roof_Rc_real_element": 2.342910794818345,
+   "variants": {
+    "base": {
+     "wall_kWh": 964.550389180657,
+     "roof_kWh": 587.1783034728317,
+     "wall_WK": 68.16582966599833,
+     "roof_WK": 37.20473698174023,
+     "heating_kWh": 2253.3733706753037
+    },
+    "tplus1": {
+     "wall_kWh": 1021.9321670943413,
+     "roof_kWh": 618.4745518633598,
+     "wall_WK": 68.16582966599833,
+     "roof_WK": 37.20473698174023,
+     "heating_kWh": 2392.6786807412705
+    },
+    "tminus1": {
+     "wall_kWh": 907.4453997202993,
+     "roof_kWh": 556.0166808322736,
+     "wall_WK": 68.16582966599833,
+     "roof_WK": 37.20473698174023,
+     "heating_kWh": 2114.6290311231696
+    },
+    "leak167": {
+     "wall_kWh": 964.4092982985017,
+     "roof_kWh": 587.1019130945047,
+     "wall_WK": 68.16582966599833,
+     "roof_WK": 37.20473698174023,
+     "heating_kWh": 2738.9100076594123
+    },
+    "leak059": {
+     "wall_kWh": 965.035593979061,
+     "roof_kWh": 587.4319114530093,
+     "wall_WK": 68.16582966599833,
+     "roof_WK": 37.20473698174023,
+     "heating_kWh": 1957.085424797739
+    }
+   }
+  },
+  "H005": {
+   "wall_U": 1.06656827221777,
+   "roof_U": 0.7427706292921016,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7675864874741198,
+   "roof_Rc_simulated": 1.206310638255919,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 1.206310638255919,
+   "variants": {
+    "base": {
+     "wall_kWh": 1503.6204991376567,
+     "roof_kWh": 954.2026086536638,
+     "wall_WK": 122.09562546327533,
+     "roof_WK": 68.61421164287081,
+     "heating_kWh": 3336.881395627423
+    },
+    "tplus1": {
+     "wall_kWh": 1599.8958702368143,
+     "roof_kWh": 1008.1078516697639,
+     "wall_WK": 122.09562546327533,
+     "roof_WK": 68.61421164287081,
+     "heating_kWh": 3553.763548526992
+    },
+    "tminus1": {
+     "wall_kWh": 1407.7800223814052,
+     "roof_kWh": 900.4956749372708,
+     "wall_WK": 122.09562546327533,
+     "roof_WK": 68.61421164287081,
+     "heating_kWh": 3120.842694866232
+    },
+    "leak167": {
+     "wall_kWh": 1503.62053592923,
+     "roof_kWh": 954.202630989123,
+     "wall_WK": 122.09562546327533,
+     "roof_WK": 68.61421164287081,
+     "heating_kWh": 3803.6265795819627
+    },
+    "leak059": {
+     "wall_kWh": 1503.6220173362653,
+     "roof_kWh": 954.2033887794701,
+     "wall_WK": 122.09562546327533,
+     "roof_WK": 68.61421164287081,
+     "heating_kWh": 3051.2642928860205
+    }
+   }
+  },
+  "H006": {
+   "wall_U": 0.5806263565488903,
+   "roof_U": 0.4557631840136972,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.55227799982035,
+   "roof_Rc_simulated": 2.054121936733588,
+   "wall_Rc_real_element": 1.55227799982035,
+   "roof_Rc_real_element": 2.054121936733588,
+   "variants": {
+    "base": {
+     "wall_kWh": 950.2021342248663,
+     "roof_kWh": 667.185266242758,
+     "wall_WK": 66.46732329276045,
+     "roof_WK": 42.10159951632464,
+     "heating_kWh": 2442.104346889977
+    },
+    "tplus1": {
+     "wall_kWh": 1005.5497299730738,
+     "roof_kWh": 702.1173855781952,
+     "wall_WK": 66.46732329276045,
+     "roof_WK": 42.10159951632464,
+     "heating_kWh": 2590.605114773307
+    },
+    "tminus1": {
+     "wall_kWh": 895.1323640145289,
+     "roof_kWh": 632.4130914639638,
+     "wall_WK": 66.46732329276045,
+     "roof_WK": 42.10159951632464,
+     "heating_kWh": 2294.280484147213
+    },
+    "leak167": {
+     "wall_kWh": 949.6948260932022,
+     "roof_kWh": 666.8654778932431,
+     "wall_WK": 66.46732329276045,
+     "roof_WK": 42.10159951632464,
+     "heating_kWh": 2933.6888700828176
+    },
+    "leak059": {
+     "wall_kWh": 951.2177247783161,
+     "roof_kWh": 667.811206564377,
+     "wall_WK": 66.46732329276045,
+     "roof_WK": 42.10159951632464,
+     "heating_kWh": 2142.835447541291
+    }
+   }
+  },
+  "H007": {
+   "wall_U": 1.1166460739167272,
+   "roof_U": 0.426905974592956,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7255389029331544,
+   "roof_Rc_simulated": 2.20243617919256,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 2.20243617919256,
+   "variants": {
+    "base": {
+     "wall_kWh": 1571.8690050534888,
+     "roof_kWh": 559.3525222114504,
+     "wall_WK": 127.82829225969736,
+     "roof_WK": 39.43588469598443,
+     "heating_kWh": 2865.437869552242
+    },
+    "tplus1": {
+     "wall_kWh": 1674.0851732862825,
+     "roof_kWh": 591.2347560035563,
+     "wall_WK": 127.82829225969736,
+     "roof_WK": 39.43588469598443,
+     "heating_kWh": 3057.4334429244395
+    },
+    "tminus1": {
+     "wall_kWh": 1470.1024264523444,
+     "roof_kWh": 527.5675453357592,
+     "wall_WK": 127.82829225969736,
+     "roof_WK": 39.43588469598443,
+     "heating_kWh": 2674.0870823432833
+    },
+    "leak167": {
+     "wall_kWh": 1571.8690412611547,
+     "roof_kWh": 559.3525349676357,
+     "wall_WK": 127.82829225969736,
+     "roof_WK": 39.43588469598443,
+     "heating_kWh": 3322.223084414147
+    },
+    "leak059": {
+     "wall_kWh": 1571.8689631615175,
+     "roof_kWh": 559.3525065388446,
+     "wall_WK": 127.82829225969736,
+     "roof_WK": 39.43588469598443,
+     "heating_kWh": 2585.912472342044
+    }
+   }
+  },
+  "H008": {
+   "wall_U": 0.4797647283007123,
+   "roof_U": 0.3571262093581905,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.9143549786202891,
+   "roof_Rc_simulated": 2.6601305247160387,
+   "wall_Rc_real_element": 1.9143549786202891,
+   "roof_Rc_real_element": 2.6601305247160387,
+   "variants": {
+    "base": {
+     "wall_kWh": 700.1251114231279,
+     "roof_kWh": 471.6109183550352,
+     "wall_WK": 54.921167357895705,
+     "roof_WK": 32.98990609721951,
+     "heating_kWh": 2004.2382398567638
+    },
+    "tplus1": {
+     "wall_kWh": 746.2886877754086,
+     "roof_kWh": 499.27961633659686,
+     "wall_WK": 54.921167357895705,
+     "roof_WK": 32.98990609721951,
+     "heating_kWh": 2146.005314810472
+    },
+    "tminus1": {
+     "wall_kWh": 654.1398844173514,
+     "roof_kWh": 444.03837897670417,
+     "wall_WK": 54.921167357895705,
+     "roof_WK": 32.98990609721951,
+     "heating_kWh": 1863.0229175307613
+    },
+    "leak167": {
+     "wall_kWh": 700.0861847764324,
+     "roof_kWh": 471.5889776172303,
+     "wall_WK": 54.921167357895705,
+     "roof_WK": 32.98990609721951,
+     "heating_kWh": 2441.010084996752
+    },
+    "leak059": {
+     "wall_kWh": 700.2656394682145,
+     "roof_kWh": 471.6888816520002,
+     "wall_WK": 54.921167357895705,
+     "roof_WK": 32.98990609721951,
+     "heating_kWh": 1737.2580727223772
+    }
+   }
+  },
+  "H009": {
+   "wall_U": 1.0853595731526162,
+   "roof_U": 0.3182541943517662,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7513536460505208,
+   "roof_Rc_simulated": 3.0021424061255275,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 3.0021424061255275,
+   "variants": {
+    "base": {
+     "wall_kWh": 1536.8819924949812,
+     "roof_kWh": 421.8809634574615,
+     "wall_WK": 124.24676355792157,
+     "roof_WK": 29.39906316475515,
+     "heating_kWh": 2592.13181350339
+    },
+    "tplus1": {
+     "wall_kWh": 1637.4249714086056,
+     "roof_kWh": 446.0450969334611,
+     "wall_WK": 124.24676355792157,
+     "roof_WK": 29.39906316475515,
+     "heating_kWh": 2767.2529094402526
+    },
+    "tminus1": {
+     "wall_kWh": 1436.764258834806,
+     "roof_kWh": 397.7820456629445,
+     "wall_WK": 124.24676355792157,
+     "roof_WK": 29.39906316475515,
+     "heating_kWh": 2417.5390571577927
+    },
+    "leak167": {
+     "wall_kWh": 1536.8820231105442,
+     "roof_kWh": 421.8809725144921,
+     "wall_WK": 124.24676355792157,
+     "roof_WK": 29.39906316475515,
+     "heating_kWh": 3044.7930546208954
+    },
+    "leak059": {
+     "wall_kWh": 1536.8819599970484,
+     "roof_kWh": 421.88095333382455,
+     "wall_WK": 124.24676355792157,
+     "roof_WK": 29.39906316475515,
+     "heating_kWh": 2315.13010836437
+    }
+   }
+  },
+  "H010": {
+   "wall_U": 1.060610081094586,
+   "roof_U": 0.5696420910873148,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7728535687384431,
+   "roof_Rc_simulated": 1.6154882541970021,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 1.6154882541970021,
+   "variants": {
+    "base": {
+     "wall_kWh": 1362.0533164300145,
+     "roof_kWh": 679.8908730060818,
+     "wall_WK": 121.41356029148633,
+     "roof_WK": 52.6212823409604,
+     "heating_kWh": 2818.565296474092
+    },
+    "tplus1": {
+     "wall_kWh": 1457.8929591290187,
+     "roof_kWh": 721.6438340242871,
+     "wall_WK": 121.41356029148633,
+     "roof_WK": 52.6212823409604,
+     "heating_kWh": 3022.767536799354
+    },
+    "tminus1": {
+     "wall_kWh": 1266.6770179294344,
+     "roof_kWh": 638.2951873665404,
+     "wall_WK": 121.41356029148633,
+     "roof_WK": 52.6212823409604,
+     "heating_kWh": 2615.201369471066
+    },
+    "leak167": {
+     "wall_kWh": 1362.0533537385097,
+     "roof_kWh": 679.8908906789704,
+     "wall_WK": 121.41356029148633,
+     "roof_WK": 52.6212823409604,
+     "heating_kWh": 3242.38277338513
+    },
+    "leak059": {
+     "wall_kWh": 1362.0532710127268,
+     "roof_kWh": 679.890850121375,
+     "wall_WK": 121.41356029148633,
+     "roof_WK": 52.6212823409604,
+     "heating_kWh": 2559.2140787072067
+    }
+   }
+  },
+  "H011": {
+   "wall_U": 0.5147522525718464,
+   "roof_U": 1.1053069081774909,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.7726821252432017,
+   "roof_Rc_simulated": 0.76472609245596,
+   "wall_Rc_real_element": 1.7726821252432017,
+   "roof_Rc_real_element": 0.76472609245596,
+   "variants": {
+    "base": {
+     "wall_kWh": 761.10839600548,
+     "roof_kWh": 1410.6586479650714,
+     "wall_WK": 58.92637149772355,
+     "roof_WK": 102.10387855574837,
+     "heating_kWh": 2822.0405360240607
+    },
+    "tplus1": {
+     "wall_kWh": 809.4040946354949,
+     "roof_kWh": 1491.946216923928,
+     "wall_WK": 58.92637149772355,
+     "roof_WK": 102.10387855574837,
+     "heating_kWh": 3002.000656653152
+    },
+    "tminus1": {
+     "wall_kWh": 712.9574846874989,
+     "roof_kWh": 1329.6796857976506,
+     "wall_WK": 58.92637149772355,
+     "roof_WK": 102.10387855574837,
+     "heating_kWh": 2642.5756727191724
+    },
+    "leak167": {
+     "wall_kWh": 761.108415499001,
+     "roof_kWh": 1410.6586745508298,
+     "wall_WK": 58.92637149772355,
+     "roof_WK": 102.10387855574837,
+     "heating_kWh": 3284.6872369064954
+    },
+    "leak059": {
+     "wall_kWh": 761.1083763365341,
+     "roof_kWh": 1410.6586158137497,
+     "wall_WK": 58.92637149772355,
+     "roof_WK": 102.10387855574837,
+     "heating_kWh": 2538.9283115882345
+    }
+   }
+  },
+  "H012": {
+   "wall_U": 0.5743810253587456,
+   "roof_U": 0.4697076266163856,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.5710045872866751,
+   "roof_Rc_simulated": 1.9889839537068212,
+   "wall_Rc_real_element": 1.5710045872866751,
+   "roof_Rc_real_element": 1.9889839537068212,
+   "variants": {
+    "base": {
+     "wall_kWh": 834.4441566799983,
+     "roof_kWh": 616.5426360886613,
+     "wall_WK": 65.7523877019047,
+     "roof_WK": 43.38973194678247,
+     "heating_kWh": 2296.997049249122
+    },
+    "tplus1": {
+     "wall_kWh": 889.0034182291724,
+     "roof_kWh": 652.3937404844505,
+     "wall_WK": 65.7523877019047,
+     "roof_WK": 43.38973194678247,
+     "heating_kWh": 2455.1086495107493
+    },
+    "tminus1": {
+     "wall_kWh": 780.0616040815482,
+     "roof_kWh": 580.7964852202864,
+     "wall_WK": 65.7523877019047,
+     "roof_WK": 43.38973194678247,
+     "heating_kWh": 2139.383333143425
+    },
+    "leak167": {
+     "wall_kWh": 834.4441809538357,
+     "roof_kWh": 616.5426527024756,
+     "wall_WK": 65.7523877019047,
+     "roof_WK": 43.38973194678247,
+     "heating_kWh": 2741.995073056876
+    },
+    "leak059": {
+     "wall_kWh": 834.4456454190042,
+     "roof_kWh": 616.5434626336898,
+     "wall_WK": 65.7523877019047,
+     "roof_WK": 43.38973194678247,
+     "heating_kWh": 2024.6886210675555
+    }
+   }
+  },
+  "H013": {
+   "wall_U": 0.555746803983519,
+   "roof_U": 0.9082995936471411,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6293805683309974,
+   "roof_Rc_simulated": 0.9609583258588166,
+   "wall_Rc_real_element": 1.6293805683309974,
+   "roof_Rc_real_element": 0.9609583258588166,
+   "variants": {
+    "base": {
+     "wall_kWh": 767.1720589139143,
+     "roof_kWh": 1106.0083690536871,
+     "wall_WK": 63.619231322614915,
+     "roof_WK": 83.90512238352073,
+     "heating_kWh": 2467.3568528862957
+    },
+    "tplus1": {
+     "wall_kWh": 819.4280446260229,
+     "roof_kWh": 1173.454837379054,
+     "wall_WK": 63.619231322614915,
+     "roof_WK": 83.90512238352073,
+     "heating_kWh": 2637.4601488713415
+    },
+    "tminus1": {
+     "wall_kWh": 715.1025517952091,
+     "roof_kWh": 1038.8285855294055,
+     "wall_WK": 63.619231322614915,
+     "roof_WK": 83.90512238352073,
+     "heating_kWh": 2297.7590859374377
+    },
+    "leak167": {
+     "wall_kWh": 767.1720792197002,
+     "roof_kWh": 1106.00839174811,
+     "wall_WK": 63.619231322614915,
+     "roof_WK": 83.90512238352073,
+     "heating_kWh": 2899.31065171955
+    },
+    "leak059": {
+     "wall_kWh": 767.1775811642436,
+     "roof_kWh": 1106.0148914645404,
+     "wall_WK": 63.619231322614915,
+     "roof_WK": 83.90512238352073,
+     "heating_kWh": 2203.0428713100387
+    }
+   }
+  },
+  "H014": {
+   "wall_U": 0.6930986432224409,
+   "roof_U": 0.970873786407767,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.2727960720723317,
+   "roof_Rc_simulated": 0.89,
+   "wall_Rc_real_element": 1.2727960720723317,
+   "roof_Rc_real_element": 0.89,
+   "variants": {
+    "base": {
+     "wall_kWh": 909.9998247638352,
+     "roof_kWh": 1139.907344917482,
+     "wall_WK": 79.34261177301642,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2625.632132782731
+    },
+    "tplus1": {
+     "wall_kWh": 973.7562882920523,
+     "roof_kWh": 1210.5903168631837,
+     "wall_WK": 79.34261177301642,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2810.1131318582525
+    },
+    "tminus1": {
+     "wall_kWh": 846.6322972616713,
+     "roof_kWh": 1069.665559383021,
+     "wall_WK": 79.34261177301642,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2442.151175826643
+    },
+    "leak167": {
+     "wall_kWh": 909.733628269056,
+     "roof_kWh": 1139.6126562635768,
+     "wall_WK": 79.34261177301642,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 3047.8493567012592
+    },
+    "leak059": {
+     "wall_kWh": 910.4817249477403,
+     "roof_kWh": 1140.4361006291779,
+     "wall_WK": 79.34261177301642,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2367.9938971876973
+    }
+   }
+  },
+  "H015": {
+   "wall_U": 1.037590972414619,
+   "roof_U": 0.685158338424832,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7937709141520962,
+   "roof_Rc_simulated": 1.3195166458879912,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 1.3195166458879912,
+   "variants": {
+    "base": {
+     "wall_kWh": 1499.0196652896107,
+     "roof_kWh": 899.8268728225887,
+     "wall_WK": 118.77844302323722,
+     "roof_WK": 63.29221618033495,
+     "heating_kWh": 3296.8006813183183
+    },
+    "tplus1": {
+     "wall_kWh": 1593.0803578185173,
+     "roof_kWh": 949.8509061687301,
+     "wall_WK": 118.77844302323722,
+     "roof_WK": 63.29221618033495,
+     "heating_kWh": 3507.714920687208
+    },
+    "tminus1": {
+     "wall_kWh": 1405.4374292155644,
+     "roof_kWh": 850.014167322063,
+     "wall_WK": 118.77844302323722,
+     "roof_WK": 63.29221618033495,
+     "heating_kWh": 3086.839826445485
+    },
+    "leak167": {
+     "wall_kWh": 1498.9869450363162,
+     "roof_kWh": 899.8103468596755,
+     "wall_WK": 118.77844302323722,
+     "roof_WK": 63.29221618033495,
+     "heating_kWh": 3770.112918392345
+    },
+    "leak059": {
+     "wall_kWh": 1499.1158398490402,
+     "roof_kWh": 899.8740391996988,
+     "wall_WK": 118.77844302323722,
+     "roof_WK": 63.29221618033495,
+     "heating_kWh": 3007.3118793871254
+    }
+   }
+  },
+  "H016": {
+   "wall_U": 1.1038818076453092,
+   "roof_U": 0.32331220251290116,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7358940849230049,
+   "roof_Rc_simulated": 2.9529856412088153,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 2.9529856412088153,
+   "variants": {
+    "base": {
+     "wall_kWh": 1380.1242078960017,
+     "roof_kWh": 385.7539281098244,
+     "wall_WK": 126.36710021547128,
+     "roof_WK": 29.866301944498282,
+     "heating_kWh": 2514.530175618298
+    },
+    "tplus1": {
+     "wall_kWh": 1480.1885789926932,
+     "roof_kWh": 409.7953895777026,
+     "wall_WK": 126.36710021547128,
+     "roof_WK": 29.866301944498282,
+     "heating_kWh": 2705.2738288076844
+    },
+    "tminus1": {
+     "wall_kWh": 1280.7200022884358,
+     "roof_kWh": 361.8307383926058,
+     "wall_WK": 126.36710021547128,
+     "roof_WK": 29.866301944498282,
+     "heating_kWh": 2324.8829304246337
+    },
+    "leak167": {
+     "wall_kWh": 1379.9707116742534,
+     "roof_kWh": 385.7181891632707,
+     "wall_WK": 126.36710021547128,
+     "roof_WK": 29.866301944498282,
+     "heating_kWh": 2924.446463724414
+    },
+    "leak059": {
+     "wall_kWh": 1380.4334373054753,
+     "roof_kWh": 385.82522312275125,
+     "wall_WK": 126.36710021547128,
+     "roof_WK": 29.866301944498282,
+     "heating_kWh": 2264.0184784611406
+    }
+   }
+  },
+  "H017": {
+   "wall_U": 0.42033170438192036,
+   "roof_U": 0.6023002176329123,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.2090734545481334,
+   "roof_Rc_simulated": 1.520301575068459,
+   "wall_Rc_real_element": 2.2090734545481334,
+   "roof_Rc_real_element": 1.520301575068459,
+   "variants": {
+    "base": {
+     "wall_kWh": 581.6397737315604,
+     "roof_kWh": 746.4214520081719,
+     "wall_WK": 48.117559546227106,
+     "roof_WK": 55.63811084533313,
+     "heating_kWh": 2114.4358018567973
+    },
+    "tplus1": {
+     "wall_kWh": 620.946896739021,
+     "roof_kWh": 791.2542131142255,
+     "wall_WK": 48.117559546227106,
+     "roof_WK": 55.63811084533313,
+     "heating_kWh": 2264.8118005369815
+    },
+    "tminus1": {
+     "wall_kWh": 542.6438686452341,
+     "roof_kWh": 701.9496678165178,
+     "wall_WK": 48.117559546227106,
+     "roof_WK": 55.63811084533313,
+     "heating_kWh": 1965.273295823096
+    },
+    "leak167": {
+     "wall_kWh": 580.0996949493938,
+     "roof_kWh": 744.7509241570963,
+     "wall_WK": 48.117559546227106,
+     "roof_WK": 55.63811084533313,
+     "heating_kWh": 2527.9562686388354
+    },
+    "leak059": {
+     "wall_kWh": 583.3833203575062,
+     "roof_kWh": 748.372866222287,
+     "wall_WK": 48.117559546227106,
+     "roof_WK": 55.63811084533313,
+     "heating_kWh": 1863.3966051541718
+    }
+   }
+  },
+  "H018": {
+   "wall_U": 0.5494934291621091,
+   "roof_U": 0.3479658685089344,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6498579763271102,
+   "roof_Rc_simulated": 2.7338450822349083,
+   "wall_Rc_real_element": 1.6498579763271102,
+   "roof_Rc_real_element": 2.7338450822349083,
+   "variants": {
+    "base": {
+     "wall_kWh": 875.1803102671765,
+     "roof_kWh": 499.1754764651421,
+     "wall_WK": 62.903374935392044,
+     "roof_WK": 32.14371005638963,
+     "heating_kWh": 2052.560691582782
+    },
+    "tplus1": {
+     "wall_kWh": 928.6088490836204,
+     "roof_kWh": 526.501469477417,
+     "wall_WK": 62.903374935392044,
+     "roof_WK": 32.14371005638963,
+     "heating_kWh": 2184.1008599219085
+    },
+    "tminus1": {
+     "wall_kWh": 821.8977828336709,
+     "roof_kWh": 471.91198926893316,
+     "wall_WK": 62.903374935392044,
+     "roof_WK": 32.14371005638963,
+     "heating_kWh": 1921.2703631374923
+    },
+    "leak167": {
+     "wall_kWh": 875.180329646147,
+     "roof_kWh": 499.175487462079,
+     "wall_WK": 62.903374935392044,
+     "roof_WK": 32.14371005638963,
+     "heating_kWh": 2525.4605056814335
+    },
+    "leak059": {
+     "wall_kWh": 875.1802909844647,
+     "roof_kWh": 499.1754641028262,
+     "wall_WK": 62.903374935392044,
+     "roof_WK": 32.14371005638963,
+     "heating_kWh": 1763.17419134735
+    }
+   }
+  },
+  "H019": {
+   "wall_U": 1.1052889418724656,
+   "roof_U": 1.3275507735464538,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7347407986421215,
+   "roof_Rc_simulated": 0.6132668579813139,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1355.500898281206,
+     "roof_kWh": 1454.7167749064429,
+     "wall_WK": 126.52818219967301,
+     "roof_WK": 122.63388743519056,
+     "heating_kWh": 3459.246123193755
+    },
+    "tplus1": {
+     "wall_kWh": 1452.3946099841219,
+     "roof_kWh": 1546.5101185001022,
+     "wall_WK": 126.52818219967301,
+     "roof_WK": 122.63388743519056,
+     "heating_kWh": 3705.0004004470466
+    },
+    "tminus1": {
+     "wall_kWh": 1259.1086474018662,
+     "roof_kWh": 1363.3933338315455,
+     "wall_WK": 126.52818219967301,
+     "roof_WK": 122.63388743519056,
+     "heating_kWh": 3214.572569789051
+    },
+    "leak167": {
+     "wall_kWh": 1355.500935564708,
+     "roof_kWh": 1454.7168061365014,
+     "wall_WK": 126.52818219967301,
+     "roof_WK": 122.63388743519056,
+     "heating_kWh": 3882.636137914836
+    },
+    "leak059": {
+     "wall_kWh": 1355.5008543163185,
+     "roof_kWh": 1454.7167346235206,
+     "wall_WK": 126.52818219967301,
+     "roof_WK": 122.63388743519056,
+     "heating_kWh": 3200.156562001174
+    }
+   }
+  },
+  "H020": {
+   "wall_U": 0.5640899824173133,
+   "roof_U": 0.6671007781568756,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.602766812334917,
+   "roof_Rc_simulated": 1.359023884761291,
+   "wall_Rc_real_element": 1.602766812334917,
+   "roof_Rc_real_element": 1.359023884761291,
+   "variants": {
+    "base": {
+     "wall_kWh": 784.2735070965376,
+     "roof_kWh": 827.9530279735084,
+     "wall_WK": 64.5743184143279,
+     "roof_WK": 61.62413021527695,
+     "heating_kWh": 2418.8691822747014
+    },
+    "tplus1": {
+     "wall_kWh": 837.2083848579728,
+     "roof_kWh": 877.8689071145255,
+     "wall_WK": 64.5743184143279,
+     "roof_WK": 61.62413021527695,
+     "heating_kWh": 2588.988010216228
+    },
+    "tminus1": {
+     "wall_kWh": 731.5535980472646,
+     "roof_kWh": 778.2371575791078,
+     "wall_WK": 64.5743184143279,
+     "roof_WK": 61.62413021527695,
+     "heating_kWh": 2249.422579029171
+    },
+    "leak167": {
+     "wall_kWh": 784.2315093021542,
+     "roof_kWh": 827.9165937531427,
+     "wall_WK": 64.5743184143279,
+     "roof_WK": 61.62413021527695,
+     "heating_kWh": 2850.1203643853423
+    },
+    "leak059": {
+     "wall_kWh": 784.3679606687363,
+     "roof_kWh": 828.0331020110375,
+     "wall_WK": 64.5743184143279,
+     "roof_WK": 61.62413021527695,
+     "heating_kWh": 2155.1468957186826
+    }
+   }
+  },
+  "H021": {
+   "wall_U": 0.6911647399928686,
+   "roof_U": 1.2767841851685378,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.2768330661808904,
+   "roof_Rc_simulated": 0.6432177212220076,
+   "wall_Rc_real_element": 1.2768330661808904,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 994.7370957455646,
+     "roof_kWh": 1590.7388592813813,
+     "wall_WK": 79.12122779737172,
+     "roof_WK": 117.94427088065795,
+     "heating_kWh": 3469.211086613031
+    },
+    "tplus1": {
+     "wall_kWh": 1057.609093166485,
+     "roof_kWh": 1681.585509681496,
+     "wall_WK": 79.12122779737172,
+     "roof_WK": 117.94427088065795,
+     "heating_kWh": 3689.568431350505
+    },
+    "tminus1": {
+     "wall_kWh": 932.0841414122624,
+     "roof_kWh": 1500.2762810910267,
+     "wall_WK": 79.12122779737172,
+     "roof_WK": 117.94427088065795,
+     "heating_kWh": 3249.6565396052674
+    },
+    "leak167": {
+     "wall_kWh": 994.7371232381137,
+     "roof_kWh": 1590.7388932240392,
+     "wall_WK": 79.12122779737172,
+     "roof_WK": 117.94427088065795,
+     "heating_kWh": 3939.023408148334
+    },
+    "leak059": {
+     "wall_kWh": 994.7370653664708,
+     "roof_kWh": 1590.7388137919768,
+     "wall_WK": 79.12122779737172,
+     "roof_WK": 117.94427088065795,
+     "heating_kWh": 3181.713746482508
+    }
+   }
+  },
+  "H022": {
+   "wall_U": 0.5279157671969772,
+   "roof_U": 0.6662626272155125,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.7242415857544895,
+   "roof_Rc_simulated": 1.360909640060803,
+   "wall_Rc_real_element": 1.7242415857544895,
+   "roof_Rc_real_element": 1.360909640060803,
+   "variants": {
+    "base": {
+     "wall_kWh": 817.9033542931054,
+     "roof_kWh": 913.0357964940091,
+     "wall_WK": 60.43326758052973,
+     "roof_WK": 61.54670514781815,
+     "heating_kWh": 2649.703162551848
+    },
+    "tplus1": {
+     "wall_kWh": 867.601567102032,
+     "roof_kWh": 963.0185414333112,
+     "wall_WK": 60.43326758052973,
+     "roof_WK": 61.54670514781815,
+     "heating_kWh": 2816.7578938021693
+    },
+    "tminus1": {
+     "wall_kWh": 768.43047023588,
+     "roof_kWh": 863.279528697944,
+     "wall_WK": 60.43326758052973,
+     "roof_WK": 61.54670514781815,
+     "heating_kWh": 2483.4337118027315
+    },
+    "leak167": {
+     "wall_kWh": 817.5538037291841,
+     "roof_kWh": 912.7069364174943,
+     "wall_WK": 60.43326758052973,
+     "roof_WK": 61.54670514781815,
+     "heating_kWh": 3123.6873887877073
+    },
+    "leak059": {
+     "wall_kWh": 818.4190774998236,
+     "roof_kWh": 913.5499517146541,
+     "wall_WK": 60.43326758052973,
+     "roof_WK": 61.54670514781815,
+     "heating_kWh": 2360.449138170229
+    }
+   }
+  },
+  "H023": {
+   "wall_U": 1.0461415923468813,
+   "roof_U": 1.3088970134836269,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7858935495114301,
+   "roof_Rc_simulated": 0.6240020488231552,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1458.9478025840808,
+     "roof_kWh": 1608.524102688394,
+     "wall_WK": 119.75727702376254,
+     "roof_WK": 120.91072689220306,
+     "heating_kWh": 3952.6546528474055
+    },
+    "tplus1": {
+     "wall_kWh": 1551.416893775438,
+     "roof_kWh": 1699.6808862088296,
+     "wall_WK": 119.75727702376254,
+     "roof_WK": 120.91072689220306,
+     "heating_kWh": 4202.398307238539
+    },
+    "tminus1": {
+     "wall_kWh": 1366.9777686315201,
+     "roof_kWh": 1517.8590809091083,
+     "wall_WK": 119.75727702376254,
+     "roof_WK": 120.91072689220306,
+     "heating_kWh": 3704.170408824165
+    },
+    "leak167": {
+     "wall_kWh": 1458.94172245462,
+     "roof_kWh": 1608.518122897622,
+     "wall_WK": 119.75727702376254,
+     "roof_WK": 120.91072689220306,
+     "heating_kWh": 4426.755897626217
+    },
+    "leak059": {
+     "wall_kWh": 1459.0032523147383,
+     "roof_kWh": 1608.578206779211,
+     "wall_WK": 119.75727702376254,
+     "roof_WK": 120.91072689220306,
+     "heating_kWh": 3662.6645574670674
+    }
+   }
+  },
+  "H024": {
+   "wall_U": 1.0392772989680152,
+   "roof_U": 1.200736138523932,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7922071039105569,
+   "roof_Rc_simulated": 0.6928224394322824,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1260.1085253409908,
+     "roof_kWh": 1310.954996252164,
+     "wall_WK": 118.97148560722869,
+     "roof_WK": 110.91925324840061,
+     "heating_kWh": 3203.887004679504
+    },
+    "tplus1": {
+     "wall_kWh": 1352.069223699657,
+     "roof_kWh": 1394.9619128737972,
+     "wall_WK": 118.97148560722869,
+     "roof_WK": 110.91925324840061,
+     "heating_kWh": 3437.0421554928225
+    },
+    "tminus1": {
+     "wall_kWh": 1168.6139493635446,
+     "roof_kWh": 1227.3663688007791,
+     "wall_WK": 118.97148560722869,
+     "roof_WK": 110.91925324840061,
+     "heating_kWh": 2971.728486118036
+    },
+    "leak167": {
+     "wall_kWh": 1260.1085600946549,
+     "roof_kWh": 1310.9550256688099,
+     "wall_WK": 118.97148560722869,
+     "roof_WK": 110.91925324840061,
+     "heating_kWh": 3618.441663535398
+    },
+    "leak059": {
+     "wall_kWh": 1260.1084857210626,
+     "roof_kWh": 1310.9549589228714,
+     "wall_WK": 118.97148560722869,
+     "roof_WK": 110.91925324840061,
+     "heating_kWh": 2950.2041650398687
+    }
+   }
+  },
+  "H025": {
+   "wall_U": 0.7022075212637887,
+   "roof_U": 0.7189610482657338,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.2540804459061663,
+   "roof_Rc_simulated": 1.2508959357564415,
+   "wall_Rc_real_element": 1.2540804459061663,
+   "roof_Rc_real_element": 1.2508959357564415,
+   "variants": {
+    "base": {
+     "wall_kWh": 1069.8149015110116,
+     "roof_kWh": 974.6763094979615,
+     "wall_WK": 80.38535248703982,
+     "roof_WK": 66.4147767604923,
+     "heating_kWh": 2720.6732444445315
+    },
+    "tplus1": {
+     "wall_kWh": 1135.911531736134,
+     "roof_kWh": 1028.7380689225593,
+     "wall_WK": 80.38535248703982,
+     "roof_WK": 66.4147767604923,
+     "heating_kWh": 2891.302236919604
+    },
+    "tminus1": {
+     "wall_kWh": 1003.9313813098873,
+     "roof_kWh": 920.7821478635503,
+     "wall_WK": 80.38535248703982,
+     "roof_WK": 66.4147767604923,
+     "heating_kWh": 2550.464430974372
+    },
+    "leak167": {
+     "wall_kWh": 1069.814924763002,
+     "roof_kWh": 974.6763278065885,
+     "wall_WK": 80.38535248703982,
+     "roof_WK": 66.4147767604923,
+     "heating_kWh": 3196.14531545946
+    },
+    "leak059": {
+     "wall_kWh": 1069.8148779978847,
+     "roof_kWh": 974.6762882122639,
+     "wall_WK": 80.38535248703982,
+     "roof_WK": 66.4147767604923,
+     "heating_kWh": 2429.7126663910904
+    }
+   }
+  },
+  "H026": {
+   "wall_U": 0.6829569367612295,
+   "roof_U": 0.8817329516798369,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.2942211626728273,
+   "roof_Rc_simulated": 0.9941302353448922,
+   "wall_Rc_real_element": 1.2942211626728273,
+   "roof_Rc_real_element": 0.9941302353448922,
+   "variants": {
+    "base": {
+     "wall_kWh": 871.8306537544445,
+     "roof_kWh": 1009.6248913395262,
+     "wall_WK": 78.1816378101666,
+     "roof_WK": 81.45100112091474,
+     "heating_kWh": 2630.8459196679296
+    },
+    "tplus1": {
+     "wall_kWh": 934.5678368925583,
+     "roof_kWh": 1073.8436225949802,
+     "wall_WK": 78.1816378101666,
+     "roof_WK": 81.45100112091474,
+     "heating_kWh": 2824.4932625590436
+    },
+    "tminus1": {
+     "wall_kWh": 809.3538124032032,
+     "roof_kWh": 945.6803279585836,
+     "wall_WK": 78.1816378101666,
+     "roof_WK": 81.45100112091474,
+     "heating_kWh": 2437.9595797233287
+    },
+    "leak167": {
+     "wall_kWh": 871.8306795195531,
+     "roof_kWh": 1009.6249173801389,
+     "wall_WK": 78.1816378101666,
+     "roof_WK": 81.45100112091474,
+     "heating_kWh": 3042.8456143507597
+    },
+    "leak059": {
+     "wall_kWh": 871.8306229440891,
+     "roof_kWh": 1009.6248570977621,
+     "wall_WK": 78.1816378101666,
+     "roof_WK": 81.45100112091474,
+     "heating_kWh": 2378.7264738693216
+    }
+   }
+  },
+  "H027": {
+   "wall_U": 0.786424804973975,
+   "roof_U": 0.5624060564632791,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.1015773888046332,
+   "roof_Rc_simulated": 1.6380747353407856,
+   "wall_Rc_real_element": 1.1015773888046332,
+   "roof_Rc_real_element": 1.6380747353407856,
+   "variants": {
+    "base": {
+     "wall_kWh": 1193.3073682864988,
+     "roof_kWh": 770.1872362653389,
+     "wall_WK": 90.02614360867355,
+     "roof_WK": 51.95284609487201,
+     "heating_kWh": 2883.0033696296596
+    },
+    "tplus1": {
+     "wall_kWh": 1266.2520994623346,
+     "roof_kWh": 812.1568512908236,
+     "wall_WK": 90.02614360867355,
+     "roof_WK": 51.95284609487201,
+     "heating_kWh": 3065.157222853152
+    },
+    "tminus1": {
+     "wall_kWh": 1120.8099585982238,
+     "roof_kWh": 728.4483075387784,
+     "wall_WK": 90.02614360867355,
+     "roof_WK": 51.95284609487201,
+     "heating_kWh": 2701.9302867195856
+    },
+    "leak167": {
+     "wall_kWh": 1193.0739013407515,
+     "roof_kWh": 770.0532639904949,
+     "wall_WK": 90.02614360867355,
+     "roof_WK": 51.95284609487201,
+     "heating_kWh": 3360.028144158893
+    },
+    "leak059": {
+     "wall_kWh": 1193.900223455219,
+     "roof_kWh": 770.5126535706097,
+     "wall_WK": 90.02614360867355,
+     "roof_WK": 51.95284609487201,
+     "heating_kWh": 2592.0826405024163
+    }
+   }
+  },
+  "H028": {
+   "wall_U": 0.4666513750526024,
+   "roof_U": 0.27921589485463444,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.9729273617532508,
+   "roof_Rc_simulated": 3.441457998731128,
+   "wall_Rc_real_element": 1.9729273617532508,
+   "roof_Rc_real_element": 3.441457998731128,
+   "variants": {
+    "base": {
+     "wall_kWh": 682.8305733163854,
+     "roof_kWh": 373.2166366255742,
+     "wall_WK": 53.42001350918836,
+     "roof_WK": 25.792859529015267,
+     "heating_kWh": 1655.8188812063422
+    },
+    "tplus1": {
+     "wall_kWh": 728.1483775565981,
+     "roof_kWh": 395.14446709461964,
+     "wall_WK": 53.42001350918836,
+     "roof_WK": 25.792859529015267,
+     "heating_kWh": 1773.4869405443574
+    },
+    "tminus1": {
+     "wall_kWh": 637.763556832696,
+     "roof_kWh": 351.39917939251626,
+     "wall_WK": 53.42001350918836,
+     "roof_WK": 25.792859529015267,
+     "heating_kWh": 1538.7056103645934
+    },
+    "leak167": {
+     "wall_kWh": 682.033023066381,
+     "roof_kWh": 372.83523910767167,
+     "wall_WK": 53.42001350918836,
+     "roof_WK": 25.792859529015267,
+     "heating_kWh": 2083.4285257797223
+    },
+    "leak059": {
+     "wall_kWh": 684.0885567454242,
+     "roof_kWh": 373.81931308061894,
+     "wall_WK": 53.42001350918836,
+     "roof_WK": 25.792859529015267,
+     "heating_kWh": 1395.6028144737493
+    }
+   }
+  },
+  "H029": {
+   "wall_U": 1.0623143060142315,
+   "roof_U": 0.3691073531137965,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7713409895155863,
+   "roof_Rc_simulated": 2.5692389018099515,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 2.5692389018099515,
+   "variants": {
+    "base": {
+     "wall_kWh": 1553.2167199849744,
+     "roof_kWh": 500.38199581250865,
+     "wall_WK": 121.60865179468804,
+     "roof_WK": 34.096676748819306,
+     "heating_kWh": 2712.16140719995
+    },
+    "tplus1": {
+     "wall_kWh": 1651.7450511824397,
+     "roof_kWh": 528.3462788067311,
+     "wall_WK": 121.60865179468804,
+     "roof_WK": 34.096676748819306,
+     "heating_kWh": 2889.075534742826
+    },
+    "tminus1": {
+     "wall_kWh": 1455.0901396890174,
+     "roof_kWh": 472.49444011322873,
+     "wall_WK": 121.60865179468804,
+     "roof_WK": 34.096676748819306,
+     "heating_kWh": 2535.7692368542484
+    },
+    "leak167": {
+     "wall_kWh": 1553.2167509943129,
+     "roof_kWh": 500.382005327058,
+     "wall_WK": 121.60865179468804,
+     "roof_WK": 34.096676748819306,
+     "heating_kWh": 3178.401173444485
+    },
+    "leak059": {
+     "wall_kWh": 1553.2166868422955,
+     "roof_kWh": 500.38198481005213,
+     "wall_WK": 121.60865179468804,
+     "roof_WK": 34.096676748819306,
+     "heating_kWh": 2426.8504523546126
+    }
+   }
+  },
+  "H030": {
+   "wall_U": 0.6004779390483558,
+   "roof_U": 0.3190359296404871,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.4953401148838397,
+   "roof_Rc_simulated": 2.994443199318875,
+   "wall_Rc_real_element": 1.4953401148838397,
+   "roof_Rc_real_element": 2.994443199318875,
+   "variants": {
+    "base": {
+     "wall_kWh": 846.8649377788375,
+     "roof_kWh": 414.78204149173484,
+     "wall_WK": 68.73983734070615,
+     "roof_WK": 29.471276777455635,
+     "heating_kWh": 1946.4528989542237
+    },
+    "tplus1": {
+     "wall_kWh": 903.9546718316808,
+     "roof_kWh": 439.3599366488287,
+     "wall_WK": 68.73983734070615,
+     "roof_WK": 29.471276777455635,
+     "heating_kWh": 2086.1583543901343
+    },
+    "tminus1": {
+     "wall_kWh": 790.1166215846923,
+     "roof_kWh": 390.3334120388602,
+     "wall_WK": 68.73983734070615,
+     "roof_WK": 29.471276777455635,
+     "heating_kWh": 1807.487996738624
+    },
+    "leak167": {
+     "wall_kWh": 846.1414126297054,
+     "roof_kWh": 414.46820811878825,
+     "wall_WK": 68.73983734070615,
+     "roof_WK": 29.471276777455635,
+     "heating_kWh": 2372.1400979439677
+    },
+    "leak059": {
+     "wall_kWh": 847.963464321208,
+     "roof_kWh": 415.2431455602139,
+     "wall_WK": 68.73983734070615,
+     "roof_WK": 29.471276777455635,
+     "heating_kWh": 1687.0977918831486
+    }
+   }
+  },
+  "H031": {
+   "wall_U": 1.044431828986418,
+   "roof_U": 1.3414949428515415,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7874583732960938,
+   "roof_Rc_simulated": 0.6054370255577374,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1470.175378290508,
+     "roof_kWh": 1656.2713822898163,
+     "wall_WK": 119.56155150639283,
+     "roof_WK": 123.92199461949745,
+     "heating_kWh": 3888.8885549082074
+    },
+    "tplus1": {
+     "wall_kWh": 1562.935151025937,
+     "roof_kWh": 1750.0929800101821,
+     "wall_WK": 119.56155150639283,
+     "roof_WK": 123.92199461949745,
+     "heating_kWh": 4132.781113669897
+    },
+    "tminus1": {
+     "wall_kWh": 1377.8153424437953,
+     "roof_kWh": 1562.8653319526502,
+     "wall_WK": 119.56155150639283,
+     "roof_WK": 123.92199461949745,
+     "heating_kWh": 3645.909256789959
+    },
+    "leak167": {
+     "wall_kWh": 1470.175413804824,
+     "roof_kWh": 1656.2714139396076,
+     "wall_WK": 119.56155150639283,
+     "roof_WK": 123.92199461949745,
+     "heating_kWh": 4365.192567176911
+    },
+    "leak059": {
+     "wall_kWh": 1470.1753370484457,
+     "roof_kWh": 1656.2713413810434,
+     "wall_WK": 119.56155150639283,
+     "roof_WK": 123.92199461949745,
+     "heating_kWh": 3597.418785930006
+    }
+   }
+  },
+  "H032": {
+   "wall_U": 1.0472655148685075,
+   "roof_U": 0.3539933461432175,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7848676871362062,
+   "roof_Rc_simulated": 2.6849118546861703,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 2.6849118546861703,
+   "variants": {
+    "base": {
+     "wall_kWh": 1524.219269632529,
+     "roof_kWh": 478.9341268633916,
+     "wall_WK": 119.88593828889175,
+     "roof_WK": 32.700504589939676,
+     "heating_kWh": 2895.8817309445244
+    },
+    "tplus1": {
+     "wall_kWh": 1620.511482738541,
+     "roof_kWh": 505.4968655271035,
+     "wall_WK": 119.88593828889175,
+     "roof_WK": 32.700504589939676,
+     "heating_kWh": 3085.981583203941
+    },
+    "tminus1": {
+     "wall_kWh": 1428.4009213908419,
+     "roof_kWh": 452.4658181130115,
+     "wall_WK": 119.88593828889175,
+     "roof_WK": 32.700504589939676,
+     "heating_kWh": 2706.606374457253
+    },
+    "leak167": {
+     "wall_kWh": 1524.2182071609416,
+     "roof_kWh": 478.93385687415133,
+     "wall_WK": 119.88593828889175,
+     "roof_WK": 32.700504589939676,
+     "heating_kWh": 3363.7301009357134
+    },
+    "leak059": {
+     "wall_kWh": 1524.2772624089405,
+     "roof_kWh": 478.9485880184228,
+     "wall_WK": 119.88593828889175,
+     "roof_WK": 32.700504589939676,
+     "heating_kWh": 2609.692513684109
+    }
+   }
+  },
+  "H033": {
+   "wall_U": 0.44817202998260963,
+   "roof_U": 1.253499973302692,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.0612860533460844,
+   "roof_Rc_simulated": 0.6577662714784299,
+   "wall_Rc_real_element": 2.0612860533460844,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 706.774502404093,
+     "roof_kWh": 1681.959673127544,
+     "wall_WK": 51.304586627249584,
+     "roof_WK": 115.79336752247966,
+     "heating_kWh": 3092.731323292973
+    },
+    "tplus1": {
+     "wall_kWh": 748.7883662050085,
+     "roof_kWh": 1773.5808229034078,
+     "wall_WK": 51.304586627249584,
+     "roof_WK": 115.79336752247966,
+     "heating_kWh": 3276.660551544193
+    },
+    "tminus1": {
+     "wall_kWh": 664.9823350753129,
+     "roof_kWh": 1590.9123628091593,
+     "wall_WK": 51.304586627249584,
+     "roof_WK": 115.79336752247966,
+     "heating_kWh": 2909.7740183694823
+    },
+    "leak167": {
+     "wall_kWh": 706.7051411918414,
+     "roof_kWh": 1681.812211068759,
+     "wall_WK": 51.304586627249584,
+     "roof_WK": 115.79336752247966,
+     "heating_kWh": 3583.9070039977537
+    },
+    "leak059": {
+     "wall_kWh": 707.0430742642437,
+     "roof_kWh": 1682.5518141510324,
+     "wall_WK": 51.304586627249584,
+     "roof_WK": 115.79336752247966,
+     "heating_kWh": 2793.0723560912575
+    }
+   }
+  },
+  "H034": {
+   "wall_U": 1.0275844152182134,
+   "roof_U": 0.33180645589434904,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.8031560591911511,
+   "roof_Rc_simulated": 2.8738051331900887,
+   "wall_Rc_real_element": 0.8031560591911511,
+   "roof_Rc_real_element": 2.8738051331900887,
+   "variants": {
+    "base": {
+     "wall_kWh": 1468.7748776866995,
+     "roof_kWh": 442.5308028357242,
+     "wall_WK": 117.63294030067007,
+     "roof_WK": 30.650967460713296,
+     "heating_kWh": 2782.4344513816445
+    },
+    "tplus1": {
+     "wall_kWh": 1563.2677886908127,
+     "roof_kWh": 467.4337238189633,
+     "wall_WK": 117.63294030067007,
+     "roof_WK": 30.650967460713296,
+     "heating_kWh": 2968.989191039641
+    },
+    "tminus1": {
+     "wall_kWh": 1374.7383439308896,
+     "roof_kWh": 417.713538151878,
+     "wall_WK": 117.63294030067007,
+     "roof_WK": 30.650967460713296,
+     "heating_kWh": 2596.6703947149726
+    },
+    "leak167": {
+     "wall_kWh": 1468.6694758834074,
+     "roof_kWh": 442.503361596257,
+     "wall_WK": 117.63294030067007,
+     "roof_WK": 30.650967460713296,
+     "heating_kWh": 3240.8418396187935
+    },
+    "leak059": {
+     "wall_kWh": 1468.9331931117104,
+     "roof_kWh": 442.57067372524455,
+     "wall_WK": 117.63294030067007,
+     "roof_WK": 30.650967460713296,
+     "heating_kWh": 2502.0583450729287
+    }
+   }
+  },
+  "H035": {
+   "wall_U": 1.1007478717573573,
+   "roof_U": 0.4312208104112187,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7384732531923843,
+   "roof_Rc_simulated": 2.1789975433847566,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 2.1789975433847566,
+   "variants": {
+    "base": {
+     "wall_kWh": 1615.240818073794,
+     "roof_kWh": 585.8879699369581,
+     "wall_WK": 126.00834225091488,
+     "roof_WK": 39.83447215537371,
+     "heating_kWh": 2869.543625743453
+    },
+    "tplus1": {
+     "wall_kWh": 1716.8449897996582,
+     "roof_kWh": 618.3221889709783,
+     "wall_WK": 126.00834225091488,
+     "roof_WK": 39.83447215537371,
+     "heating_kWh": 3053.955485665608
+    },
+    "tminus1": {
+     "wall_kWh": 1514.053313892176,
+     "roof_kWh": 553.5457602481379,
+     "wall_WK": 126.00834225091488,
+     "roof_WK": 39.83447215537371,
+     "heating_kWh": 2685.681760768468
+    },
+    "leak167": {
+     "wall_kWh": 1615.240850091716,
+     "roof_kWh": 585.8879805344162,
+     "wall_WK": 126.00834225091488,
+     "roof_WK": 39.83447215537371,
+     "heating_kWh": 3341.637645759631
+    },
+    "leak059": {
+     "wall_kWh": 1615.2407846783772,
+     "roof_kWh": 585.8879578382953,
+     "wall_WK": 126.00834225091488,
+     "roof_WK": 39.83447215537371,
+     "heating_kWh": 2580.6502174362304
+    }
+   }
+  },
+  "H036": {
+   "wall_U": 0.43773459856290126,
+   "roof_U": 0.970873786407767,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.1144892847927412,
+   "roof_Rc_simulated": 0.89,
+   "wall_Rc_real_element": 2.1144892847927412,
+   "roof_Rc_real_element": 0.89,
+   "variants": {
+    "base": {
+     "wall_kWh": 641.9170712987932,
+     "roof_kWh": 1234.7812237747985,
+     "wall_WK": 50.10975948808344,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2507.3907095848326
+    },
+    "tplus1": {
+     "wall_kWh": 683.4865408198903,
+     "roof_kWh": 1307.2377185489781,
+     "wall_WK": 50.10975948808344,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2671.8883810281513
+    },
+    "tminus1": {
+     "wall_kWh": 600.4663576393637,
+     "roof_kWh": 1162.583346600953,
+     "wall_WK": 50.10975948808344,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2343.309785907572
+    },
+    "leak167": {
+     "wall_kWh": 641.9170878342686,
+     "roof_kWh": 1234.7812480490709,
+     "wall_WK": 50.10975948808344,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2958.3923977752484
+    },
+    "leak059": {
+     "wall_kWh": 641.9170550416773,
+     "roof_kWh": 1234.781194702411,
+     "wall_WK": 50.10975948808344,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2231.404541544301
+    }
+   }
+  },
+  "H037": {
+   "wall_U": 1.0452212541830779,
+   "roof_U": 0.3857518291353226,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7867352328494106,
+   "roof_Rc_simulated": 2.4523402676833395,
+   "wall_Rc_real_element": 0.7867352328494106,
+   "roof_Rc_real_element": 2.4523402676833395,
+   "variants": {
+    "base": {
+     "wall_kWh": 1609.0220497680116,
+     "roof_kWh": 548.0042775354079,
+     "wall_WK": 119.65192112046566,
+     "roof_WK": 35.63422758266704,
+     "heating_kWh": 2967.5581769976043
+    },
+    "tplus1": {
+     "wall_kWh": 1705.893063470386,
+     "roof_kWh": 577.0950432310107,
+     "wall_WK": 119.65192112046566,
+     "roof_WK": 35.63422758266704,
+     "heating_kWh": 3151.6473153946345
+    },
+    "tminus1": {
+     "wall_kWh": 1512.5651972688297,
+     "roof_kWh": 519.0010643757347,
+     "wall_WK": 119.65192112046566,
+     "roof_WK": 35.63422758266704,
+     "heating_kWh": 2784.0879973928813
+    },
+    "leak167": {
+     "wall_kWh": 1609.0220853812928,
+     "roof_kWh": 548.0042893079569,
+     "wall_WK": 119.65192112046566,
+     "roof_WK": 35.63422758266704,
+     "heating_kWh": 3458.50978827857
+    },
+    "leak059": {
+     "wall_kWh": 1609.0500672580793,
+     "roof_kWh": 548.0122067138782,
+     "wall_WK": 119.65192112046566,
+     "roof_WK": 35.63422758266704,
+     "heating_kWh": 2667.1747473921496
+    }
+   }
+  },
+  "H038": {
+   "wall_U": 0.4489895831105687,
+   "roof_U": 1.2529886331537854,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.0572231642259258,
+   "roof_Rc_simulated": 0.6580918370208911,
+   "wall_Rc_real_element": 2.0572231642259258,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 600.4846032631872,
+     "roof_kWh": 1448.3425724589824,
+     "wall_WK": 51.39817619212578,
+     "roof_WK": 115.74613194286067,
+     "heating_kWh": 2624.736322893688
+    },
+    "tplus1": {
+     "wall_kWh": 642.1176071712947,
+     "roof_kWh": 1538.6827542609649,
+     "wall_WK": 51.39817619212578,
+     "roof_WK": 115.74613194286067,
+     "heating_kWh": 2806.6966019765377
+    },
+    "tminus1": {
+     "wall_kWh": 559.0629797722494,
+     "roof_kWh": 1358.559356487742,
+     "wall_WK": 51.39817619212578,
+     "roof_WK": 115.74613194286067,
+     "heating_kWh": 2443.66417221728
+    },
+    "leak167": {
+     "wall_kWh": 600.1512353451654,
+     "roof_kWh": 1447.63838214291,
+     "wall_WK": 51.39817619212578,
+     "roof_WK": 115.74613194286067,
+     "heating_kWh": 3046.2896143140824
+    },
+    "leak059": {
+     "wall_kWh": 600.8488534232644,
+     "roof_kWh": 1449.1412806718693,
+     "wall_WK": 51.39817619212578,
+     "roof_WK": 115.74613194286067,
+     "heating_kWh": 2367.2800097837567
+    }
+   }
+  },
+  "H039": {
+   "wall_U": 1.0640857192448734,
+   "roof_U": 0.3371648388050053,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7697739128663885,
+   "roof_Rc_simulated": 2.8259083181515745,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 2.8259083181515745,
+   "variants": {
+    "base": {
+     "wall_kWh": 1416.5712941503232,
+     "roof_kWh": 422.1156909183682,
+     "wall_WK": 121.8114346938075,
+     "roof_WK": 31.14595367125545,
+     "heating_kWh": 2425.075578538656
+    },
+    "tplus1": {
+     "wall_kWh": 1514.8418210097934,
+     "roof_kWh": 447.6316634701318,
+     "wall_WK": 121.8114346938075,
+     "roof_WK": 31.14595367125545,
+     "heating_kWh": 2599.238297741662
+    },
+    "tminus1": {
+     "wall_kWh": 1318.7485985203919,
+     "roof_kWh": 396.67837049083573,
+     "wall_WK": 121.8114346938075,
+     "roof_WK": 31.14595367125545,
+     "heating_kWh": 2251.484052808045
+    },
+    "leak167": {
+     "wall_kWh": 1416.5713131889702,
+     "roof_kWh": 422.1156967828,
+     "wall_WK": 121.8114346938075,
+     "roof_WK": 31.14595367125545,
+     "heating_kWh": 2852.689933003475
+    },
+    "leak059": {
+     "wall_kWh": 1416.5712728420185,
+     "roof_kWh": 422.11568372327105,
+     "wall_WK": 121.8114346938075,
+     "roof_WK": 31.14595367125545,
+     "heating_kWh": 2163.4010466145437
+    }
+   }
+  },
+  "H040": {
+   "wall_U": 0.9118175822969272,
+   "roof_U": 0.5642735492273363,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.9267105914770097,
+   "roof_Rc_simulated": 1.632190104195575,
+   "wall_Rc_real_element": 0.9267105914770097,
+   "roof_Rc_real_element": 1.632190104195575,
+   "variants": {
+    "base": {
+     "wall_kWh": 1283.8987932127334,
+     "roof_kWh": 727.8603721744116,
+     "wall_WK": 104.38050795141588,
+     "roof_WK": 52.125357686878104,
+     "heating_kWh": 2638.1659290610987
+    },
+    "tplus1": {
+     "wall_kWh": 1368.4825159275879,
+     "roof_kWh": 770.1601250475271,
+     "wall_WK": 104.38050795141588,
+     "roof_WK": 52.125357686878104,
+     "heating_kWh": 2815.4179999253965
+    },
+    "tminus1": {
+     "wall_kWh": 1199.7232589424282,
+     "roof_kWh": 685.7276762074781,
+     "wall_WK": 104.38050795141588,
+     "roof_WK": 52.125357686878104,
+     "heating_kWh": 2461.575879533766
+    },
+    "leak167": {
+     "wall_kWh": 1283.8808854188092,
+     "roof_kWh": 727.8522075982106,
+     "wall_WK": 104.38050795141588,
+     "roof_WK": 52.125357686878104,
+     "heating_kWh": 3087.477912623086
+    },
+    "leak059": {
+     "wall_kWh": 1283.9736732613155,
+     "roof_kWh": 727.8953712314274,
+     "wall_WK": 104.38050795141588,
+     "roof_WK": 52.125357686878104,
+     "heating_kWh": 2363.331009964054
+    }
+   }
+  },
+  "H041": {
+   "wall_U": 1.1071687841041322,
+   "roof_U": 0.5061015348927926,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7332046552948581,
+   "roof_Rc_simulated": 1.8358880996316873,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.8358880996316873,
+   "variants": {
+    "base": {
+     "wall_kWh": 1555.9005471072944,
+     "roof_kWh": 659.0047563704932,
+     "wall_WK": 126.74337753130457,
+     "roof_WK": 46.75165718522185,
+     "heating_kWh": 2853.100290064334
+    },
+    "tplus1": {
+     "wall_kWh": 1657.3855854803237,
+     "roof_kWh": 696.7490274143944,
+     "wall_WK": 126.74337753130457,
+     "roof_WK": 46.75165718522185,
+     "heating_kWh": 3042.635273325911
+    },
+    "tminus1": {
+     "wall_kWh": 1454.8873507980416,
+     "roof_kWh": 621.3882899146925,
+     "wall_WK": 126.74337753130457,
+     "roof_WK": 46.75165718522185,
+     "heating_kWh": 2664.218661674053
+    },
+    "leak167": {
+     "wall_kWh": 1555.9005657852072,
+     "roof_kWh": 659.0047662229526,
+     "wall_WK": 126.74337753130457,
+     "roof_WK": 46.75165718522185,
+     "heating_kWh": 3309.582452733835
+    },
+    "leak059": {
+     "wall_kWh": 1555.910895080142,
+     "roof_kWh": 659.0082681825008,
+     "wall_WK": 126.74337753130457,
+     "roof_WK": 46.75165718522185,
+     "heating_kWh": 2573.7788509657053
+    }
+   }
+  },
+  "H042": {
+   "wall_U": 0.4879463758958336,
+   "roof_U": 0.40667945232936015,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.8794055277366772,
+   "roof_Rc_simulated": 2.3189390840187407,
+   "wall_Rc_real_element": 1.8794055277366772,
+   "roof_Rc_real_element": 2.3189390840187407,
+   "variants": {
+    "base": {
+     "wall_kWh": 731.0651825062887,
+     "roof_kWh": 550.130390482813,
+     "wall_WK": 55.857763173154005,
+     "roof_WK": 37.5674386041993,
+     "heating_kWh": 2009.1920970314209
+    },
+    "tplus1": {
+     "wall_kWh": 777.4948228377696,
+     "roof_kWh": 581.2494708017435,
+     "wall_WK": 55.857763173154005,
+     "roof_WK": 37.5674386041993,
+     "heating_kWh": 2144.4697756660753
+    },
+    "tminus1": {
+     "wall_kWh": 684.9697768156946,
+     "roof_kWh": 519.225769981437,
+     "wall_WK": 55.857763173154005,
+     "roof_WK": 37.5674386041993,
+     "heating_kWh": 1874.876085603812
+    },
+    "leak167": {
+     "wall_kWh": 729.6292379189911,
+     "roof_kWh": 549.183139277236,
+     "wall_WK": 55.857763173154005,
+     "roof_WK": 37.5674386041993,
+     "heating_kWh": 2451.474367114413
+    },
+    "leak059": {
+     "wall_kWh": 733.0851545210012,
+     "roof_kWh": 551.4756925135159,
+     "wall_WK": 55.857763173154005,
+     "roof_WK": 37.5674386041993,
+     "heating_kWh": 1740.9991708693144
+    }
+   }
+  },
+  "H043": {
+   "wall_U": 0.5737788914173946,
+   "roof_U": 0.929371031763815,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.5728316289742201,
+   "roof_Rc_simulated": 0.9359965243398445,
+   "wall_Rc_real_element": 1.5728316289742201,
+   "roof_Rc_real_element": 0.9359965243398445,
+   "variants": {
+    "base": {
+     "wall_kWh": 832.8049287392055,
+     "roof_kWh": 1181.5746679774907,
+     "wall_WK": 65.68345829335493,
+     "roof_WK": 85.8516184585406,
+     "heating_kWh": 2878.9579757679794
+    },
+    "tplus1": {
+     "wall_kWh": 886.1857600245377,
+     "roof_kWh": 1249.8547189678302,
+     "wall_WK": 65.68345829335493,
+     "roof_WK": 85.8516184585406,
+     "heating_kWh": 3067.7738423406527
+    },
+    "tminus1": {
+     "wall_kWh": 779.5972147356913,
+     "roof_kWh": 1113.5427992778164,
+     "wall_WK": 65.68345829335493,
+     "roof_WK": 85.8516184585406,
+     "heating_kWh": 2690.763647326259
+    },
+    "leak167": {
+     "wall_kWh": 832.8049529622133,
+     "roof_kWh": 1181.5746951461604,
+     "wall_WK": 65.68345829335493,
+     "roof_WK": 85.8516184585406,
+     "heating_kWh": 3336.4432473075476
+    },
+    "leak059": {
+     "wall_kWh": 832.8049018714082,
+     "roof_kWh": 1181.5746322836335,
+     "wall_WK": 65.68345829335493,
+     "roof_WK": 85.8516184585406,
+     "heating_kWh": 2599.0040662820547
+    }
+   }
+  },
+  "H044": {
+   "wall_U": 1.12827649503054,
+   "roof_U": 0.5191022845117893,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7163075712420404,
+   "roof_Rc_simulated": 1.786402618205563,
+   "wall_Rc_real_element": 0.5601804122072993,
+   "roof_Rc_real_element": 1.786402618205563,
+   "variants": {
+    "base": {
+     "wall_kWh": 1653.904038610789,
+     "roof_kWh": 702.6906239121868,
+     "wall_WK": 129.15968714297054,
+     "roof_WK": 47.952614991973,
+     "heating_kWh": 3135.2277075079655
+    },
+    "tplus1": {
+     "wall_kWh": 1756.972054508903,
+     "roof_kWh": 741.1786239434387,
+     "wall_WK": 129.15968714297054,
+     "roof_WK": 47.952614991973,
+     "heating_kWh": 3334.666017130157
+    },
+    "tminus1": {
+     "wall_kWh": 1551.2848881789214,
+     "roof_kWh": 664.3231540479912,
+     "wall_WK": 129.15968714297054,
+     "roof_WK": 47.952614991973,
+     "heating_kWh": 2936.463542202796
+    },
+    "leak167": {
+     "wall_kWh": 1653.9040771023238,
+     "roof_kWh": 702.6906394802904,
+     "wall_WK": 129.15968714297054,
+     "roof_WK": 47.952614991973,
+     "heating_kWh": 3613.3867078789845
+    },
+    "leak059": {
+     "wall_kWh": 1653.9064397164293,
+     "roof_kWh": 702.6914387890695,
+     "wall_WK": 129.15968714297054,
+     "roof_WK": 47.952614991973,
+     "heating_kWh": 2842.6272935562847
+    }
+   }
+  },
+  "H045": {
+   "wall_U": 1.0603434178607396,
+   "roof_U": 0.9658843923857033,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.773090684730723,
+   "roof_Rc_simulated": 0.8953205910388843,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.8953205910388843,
+   "variants": {
+    "base": {
+     "wall_kWh": 1376.4395267407597,
+     "roof_kWh": 1137.528869890247,
+     "wall_WK": 121.38303396216207,
+     "roof_WK": 89.22457823199103,
+     "heating_kWh": 3106.951281038634
+    },
+    "tplus1": {
+     "wall_kWh": 1471.5815287808855,
+     "roof_kWh": 1206.7336172679861,
+     "wall_WK": 121.38303396216207,
+     "roof_WK": 89.22457823199103,
+     "heating_kWh": 3321.324049000481
+    },
+    "tminus1": {
+     "wall_kWh": 1281.8205990990996,
+     "roof_kWh": 1068.665914512979,
+     "wall_WK": 121.38303396216207,
+     "roof_WK": 89.22457823199103,
+     "heating_kWh": 2893.528859094863
+    },
+    "leak167": {
+     "wall_kWh": 1376.360109002877,
+     "roof_kWh": 1137.4731416731083,
+     "wall_WK": 121.38303396216207,
+     "roof_WK": 89.22457823199103,
+     "heating_kWh": 3541.1628480703553
+    },
+    "leak059": {
+     "wall_kWh": 1376.5426053246488,
+     "roof_kWh": 1137.601080777371,
+     "wall_WK": 121.38303396216207,
+     "roof_WK": 89.22457823199103,
+     "heating_kWh": 2841.329525910054
+    }
+   }
+  },
+  "H046": {
+   "wall_U": 0.5800104651421417,
+   "roof_U": 0.4296232348967212,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.5541068223742007,
+   "roof_Rc_simulated": 2.1876208518852427,
+   "wall_Rc_real_element": 1.5541068223742007,
+   "roof_Rc_real_element": 2.1876208518852427,
+   "variants": {
+    "base": {
+     "wall_kWh": 916.0244126187876,
+     "roof_kWh": 608.908960984031,
+     "wall_WK": 66.3968189954893,
+     "roof_WK": 39.686894450838366,
+     "heating_kWh": 2458.334098570547
+    },
+    "tplus1": {
+     "wall_kWh": 970.9163747645729,
+     "roof_kWh": 641.637472002823,
+     "wall_WK": 66.3968189954893,
+     "roof_WK": 39.686894450838366,
+     "heating_kWh": 2613.485526792689
+    },
+    "tminus1": {
+     "wall_kWh": 861.4072153297109,
+     "roof_kWh": 576.3295343545878,
+     "wall_WK": 66.3968189954893,
+     "roof_WK": 39.686894450838366,
+     "heating_kWh": 2303.9673739303653
+    },
+    "leak167": {
+     "wall_kWh": 915.3885104568149,
+     "roof_kWh": 608.5345031212587,
+     "wall_WK": 66.3968189954893,
+     "roof_WK": 39.686894450838366,
+     "heating_kWh": 2935.038906050494
+    },
+    "leak059": {
+     "wall_kWh": 916.9445051199689,
+     "roof_kWh": 609.4451584459609,
+     "wall_WK": 66.3968189954893,
+     "roof_WK": 39.686894450838366,
+     "heating_kWh": 2167.730578124406
+    }
+   }
+  },
+  "H047": {
+   "wall_U": 0.6503136175879485,
+   "roof_U": 0.31535333601416643,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3677196062863621,
+   "roof_Rc_simulated": 3.031046206896881,
+   "wall_Rc_real_element": 1.3677196062863621,
+   "roof_Rc_real_element": 3.031046206896881,
+   "variants": {
+    "base": {
+     "wall_kWh": 984.1786036692366,
+     "roof_kWh": 436.10837142010575,
+     "wall_WK": 74.44478703794965,
+     "roof_WK": 29.131093350020077,
+     "heating_kWh": 2066.15057409398
+    },
+    "tplus1": {
+     "wall_kWh": 1046.5043739262064,
+     "roof_kWh": 460.61970368121956,
+     "wall_WK": 74.44478703794965,
+     "roof_WK": 29.131093350020077,
+     "heating_kWh": 2203.491655079726
+    },
+    "tminus1": {
+     "wall_kWh": 922.1548851196782,
+     "roof_kWh": 411.6969936284729,
+     "wall_WK": 74.44478703794965,
+     "roof_WK": 29.131093350020077,
+     "heating_kWh": 1929.3371808356471
+    },
+    "leak167": {
+     "wall_kWh": 983.8703475750812,
+     "roof_kWh": 435.98751558398976,
+     "wall_WK": 74.44478703794965,
+     "roof_WK": 29.131093350020077,
+     "heating_kWh": 2521.5386574691165
+    },
+    "leak059": {
+     "wall_kWh": 984.8294386005086,
+     "roof_kWh": 436.3560074286237,
+     "wall_WK": 74.44478703794965,
+     "roof_WK": 29.131093350020077,
+     "heating_kWh": 1788.2793105983274
+    }
+   }
+  },
+  "H048": {
+   "wall_U": 0.5755630195989241,
+   "roof_U": 0.6318819303275888,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.5674292057485573,
+   "roof_Rc_simulated": 1.442574136091479,
+   "wall_Rc_real_element": 1.5674292057485573,
+   "roof_Rc_real_element": 1.442574136091479,
+   "variants": {
+    "base": {
+     "wall_kWh": 814.3310711945135,
+     "roof_kWh": 803.4725661981988,
+     "wall_WK": 65.88769673912975,
+     "roof_WK": 58.370752411310995,
+     "heating_kWh": 2446.143448842973
+    },
+    "tplus1": {
+     "wall_kWh": 868.1015161758908,
+     "roof_kWh": 850.6182069427583,
+     "wall_WK": 65.88769673912975,
+     "roof_WK": 58.370752411310995,
+     "heating_kWh": 2614.0223082537264
+    },
+    "tminus1": {
+     "wall_kWh": 760.8517784389841,
+     "roof_kWh": 756.5746515420549,
+     "wall_WK": 65.88769673912975,
+     "roof_WK": 58.370752411310995,
+     "heating_kWh": 2279.1587228375997
+    },
+    "leak167": {
+     "wall_kWh": 813.7928235224608,
+     "roof_kWh": 803.0193263813173,
+     "wall_WK": 65.88769673912975,
+     "roof_WK": 58.370752411310995,
+     "heating_kWh": 2883.702212922361
+    },
+    "leak059": {
+     "wall_kWh": 815.0169606751766,
+     "roof_kWh": 804.067080299383,
+     "wall_WK": 65.88769673912975,
+     "roof_WK": 58.370752411310995,
+     "heating_kWh": 2179.178033404585
+    }
+   }
+  },
+  "H049": {
+   "wall_U": 1.0949188812458495,
+   "roof_U": 0.5189854031702372,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7433096680752767,
+   "roof_Rc_simulated": 1.7868364657107332,
+   "wall_Rc_real_element": 0.5607106841323928,
+   "roof_Rc_real_element": 1.7868364657107332,
+   "variants": {
+    "base": {
+     "wall_kWh": 1633.1665740198116,
+     "roof_kWh": 711.1347500706419,
+     "wall_WK": 125.34106734610059,
+     "roof_WK": 47.941817956131665,
+     "heating_kWh": 3135.0274135666477
+    },
+    "tplus1": {
+     "wall_kWh": 1733.524241816766,
+     "roof_kWh": 749.7118187612423,
+     "wall_WK": 125.34106734610059,
+     "roof_WK": 47.941817956131665,
+     "heating_kWh": 3331.8966773721495
+    },
+    "tminus1": {
+     "wall_kWh": 1533.246512329138,
+     "roof_kWh": 672.6801206546885,
+     "wall_WK": 125.34106734610059,
+     "roof_WK": 47.941817956131665,
+     "heating_kWh": 2938.82737469009
+    },
+    "leak167": {
+     "wall_kWh": 1633.1666098706403,
+     "roof_kWh": 711.134765265108,
+     "wall_WK": 125.34106734610059,
+     "roof_WK": 47.941817956131665,
+     "heating_kWh": 3618.517438998917
+    },
+    "leak059": {
+     "wall_kWh": 1633.1779764781304,
+     "roof_kWh": 711.1387139722024,
+     "wall_WK": 125.34106734610059,
+     "roof_WK": 47.941817956131665,
+     "heating_kWh": 2839.181286998346
+    }
+   }
+  },
+  "H050": {
+   "wall_U": 1.0987038445159194,
+   "roof_U": 1.2317875410193364,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7401633756825456,
+   "roof_Rc_simulated": 0.6718283118633217,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1360.451461237864,
+     "roof_kWh": 1367.4345350800504,
+     "wall_WK": 125.77435180603842,
+     "roof_WK": 113.78765894271056,
+     "heating_kWh": 3496.784732859734
+    },
+    "tplus1": {
+     "wall_kWh": 1456.7632121773172,
+     "roof_kWh": 1452.8804011869465,
+     "wall_WK": 125.77435180603842,
+     "roof_WK": 113.78765894271056,
+     "heating_kWh": 3744.332175310644
+    },
+    "tminus1": {
+     "wall_kWh": 1264.6316135368877,
+     "roof_kWh": 1282.4130457792087,
+     "wall_WK": 125.77435180603842,
+     "roof_WK": 113.78765894271056,
+     "heating_kWh": 3250.3629518440725
+    },
+    "leak167": {
+     "wall_kWh": 1360.4514993578541,
+     "roof_kWh": 1367.4345663398685,
+     "wall_WK": 125.77435180603842,
+     "roof_WK": 113.78765894271056,
+     "heating_kWh": 3923.6147671715808
+    },
+    "leak059": {
+     "wall_kWh": 1360.4514142506223,
+     "roof_kWh": 1367.4344928902633,
+     "wall_WK": 125.77435180603842,
+     "roof_WK": 113.78765894271056,
+     "heating_kWh": 3235.589978150785
+    }
+   }
+  },
+  "H051": {
+   "wall_U": 0.9982073092308694,
+   "roof_U": 0.3486801078877805,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.8317959102809134,
+   "roof_Rc_simulated": 2.7279582728643668,
+   "wall_Rc_real_element": 0.8317959102809134,
+   "roof_Rc_real_element": 2.7279582728643668,
+   "variants": {
+    "base": {
+     "wall_kWh": 1316.954045108948,
+     "roof_kWh": 432.2491963449723,
+     "wall_WK": 114.26998996429128,
+     "roof_WK": 32.20968866401245,
+     "heating_kWh": 2414.4523858409916
+    },
+    "tplus1": {
+     "wall_kWh": 1409.0982730266064,
+     "roof_kWh": 458.56005086199116,
+     "wall_WK": 114.26998996429128,
+     "roof_WK": 32.20968866401245,
+     "heating_kWh": 2590.872096424071
+    },
+    "tminus1": {
+     "wall_kWh": 1225.2262672124402,
+     "roof_kWh": 406.0227655175454,
+     "wall_WK": 114.26998996429128,
+     "roof_WK": 32.20968866401245,
+     "heating_kWh": 2238.6427399744234
+    },
+    "leak167": {
+     "wall_kWh": 1316.9540786387533,
+     "roof_kWh": 432.24920777596014,
+     "wall_WK": 114.26998996429128,
+     "roof_WK": 32.20968866401245,
+     "heating_kWh": 2837.57562721147
+    },
+    "leak059": {
+     "wall_kWh": 1316.9540067515393,
+     "roof_kWh": 432.24918253161366,
+     "wall_WK": 114.26998996429128,
+     "roof_WK": 32.20968866401245,
+     "heating_kWh": 2155.5261121914696
+    }
+   }
+  },
+  "H052": {
+   "wall_U": 1.0260225143643706,
+   "roof_U": 1.3257815019335282,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.8046374821214408,
+   "roof_Rc_simulated": 0.6142721018068162,
+   "wall_Rc_real_element": 0.8046374821214408,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1238.1932743712812,
+     "roof_kWh": 1425.9566780844996,
+     "wall_WK": 117.45414137459194,
+     "roof_WK": 122.47044912447181,
+     "heating_kWh": 3406.106949290424
+    },
+    "tplus1": {
+     "wall_kWh": 1328.1225350781465,
+     "roof_kWh": 1517.4364766203837,
+     "wall_WK": 117.45414137459194,
+     "roof_WK": 122.47044912447181,
+     "heating_kWh": 3653.2194561096694
+    },
+    "tminus1": {
+     "wall_kWh": 1148.7285929049553,
+     "roof_kWh": 1334.9646888603484,
+     "wall_WK": 117.45414137459194,
+     "roof_WK": 122.47044912447181,
+     "heating_kWh": 3160.1666673017226
+    },
+    "leak167": {
+     "wall_kWh": 1238.1933107662671,
+     "roof_kWh": 1425.956711647465,
+     "wall_WK": 117.45414137459194,
+     "roof_WK": 122.47044912447181,
+     "heating_kWh": 3822.0222770738956
+    },
+    "leak059": {
+     "wall_kWh": 1238.1932296914451,
+     "roof_kWh": 1425.9566328569115,
+     "wall_WK": 117.45414137459194,
+     "roof_WK": 122.47044912447181,
+     "heating_kWh": 3151.591339454269
+    }
+   }
+  },
+  "H053": {
+   "wall_U": 1.0489856385808554,
+   "roof_U": 1.3410341637765792,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7833018977770498,
+   "roof_Rc_simulated": 0.6056931575731305,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1433.1680627096366,
+     "roof_kWh": 1614.2069702861063,
+     "wall_WK": 120.08284980970478,
+     "roof_WK": 123.87942967182283,
+     "heating_kWh": 3691.121207375758
+    },
+    "tplus1": {
+     "wall_kWh": 1526.5877367521498,
+     "roof_kWh": 1708.2695162117311,
+     "wall_WK": 120.08284980970478,
+     "roof_WK": 123.87942967182283,
+     "heating_kWh": 3928.5759979248687
+    },
+    "tminus1": {
+     "wall_kWh": 1340.164285335564,
+     "roof_kWh": 1520.584538322467,
+     "wall_WK": 120.08284980970478,
+     "roof_WK": 123.87942967182283,
+     "heating_kWh": 3454.5681344421137
+    },
+    "leak167": {
+     "wall_kWh": 1433.1680930965576,
+     "roof_kWh": 1614.2069988660453,
+     "wall_WK": 120.08284980970478,
+     "roof_WK": 123.87942967182283,
+     "heating_kWh": 4154.533820500115
+    },
+    "leak059": {
+     "wall_kWh": 1433.1680302905845,
+     "roof_kWh": 1614.2069362711245,
+     "wall_WK": 120.08284980970478,
+     "roof_WK": 123.87942967182283,
+     "heating_kWh": 3407.540283626694
+    }
+   }
+  },
+  "H054": {
+   "wall_U": 0.6627304303376619,
+   "roof_U": 0.32120564604819263,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.338909134428155,
+   "roof_Rc_simulated": 2.973270306120221,
+   "wall_Rc_real_element": 1.338909134428155,
+   "roof_Rc_real_element": 2.973270306120221,
+   "variants": {
+    "base": {
+     "wall_kWh": 977.9343765873645,
+     "roof_kWh": 433.10065360674525,
+     "wall_WK": 75.86620426779491,
+     "roof_WK": 29.671706593784265,
+     "heating_kWh": 2137.860886736039
+    },
+    "tplus1": {
+     "wall_kWh": 1041.205806976963,
+     "roof_kWh": 457.9629881877117,
+     "wall_WK": 75.86620426779491,
+     "roof_WK": 29.671706593784265,
+     "heating_kWh": 2284.4438519174437
+    },
+    "tminus1": {
+     "wall_kWh": 914.9101130310703,
+     "roof_kWh": 408.31519919663435,
+     "wall_WK": 75.86620426779491,
+     "roof_WK": 29.671706593784265,
+     "heating_kWh": 1991.7400474103727
+    },
+    "leak167": {
+     "wall_kWh": 977.9182989400201,
+     "roof_kWh": 433.09472189927124,
+     "wall_WK": 75.86620426779491,
+     "roof_WK": 29.671706593784265,
+     "heating_kWh": 2585.8703606020254
+    },
+    "leak059": {
+     "wall_kWh": 977.9927759241768,
+     "roof_kWh": 433.12170609989244,
+     "wall_WK": 75.86620426779491,
+     "roof_WK": 29.671706593784265,
+     "heating_kWh": 1863.7994546710588
+    }
+   }
+  },
+  "H055": {
+   "wall_U": 0.38680886239482687,
+   "roof_U": 0.9425937519380063,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.4152561748682775,
+   "roof_Rc_simulated": 0.920902427948376,
+   "wall_Rc_real_element": 2.4152561748682775,
+   "roof_Rc_real_element": 0.920902427948376,
+   "variants": {
+    "base": {
+     "wall_kWh": 515.7853004262541,
+     "roof_kWh": 1101.8410881730995,
+     "wall_WK": 44.28002521641814,
+     "roof_WK": 87.07308102685876,
+     "heating_kWh": 2259.0594242294815
+    },
+    "tplus1": {
+     "wall_kWh": 551.94897008972,
+     "roof_kWh": 1171.0182048853512,
+     "wall_WK": 44.28002521641814,
+     "roof_WK": 87.07308102685876,
+     "heating_kWh": 2421.8100214668552
+    },
+    "tminus1": {
+     "wall_kWh": 479.8462818719162,
+     "roof_kWh": 1033.1450655924484,
+     "wall_WK": 44.28002521641814,
+     "roof_WK": 87.07308102685876,
+     "heating_kWh": 2097.3276352882567
+    },
+    "leak167": {
+     "wall_kWh": 515.0845762452388,
+     "roof_kWh": 1100.5726977387199,
+     "wall_WK": 44.28002521641814,
+     "roof_WK": 87.07308102685876,
+     "heating_kWh": 2666.7663186115733
+    },
+    "leak059": {
+     "wall_kWh": 516.5258365924674,
+     "roof_kWh": 1103.2383251496826,
+     "wall_WK": 44.28002521641814,
+     "roof_WK": 87.07308102685876,
+     "heating_kWh": 2010.463090391222
+    }
+   }
+  },
+  "H056": {
+   "wall_U": 1.0957690090591832,
+   "roof_U": 0.35532184736801375,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7426010972500403,
+   "roof_Rc_simulated": 2.6743498842171687,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 2.6743498842171687,
+   "variants": {
+    "base": {
+     "wall_kWh": 1624.489444270498,
+     "roof_kWh": 489.72974987619307,
+     "wall_WK": 125.43838590488059,
+     "roof_WK": 32.82322627630045,
+     "heating_kWh": 2891.3799938568627
+    },
+    "tplus1": {
+     "wall_kWh": 1725.5560881757597,
+     "roof_kWh": 516.5028009687335,
+     "wall_WK": 125.43838590488059,
+     "roof_WK": 32.82322627630045,
+     "heating_kWh": 3077.273029171551
+    },
+    "tminus1": {
+     "wall_kWh": 1523.8674085588739,
+     "roof_kWh": 463.0359852828574,
+     "wall_WK": 125.43838590488059,
+     "roof_WK": 32.82322627630045,
+     "heating_kWh": 2706.1192799199234
+    },
+    "leak167": {
+     "wall_kWh": 1624.4894790977855,
+     "roof_kWh": 489.7297625192127,
+     "wall_WK": 125.43838590488059,
+     "roof_WK": 32.82322627630045,
+     "heating_kWh": 3367.162458947869
+    },
+    "leak059": {
+     "wall_kWh": 1624.5012507240056,
+     "roof_kWh": 489.73248139204804,
+     "wall_WK": 125.43838590488059,
+     "roof_WK": 32.82322627630045,
+     "heating_kWh": 2600.249944274374
+    }
+   }
+  },
+  "H057": {
+   "wall_U": 0.6075054015878417,
+   "roof_U": 0.8628519190453623,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.4760758988912561,
+   "roof_Rc_simulated": 1.0189474137188856,
+   "wall_Rc_real_element": 1.4760758988912561,
+   "roof_Rc_real_element": 1.0189474137188856,
+   "variants": {
+    "base": {
+     "wall_kWh": 877.3316173303251,
+     "roof_kWh": 1105.331771928088,
+     "wall_WK": 69.54430758094135,
+     "roof_WK": 79.70684603706002,
+     "heating_kWh": 2849.4795012265267
+    },
+    "tplus1": {
+     "wall_kWh": 933.7108245739574,
+     "roof_kWh": 1168.8146361511795,
+     "wall_WK": 69.54430758094135,
+     "roof_WK": 79.70684603706002,
+     "heating_kWh": 3036.423552077205
+    },
+    "tminus1": {
+     "wall_kWh": 821.2646971249767,
+     "roof_kWh": 1042.2123431093542,
+     "wall_WK": 69.54430758094135,
+     "roof_WK": 79.70684603706002,
+     "heating_kWh": 2663.5766617203617
+    },
+    "leak167": {
+     "wall_kWh": 877.256079863856,
+     "roof_kWh": 1105.2466897703803,
+     "wall_WK": 69.54430758094135,
+     "roof_WK": 79.70684603706002,
+     "heating_kWh": 3307.07427829769
+    },
+    "leak059": {
+     "wall_kWh": 877.6000340303863,
+     "roof_kWh": 1105.6343399517223,
+     "wall_WK": 69.54430758094135,
+     "roof_WK": 79.70684603706002,
+     "heating_kWh": 2570.111261004954
+    }
+   }
+  },
+  "H058": {
+   "wall_U": 0.2788344298749795,
+   "roof_U": 1.2622425710609824,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 3.4163576834767797,
+   "roof_Rc_simulated": 0.6522407490657255,
+   "wall_Rc_real_element": 3.4163576834767797,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 445.50384710338744,
+     "roof_kWh": 1704.236672930215,
+     "wall_WK": 31.919629528722997,
+     "roof_WK": 116.60097410954616,
+     "heating_kWh": 3105.5666903428128
+    },
+    "tplus1": {
+     "wall_kWh": 471.5600586248607,
+     "roof_kWh": 1795.7737778573037,
+     "wall_WK": 31.919629528722997,
+     "roof_WK": 116.60097410954616,
+     "heating_kWh": 3290.055654996026
+    },
+    "tminus1": {
+     "wall_kWh": 419.5676070963542,
+     "roof_kWh": 1613.2454580997353,
+     "wall_WK": 31.919629528722997,
+     "roof_WK": 116.60097410954616,
+     "heating_kWh": 2922.12664767332
+    },
+    "leak167": {
+     "wall_kWh": 445.09971980473404,
+     "roof_kWh": 1702.9038794097091,
+     "wall_WK": 31.919629528722997,
+     "roof_WK": 116.60097410954616,
+     "heating_kWh": 3595.576841551555
+    },
+    "leak059": {
+     "wall_kWh": 445.9675855691097,
+     "roof_kWh": 1705.8049135299182,
+     "wall_WK": 31.919629528722997,
+     "roof_WK": 116.60097410954616,
+     "heating_kWh": 2806.756931821461
+    }
+   }
+  },
+  "H059": {
+   "wall_U": 0.7581171343816303,
+   "roof_U": 0.3430299247944745,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.1490573786670382,
+   "roof_Rc_simulated": 2.7751975606768053,
+   "wall_Rc_real_element": 1.1490573786670382,
+   "roof_Rc_real_element": 2.7751975606768053,
+   "variants": {
+    "base": {
+     "wall_kWh": 1146.9149529751567,
+     "roof_kWh": 474.4081200111218,
+     "wall_WK": 86.78561711223657,
+     "roof_WK": 31.687747107229907,
+     "heating_kWh": 2523.4653903219823
+    },
+    "tplus1": {
+     "wall_kWh": 1218.379653843699,
+     "roof_kWh": 500.63837959736725,
+     "wall_WK": 86.78561711223657,
+     "roof_WK": 31.687747107229907,
+     "heating_kWh": 2688.9012706779386
+    },
+    "tminus1": {
+     "wall_kWh": 1075.6943283421222,
+     "roof_kWh": 448.2464838967122,
+     "wall_WK": 86.78561711223657,
+     "roof_WK": 31.687747107229907,
+     "heating_kWh": 2358.5467130612146
+    },
+    "leak167": {
+     "wall_kWh": 1146.914983591221,
+     "roof_kWh": 474.40813263241347,
+     "wall_WK": 86.78561711223657,
+     "roof_WK": 31.687747107229907,
+     "heating_kWh": 2991.5215399154354
+    },
+    "leak059": {
+     "wall_kWh": 1146.9149177331565,
+     "roof_kWh": 474.408103975284,
+     "wall_WK": 86.78561711223657,
+     "roof_WK": 31.687747107229907,
+     "heating_kWh": 2237.0427605263503
+    }
+   }
+  },
+  "H060": {
+   "wall_U": 0.32806653502639105,
+   "roof_U": 0.49388727817620937,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.8781621660056116,
+   "roof_Rc_simulated": 1.8847535099359647,
+   "wall_Rc_real_element": 2.8781621660056116,
+   "roof_Rc_real_element": 1.8847535099359647,
+   "variants": {
+    "base": {
+     "wall_kWh": 484.9375064927998,
+     "roof_kWh": 648.3512620028291,
+     "wall_WK": 37.55548503644057,
+     "roof_WK": 45.623352480698564,
+     "heating_kWh": 1833.0951132603036
+    },
+    "tplus1": {
+     "wall_kWh": 516.8779009077791,
+     "roof_kWh": 686.7029918423506,
+     "wall_WK": 37.55548503644057,
+     "roof_WK": 45.623352480698564,
+     "heating_kWh": 1961.8663978879606
+    },
+    "tminus1": {
+     "wall_kWh": 453.119218177985,
+     "roof_kWh": 610.1483318664966,
+     "wall_WK": 37.55548503644057,
+     "roof_WK": 45.623352480698564,
+     "heating_kWh": 1704.7762017712002
+    },
+    "leak167": {
+     "wall_kWh": 484.82197369509606,
+     "roof_kWh": 648.2186263312167,
+     "wall_WK": 37.55548503644057,
+     "roof_WK": 45.623352480698564,
+     "heating_kWh": 2266.237130847242
+    },
+    "leak059": {
+     "wall_kWh": 485.1898696559156,
+     "roof_kWh": 648.6256370538156,
+     "wall_WK": 37.55548503644057,
+     "roof_WK": 45.623352480698564,
+     "heating_kWh": 1568.5785948662265
+    }
+   }
+  },
+  "H061": {
+   "wall_U": 1.0553270505660688,
+   "roof_U": 0.7743224334287017,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7775735502691874,
+   "roof_Rc_simulated": 1.151451670297085,
+   "wall_Rc_real_element": 0.7775735502691874,
+   "roof_Rc_real_element": 1.151451670297085,
+   "variants": {
+    "base": {
+     "wall_kWh": 1384.4906995925787,
+     "roof_kWh": 927.8359672059241,
+     "wall_WK": 120.80878426961984,
+     "roof_WK": 71.52884246074031,
+     "heating_kWh": 3115.4867805400954
+    },
+    "tplus1": {
+     "wall_kWh": 1479.1787185047206,
+     "roof_kWh": 983.7205219738855,
+     "wall_WK": 120.80878426961984,
+     "roof_WK": 71.52884246074031,
+     "heating_kWh": 3332.506764938344
+    },
+    "tminus1": {
+     "wall_kWh": 1290.2544236457502,
+     "roof_kWh": 872.1758314284174,
+     "wall_WK": 120.80878426961984,
+     "roof_WK": 71.52884246074031,
+     "heating_kWh": 2899.3538216001566
+    },
+    "leak167": {
+     "wall_kWh": 1384.490736877226,
+     "roof_kWh": 927.8359891164536,
+     "wall_WK": 120.80878426961984,
+     "roof_WK": 71.52884246074031,
+     "heating_kWh": 3551.9192987463202
+    },
+    "leak059": {
+     "wall_kWh": 1384.4906548830172,
+     "roof_kWh": 927.8359390675937,
+     "wall_WK": 120.80878426961984,
+     "roof_WK": 71.52884246074031,
+     "heating_kWh": 2848.4158800338464
+    }
+   }
+  },
+  "H062": {
+   "wall_U": 0.39131907435583324,
+   "roof_U": 1.207207706657917,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.385459382209114,
+   "roof_Rc_simulated": 0.688357866243615,
+   "wall_Rc_real_element": 2.385459382209114,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 617.9828337518464,
+     "roof_kWh": 1626.5245699577574,
+     "wall_WK": 44.79633267154801,
+     "roof_WK": 111.51707110507826,
+     "heating_kWh": 3198.8820043066535
+    },
+    "tplus1": {
+     "wall_kWh": 654.3914862246857,
+     "roof_kWh": 1714.1157430489175,
+     "wall_WK": 44.79633267154801,
+     "roof_WK": 111.51707110507826,
+     "heating_kWh": 3389.8694514536114
+    },
+    "tminus1": {
+     "wall_kWh": 581.7399591350543,
+     "roof_kWh": 1539.4205439379587,
+     "wall_WK": 44.79633267154801,
+     "roof_WK": 111.51707110507826,
+     "heating_kWh": 3008.8914498629847
+    },
+    "leak167": {
+     "wall_kWh": 617.7139746777527,
+     "roof_kWh": 1625.9081095638726,
+     "wall_WK": 44.79633267154801,
+     "roof_WK": 111.51707110507826,
+     "heating_kWh": 3690.905121163233
+    },
+    "leak059": {
+     "wall_kWh": 618.35753722925,
+     "roof_kWh": 1627.4271457052116,
+     "wall_WK": 44.79633267154801,
+     "roof_WK": 111.51707110507826,
+     "heating_kWh": 2898.70188805617
+    }
+   }
+  },
+  "H063": {
+   "wall_U": 0.4367003789575575,
+   "roof_U": 0.37742472966619023,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.1198995471153212,
+   "roof_Rc_simulated": 2.5095349175567816,
+   "wall_Rc_real_element": 2.1198995471153212,
+   "roof_Rc_real_element": 2.5095349175567816,
+   "variants": {
+    "base": {
+     "wall_kWh": 703.7771564946138,
+     "roof_kWh": 543.213522752889,
+     "wall_WK": 49.99136698300895,
+     "roof_WK": 34.86500308345546,
+     "heating_kWh": 2182.8394360901384
+    },
+    "tplus1": {
+     "wall_kWh": 746.1291601555282,
+     "roof_kWh": 572.6194431714712,
+     "wall_WK": 49.99136698300895,
+     "roof_WK": 34.86500308345546,
+     "heating_kWh": 2322.9423788843674
+    },
+    "tminus1": {
+     "wall_kWh": 661.5336427937386,
+     "roof_kWh": 513.8768351517454,
+     "wall_WK": 49.99136698300895,
+     "roof_WK": 34.86500308345546,
+     "heating_kWh": 2043.1240150768208
+    },
+    "leak167": {
+     "wall_kWh": 703.7771771126346,
+     "roof_kWh": 543.2135373283973,
+     "wall_WK": 49.99136698300895,
+     "roof_WK": 34.86500308345546,
+     "heating_kWh": 2660.1830882932873
+    },
+    "leak059": {
+     "wall_kWh": 703.7847247225113,
+     "roof_kWh": 543.2181594744875,
+     "wall_WK": 49.99136698300895,
+     "roof_WK": 34.86500308345546,
+     "heating_kWh": 1890.756104508665
+    }
+   }
+  },
+  "H064": {
+   "wall_U": 0.7154525161647896,
+   "roof_U": 1.1919470486912382,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.227716797979184,
+   "roof_Rc_simulated": 0.6989634431311385,
+   "wall_Rc_real_element": 1.227716797979184,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 975.829026926611,
+     "roof_kWh": 1424.4957407659274,
+     "wall_WK": 81.90157604142416,
+     "roof_WK": 110.10735190746661,
+     "heating_kWh": 3102.686634927778
+    },
+    "tplus1": {
+     "wall_kWh": 1041.1377761478207,
+     "roof_kWh": 1509.8560066589912,
+     "wall_WK": 81.90157604142416,
+     "roof_WK": 110.10735190746661,
+     "heating_kWh": 3310.970254775757
+    },
+    "tminus1": {
+     "wall_kWh": 910.7665323737031,
+     "roof_kWh": 1339.500926982114,
+     "wall_WK": 81.90157604142416,
+     "roof_WK": 110.10735190746661,
+     "heating_kWh": 2895.114370744732
+    },
+    "leak167": {
+     "wall_kWh": 975.8290543754131,
+     "roof_kWh": 1424.4957713877966,
+     "wall_WK": 81.90157604142416,
+     "roof_WK": 110.10735190746661,
+     "heating_kWh": 3547.235806316727
+    },
+    "leak059": {
+     "wall_kWh": 975.8289973516881,
+     "roof_kWh": 1424.4957022739213,
+     "wall_WK": 81.90157604142416,
+     "roof_WK": 110.10735190746661,
+     "heating_kWh": 2830.648945787392
+    }
+   }
+  },
+  "H065": {
+   "wall_U": 1.068651098772199,
+   "roof_U": 0.45437160510451147,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7657591089822728,
+   "roof_Rc_simulated": 2.06084175323849,
+   "wall_Rc_real_element": 0.42197193876965944,
+   "roof_Rc_real_element": 2.06084175323849,
+   "variants": {
+    "base": {
+     "wall_kWh": 1481.3904656418022,
+     "roof_kWh": 583.7401278642385,
+     "wall_WK": 122.3340574676005,
+     "roof_WK": 41.97305096307392,
+     "heating_kWh": 2912.120629400062
+    },
+    "tplus1": {
+     "wall_kWh": 1578.7978046864173,
+     "roof_kWh": 617.4523618669273,
+     "wall_WK": 122.3340574676005,
+     "roof_WK": 41.97305096307392,
+     "heating_kWh": 3110.194722425448
+    },
+    "tminus1": {
+     "wall_kWh": 1384.4165327893545,
+     "roof_kWh": 550.1371692928581,
+     "wall_WK": 122.3340574676005,
+     "roof_WK": 41.97305096307392,
+     "heating_kWh": 2714.7963763840107
+    },
+    "leak167": {
+     "wall_kWh": 1481.390504325711,
+     "roof_kWh": 583.7401417330243,
+     "wall_WK": 122.3340574676005,
+     "roof_WK": 41.97305096307392,
+     "heating_kWh": 3363.0935454207947
+    },
+    "leak059": {
+     "wall_kWh": 1481.390418633289,
+     "roof_kWh": 583.7401096102585,
+     "wall_WK": 122.3340574676005,
+     "roof_WK": 41.97305096307392,
+     "heating_kWh": 2636.151904353571
+    }
+   }
+  },
+  "H066": {
+   "wall_U": 0.37986231641256396,
+   "roof_U": 0.4155002281060271,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.4625327804138166,
+   "roof_Rc_simulated": 2.266737547553934,
+   "wall_Rc_real_element": 2.4625327804138166,
+   "roof_Rc_real_element": 2.266737547553934,
+   "variants": {
+    "base": {
+     "wall_kWh": 626.2372109557857,
+     "roof_kWh": 606.9338065480491,
+     "wall_WK": 43.484817915951375,
+     "roof_WK": 38.3822669672585,
+     "heating_kWh": 2188.899320401101
+    },
+    "tplus1": {
+     "wall_kWh": 663.2058167054397,
+     "roof_kWh": 639.3148933684258,
+     "wall_WK": 43.484817915951375,
+     "roof_WK": 38.3822669672585,
+     "heating_kWh": 2326.680343883503
+    },
+    "tminus1": {
+     "wall_kWh": 589.3728575783524,
+     "roof_kWh": 574.6412508607277,
+     "wall_WK": 43.484817915951375,
+     "roof_WK": 38.3822669672585,
+     "heating_kWh": 2051.5507321120454
+    },
+    "leak167": {
+     "wall_kWh": 626.2292671983646,
+     "roof_kWh": 606.9272127042674,
+     "wall_WK": 43.484817915951375,
+     "roof_WK": 38.3822669672585,
+     "heating_kWh": 2673.611692249714
+    },
+    "leak059": {
+     "wall_kWh": 626.3133048052621,
+     "roof_kWh": 606.99556863565,
+     "wall_WK": 43.484817915951375,
+     "roof_WK": 38.3822669672585,
+     "heating_kWh": 1892.518842297602
+    }
+   }
+  },
+  "H067": {
+   "wall_U": 0.6537250896326672,
+   "roof_U": 1.3095336824056645,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3596949984922673,
+   "roof_Rc_simulated": 0.6236306064025485,
+   "wall_Rc_real_element": 1.3596949984922673,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 962.1343934128744,
+     "roof_kWh": 1660.6381274393468,
+     "wall_WK": 74.8353160119499,
+     "roof_WK": 120.96953984796676,
+     "heating_kWh": 3391.8986383347205
+    },
+    "tplus1": {
+     "wall_kWh": 1022.0586209181729,
+     "roof_kWh": 1754.3508117099689,
+     "wall_WK": 74.8353160119499,
+     "roof_WK": 120.96953984796676,
+     "heating_kWh": 3603.23731619927
+    },
+    "tminus1": {
+     "wall_kWh": 902.4067718682612,
+     "roof_kWh": 1567.30416785416,
+     "wall_WK": 74.8353160119499,
+     "roof_WK": 120.96953984796676,
+     "heating_kWh": 3181.2335818076913
+    },
+    "leak167": {
+     "wall_kWh": 962.1344196902904,
+     "roof_kWh": 1660.6381604074325,
+     "wall_WK": 74.8353160119499,
+     "roof_WK": 120.96953984796676,
+     "heating_kWh": 3867.8480827608
+    },
+    "leak059": {
+     "wall_kWh": 962.1343669512337,
+     "roof_kWh": 1660.6380855010866,
+     "wall_WK": 74.8353160119499,
+     "roof_WK": 120.96953984796676,
+     "heating_kWh": 3100.6458562351713
+    }
+   }
+  },
+  "H068": {
+   "wall_U": 0.6689456154604065,
+   "roof_U": 0.5274327204108722,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3248898339243063,
+   "roof_Rc_simulated": 1.7559764180367798,
+   "wall_Rc_real_element": 1.3248898339243063,
+   "roof_Rc_real_element": 1.7559764180367798,
+   "variants": {
+    "base": {
+     "wall_kWh": 944.1462109019835,
+     "roof_kWh": 678.3316353320038,
+     "wall_WK": 76.57768888129617,
+     "roof_WK": 48.72214769738139,
+     "heating_kWh": 2456.729341205516
+    },
+    "tplus1": {
+     "wall_kWh": 1006.6435106944431,
+     "roof_kWh": 717.9656612528972,
+     "wall_WK": 76.57768888129617,
+     "roof_WK": 48.72214769738139,
+     "heating_kWh": 2626.0479707574536
+    },
+    "tminus1": {
+     "wall_kWh": 881.9874532893375,
+     "roof_kWh": 638.8928910514784,
+     "wall_WK": 76.57768888129617,
+     "roof_WK": 48.72214769738139,
+     "heating_kWh": 2288.2804834067965
+    },
+    "leak167": {
+     "wall_kWh": 943.9357731987814,
+     "roof_kWh": 678.2026060016469,
+     "wall_WK": 76.57768888129617,
+     "roof_WK": 48.72214769738139,
+     "heating_kWh": 2897.996034700548
+    },
+    "leak059": {
+     "wall_kWh": 944.5966818909378,
+     "roof_kWh": 678.6061886934258,
+     "wall_WK": 76.57768888129617,
+     "roof_WK": 48.72214769738139,
+     "heating_kWh": 2187.438086326035
+    }
+   }
+  },
+  "H069": {
+   "wall_U": 0.675615398887079,
+   "roof_U": 0.25662222954451397,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3101320420571676,
+   "roof_Rc_simulated": 3.7567785517837957,
+   "wall_Rc_real_element": 1.3101320420571676,
+   "roof_Rc_real_element": 3.7567785517837957,
+   "variants": {
+    "base": {
+     "wall_kWh": 921.4246729269843,
+     "roof_kWh": 324.69234116087034,
+     "wall_WK": 77.34121373047515,
+     "roof_WK": 23.70574612921073,
+     "heating_kWh": 1902.681125746271
+    },
+    "tplus1": {
+     "wall_kWh": 984.9996684874341,
+     "roof_kWh": 344.3598526335887,
+     "wall_WK": 77.34121373047515,
+     "roof_WK": 23.70574612921073,
+     "heating_kWh": 2043.6163757715767
+    },
+    "tminus1": {
+     "wall_kWh": 858.3253115252257,
+     "roof_kWh": 305.1520012016469,
+     "wall_WK": 77.34121373047515,
+     "roof_WK": 23.70574612921073,
+     "heating_kWh": 1762.7265737111375
+    },
+    "leak167": {
+     "wall_kWh": 920.0725992494357,
+     "roof_kWh": 324.2688797530546,
+     "wall_WK": 77.34121373047515,
+     "roof_WK": 23.70574612921073,
+     "heating_kWh": 2314.0253844337913
+    },
+    "leak059": {
+     "wall_kWh": 923.3747125738146,
+     "roof_kWh": 325.29315654009883,
+     "wall_WK": 77.34121373047515,
+     "roof_WK": 23.70574612921073,
+     "heating_kWh": 1652.656075687708
+    }
+   }
+  },
+  "H070": {
+   "wall_U": 0.30918023978182146,
+   "roof_U": 0.42862881523208546,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 3.06435935202608,
+   "roof_Rc_simulated": 2.1930209366781366,
+   "wall_Rc_real_element": 3.06435935202608,
+   "roof_Rc_real_element": 2.1930209366781366,
+   "variants": {
+    "base": {
+     "wall_kWh": 440.4363610120373,
+     "roof_kWh": 547.5866189488798,
+     "wall_WK": 35.39347244837158,
+     "roof_WK": 39.595033897067985,
+     "heating_kWh": 1650.8925098122531
+    },
+    "tplus1": {
+     "wall_kWh": 470.21083180977655,
+     "roof_kWh": 580.5851100175917,
+     "wall_WK": 35.39347244837158,
+     "roof_WK": 39.595033897067985,
+     "heating_kWh": 1771.355648946539
+    },
+    "tminus1": {
+     "wall_kWh": 410.88066368705347,
+     "roof_kWh": 514.8347594521834,
+     "wall_WK": 35.39347244837158,
+     "roof_WK": 39.595033897067985,
+     "heating_kWh": 1531.3292290513173
+    },
+    "leak167": {
+     "wall_kWh": 439.1704206142175,
+     "roof_kWh": 546.2713334101484,
+     "wall_WK": 35.39347244837158,
+     "roof_WK": 39.595033897067985,
+     "heating_kWh": 2060.5329919715496
+    },
+    "leak059": {
+     "wall_kWh": 442.0327020584433,
+     "roof_kWh": 549.2924870881288,
+     "wall_WK": 35.39347244837158,
+     "roof_WK": 39.595033897067985,
+     "heating_kWh": 1402.135980172573
+    }
+   }
+  },
+  "H071": {
+   "wall_U": 0.7092361764997582,
+   "roof_U": 1.3078347537034238,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.2399675582472787,
+   "roof_Rc_simulated": 0.6246225925471689,
+   "wall_Rc_real_element": 1.2399675582472787,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1023.4828840403923,
+     "roof_kWh": 1633.2532890051475,
+     "wall_WK": 81.1899592614538,
+     "roof_WK": 120.81259953699514,
+     "heating_kWh": 3313.946284111186
+    },
+    "tplus1": {
+     "wall_kWh": 1088.3405604560867,
+     "roof_kWh": 1726.858368198123,
+     "wall_WK": 81.1899592614538,
+     "roof_WK": 120.81259953699514,
+     "heating_kWh": 3522.563986636723
+    },
+    "tminus1": {
+     "wall_kWh": 958.9405417054116,
+     "roof_kWh": 1540.1614383034325,
+     "wall_WK": 81.1899592614538,
+     "roof_WK": 120.81259953699514,
+     "heating_kWh": 3106.269455868277
+    },
+    "leak167": {
+     "wall_kWh": 1023.4655250729079,
+     "roof_kWh": 1633.2274154848558,
+     "wall_WK": 81.1899592614538,
+     "roof_WK": 120.81259953699514,
+     "heating_kWh": 3782.4075943328107
+    },
+    "leak059": {
+     "wall_kWh": 1023.6057802249132,
+     "roof_kWh": 1633.429856077592,
+     "wall_WK": 81.1899592614538,
+     "roof_WK": 120.81259953699514,
+     "heating_kWh": 3027.6115904190765
+    }
+   }
+  },
+  "H072": {
+   "wall_U": 0.9004356508923049,
+   "roof_U": 1.2367482810576451,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.9405735307226339,
+   "roof_Rc_simulated": 0.6685719748442406,
+   "wall_Rc_real_element": 0.9405735307226339,
+   "roof_Rc_real_element": 0.6685719748442406,
+   "variants": {
+    "base": {
+     "wall_kWh": 1097.953259947454,
+     "roof_kWh": 1344.7911413676907,
+     "wall_WK": 103.07755897944074,
+     "roof_WK": 114.24591247815013,
+     "heating_kWh": 3182.867651237024
+    },
+    "tplus1": {
+     "wall_kWh": 1177.9737952582725,
+     "roof_kWh": 1431.2332213375794,
+     "wall_WK": 103.07755897944074,
+     "roof_WK": 114.24591247815013,
+     "heating_kWh": 3415.2845066528844
+    },
+    "tminus1": {
+     "wall_kWh": 1018.3134317865861,
+     "roof_kWh": 1258.7826715846172,
+     "wall_WK": 103.07755897944074,
+     "roof_WK": 114.24591247815013,
+     "heating_kWh": 2951.485938407286
+    },
+    "leak167": {
+     "wall_kWh": 1097.953293297831,
+     "roof_kWh": 1344.7911733767025,
+     "wall_WK": 103.07755897944074,
+     "roof_WK": 114.24591247815013,
+     "heating_kWh": 3596.194211743648
+    },
+    "leak059": {
+     "wall_kWh": 1097.9532211863393,
+     "roof_kWh": 1344.7910985128574,
+     "wall_WK": 103.07755897944074,
+     "roof_WK": 114.24591247815013,
+     "heating_kWh": 2929.9362254939683
+    }
+   }
+  },
+  "H073": {
+   "wall_U": 0.4617076986085032,
+   "roof_U": 0.44115433070395427,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.9958724838546218,
+   "roof_Rc_simulated": 2.126780422180805,
+   "wall_Rc_real_element": 1.9958724838546218,
+   "roof_Rc_real_element": 2.126780422180805,
+   "variants": {
+    "base": {
+     "wall_kWh": 766.7117225368208,
+     "roof_kWh": 651.8198097541001,
+     "wall_WK": 52.854085116929646,
+     "roof_WK": 40.75209145377555,
+     "heating_kWh": 2244.247695777819
+    },
+    "tplus1": {
+     "wall_kWh": 811.3397948031296,
+     "roof_kWh": 686.0370713935279,
+     "wall_WK": 52.854085116929646,
+     "roof_WK": 40.75209145377555,
+     "heating_kWh": 2381.591312552062
+    },
+    "tminus1": {
+     "wall_kWh": 722.2579621451307,
+     "roof_kWh": 617.7292741253776,
+     "wall_WK": 52.854085116929646,
+     "roof_WK": 40.75209145377555,
+     "heating_kWh": 2107.3805945931404
+    },
+    "leak167": {
+     "wall_kWh": 766.4278961220991,
+     "roof_kWh": 651.6143843530516,
+     "wall_WK": 52.854085116929646,
+     "roof_WK": 40.75209145377555,
+     "heating_kWh": 2735.4466722874336
+    },
+    "leak059": {
+     "wall_kWh": 767.2301305608673,
+     "roof_kWh": 652.2092066544676,
+     "wall_WK": 52.854085116929646,
+     "roof_WK": 40.75209145377555,
+     "heating_kWh": 1944.5489876513734
+    }
+   }
+  },
+  "H074": {
+   "wall_U": 1.0737749335448077,
+   "roof_U": 0.6316725365965348,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.76129385754866,
+   "roof_Rc_simulated": 1.443098745099829,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.443098745099829,
+   "variants": {
+    "base": {
+     "wall_kWh": 1593.8077965191621,
+     "roof_kWh": 855.0388052145279,
+     "wall_WK": 122.92060952209889,
+     "roof_WK": 58.35140944699249,
+     "heating_kWh": 3133.3256323263754
+    },
+    "tplus1": {
+     "wall_kWh": 1692.3649623715264,
+     "roof_kWh": 901.868924010287,
+     "wall_WK": 122.92060952209889,
+     "roof_WK": 58.35140944699249,
+     "heating_kWh": 3329.013177750373
+    },
+    "tminus1": {
+     "wall_kWh": 1495.6451718194285,
+     "roof_kWh": 808.3555730994362,
+     "wall_WK": 122.92060952209889,
+     "roof_WK": 58.35140944699249,
+     "heating_kWh": 2938.2191817694174
+    },
+    "leak167": {
+     "wall_kWh": 1593.8078283592206,
+     "roof_kWh": 855.0388200637595,
+     "wall_WK": 122.92060952209889,
+     "roof_WK": 58.35140944699249,
+     "heating_kWh": 3615.01551462768
+    },
+    "leak059": {
+     "wall_kWh": 1593.8077637277565,
+     "roof_kWh": 855.0387881561201,
+     "wall_WK": 122.92060952209889,
+     "roof_WK": 58.35140944699249,
+     "heating_kWh": 2838.5601254905623
+    }
+   }
+  },
+  "H075": {
+   "wall_U": 0.9737298506735843,
+   "roof_U": 1.297476550464749,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.8569788887628773,
+   "roof_Rc_simulated": 0.630726838679131,
+   "wall_Rc_real_element": 0.8569788887628773,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1427.2479268338811,
+     "roof_kWh": 1664.580881457629,
+     "wall_WK": 111.46792778960386,
+     "roof_WK": 119.85574970848798,
+     "heating_kWh": 3885.872105665213
+    },
+    "tplus1": {
+     "wall_kWh": 1514.4905023111594,
+     "roof_kWh": 1756.0819676407557,
+     "wall_WK": 111.46792778960386,
+     "roof_WK": 119.85574970848798,
+     "heating_kWh": 4122.068497221275
+    },
+    "tminus1": {
+     "wall_kWh": 1340.382858076025,
+     "roof_kWh": 1573.4836372779496,
+     "wall_WK": 111.46792778960386,
+     "roof_WK": 119.85574970848798,
+     "heating_kWh": 3650.570441814223
+    },
+    "leak167": {
+     "wall_kWh": 1427.2479604154855,
+     "roof_kWh": 1664.580914590519,
+     "wall_WK": 111.46792778960386,
+     "roof_WK": 119.85574970848798,
+     "heating_kWh": 4375.955416140543
+    },
+    "leak059": {
+     "wall_kWh": 1427.2529085119047,
+     "roof_kWh": 1664.586022774481,
+     "wall_WK": 111.46792778960386,
+     "roof_WK": 119.85574970848798,
+     "heating_kWh": 3585.983239060871
+    }
+   }
+  },
+  "H076": {
+   "wall_U": 0.6779861268419369,
+   "roof_U": 0.312952420929132,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3049564340763218,
+   "roof_Rc_simulated": 3.0553739070976853,
+   "wall_Rc_real_element": 1.3049564340763218,
+   "roof_Rc_real_element": 3.0553739070976853,
+   "variants": {
+    "base": {
+     "wall_kWh": 1070.7001385619737,
+     "roof_kWh": 450.2182180292802,
+     "wall_WK": 77.61260330767472,
+     "roof_WK": 28.90930631471671,
+     "heating_kWh": 2204.8046562356594
+    },
+    "tplus1": {
+     "wall_kWh": 1135.8696786985151,
+     "roof_kWh": 474.61742024357426,
+     "wall_WK": 77.61260330767472,
+     "roof_WK": 28.90930631471671,
+     "heating_kWh": 2345.0354538001675
+    },
+    "tminus1": {
+     "wall_kWh": 1005.7867801882651,
+     "roof_kWh": 425.89493996891883,
+     "wall_WK": 77.61260330767472,
+     "roof_WK": 28.90930631471671,
+     "heating_kWh": 2064.9917057153198
+    },
+    "leak167": {
+     "wall_kWh": 1070.6251748741074,
+     "roof_kWh": 450.19013386505924,
+     "wall_WK": 77.61260330767472,
+     "roof_WK": 28.90930631471671,
+     "heating_kWh": 2681.180164249023
+    },
+    "leak059": {
+     "wall_kWh": 1070.9877127896589,
+     "roof_kWh": 450.3198369304709,
+     "wall_WK": 77.61260330767472,
+     "roof_WK": 28.90930631471671,
+     "heating_kWh": 1913.7371798765412
+    }
+   }
+  },
+  "H077": {
+   "wall_U": 1.1462916841302109,
+   "roof_U": 0.7120443423532291,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.702378308108189,
+   "roof_Rc_simulated": 1.2644069175454844,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.2644069175454844,
+   "variants": {
+    "base": {
+     "wall_kWh": 1514.7047044303022,
+     "roof_kWh": 868.2140674641641,
+     "wall_WK": 131.22197967337726,
+     "roof_WK": 65.7758388372139,
+     "heating_kWh": 2986.036755811372
+    },
+    "tplus1": {
+     "wall_kWh": 1618.1220606903883,
+     "roof_kWh": 920.1117623065206,
+     "wall_WK": 131.22197967337726,
+     "roof_WK": 65.7758388372139,
+     "heating_kWh": 3191.4812632775365
+    },
+    "tminus1": {
+     "wall_kWh": 1411.8806043065297,
+     "roof_kWh": 816.5555880282087,
+     "wall_WK": 131.22197967337726,
+     "roof_WK": 65.7758388372139,
+     "heating_kWh": 2781.5188589348727
+    },
+    "leak167": {
+     "wall_kWh": 1514.6649234235072,
+     "roof_kWh": 868.1955689093786,
+     "wall_WK": 131.22197967337726,
+     "roof_WK": 65.7758388372139,
+     "heating_kWh": 3424.9952722380303
+    },
+    "leak059": {
+     "wall_kWh": 1514.7978202749296,
+     "roof_kWh": 868.2574663690451,
+     "wall_WK": 131.22197967337726,
+     "roof_WK": 65.7758388372139,
+     "heating_kWh": 2717.534439034037
+    }
+   }
+  },
+  "H078": {
+   "wall_U": 1.1305626077833493,
+   "roof_U": 0.5767342231412022,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7145153670531008,
+   "roof_Rc_simulated": 1.5939009198265826,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 1.5939009198265826,
+   "variants": {
+    "base": {
+     "wall_kWh": 1562.6568563699348,
+     "roof_kWh": 737.2838915873176,
+     "wall_WK": 129.42139037726366,
+     "roof_WK": 53.27642543703084,
+     "heating_kWh": 3026.5767322754823
+    },
+    "tplus1": {
+     "wall_kWh": 1665.2328582447512,
+     "roof_kWh": 779.7135041788184,
+     "wall_WK": 129.42139037726366,
+     "roof_WK": 53.27642543703084,
+     "heating_kWh": 3229.3156809998572
+    },
+    "tminus1": {
+     "wall_kWh": 1460.6468612288204,
+     "roof_kWh": 695.0354244465836,
+     "wall_WK": 129.42139037726366,
+     "roof_WK": 53.27642543703084,
+     "heating_kWh": 2824.747694359291
+    },
+    "leak167": {
+     "wall_kWh": 1562.6383182110849,
+     "roof_kWh": 737.2766686135902,
+     "wall_WK": 129.42139037726366,
+     "roof_WK": 53.27642543703084,
+     "heating_kWh": 3481.0764150774567
+    },
+    "leak059": {
+     "wall_kWh": 1562.7358728498011,
+     "roof_kWh": 737.3134878580008,
+     "wall_WK": 129.42139037726366,
+     "roof_WK": 53.27642543703084,
+     "heating_kWh": 2748.569058212238
+    }
+   }
+  },
+  "H079": {
+   "wall_U": 1.1343022525739654,
+   "roof_U": 0.6620639516323908,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7115992366503672,
+   "roof_Rc_simulated": 1.3704281052221479,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.3704281052221479,
+   "variants": {
+    "base": {
+     "wall_kWh": 1423.868786408077,
+     "roof_kWh": 773.6236884319296,
+     "wall_WK": 129.84948699481197,
+     "roof_WK": 61.15884811131331,
+     "heating_kWh": 2964.3419306847118
+    },
+    "tplus1": {
+     "wall_kWh": 1525.122523424578,
+     "roof_kWh": 821.4367390717833,
+     "wall_WK": 129.84948699481197,
+     "roof_WK": 61.15884811131331,
+     "heating_kWh": 3179.6695019826175
+    },
+    "tminus1": {
+     "wall_kWh": 1323.2212530971183,
+     "roof_kWh": 726.0437456786926,
+     "wall_WK": 129.84948699481197,
+     "roof_WK": 61.15884811131331,
+     "heating_kWh": 2750.1171722434074
+    },
+    "leak167": {
+     "wall_kWh": 1423.7480737443484,
+     "roof_kWh": 773.5697374892075,
+     "wall_WK": 129.84948699481197,
+     "roof_WK": 61.15884811131331,
+     "heating_kWh": 3385.327117838973
+    },
+    "leak059": {
+     "wall_kWh": 1424.0423098139477,
+     "roof_kWh": 773.6989401053991,
+     "wall_WK": 129.84948699481197,
+     "roof_WK": 61.15884811131331,
+     "heating_kWh": 2706.887774709533
+    }
+   }
+  },
+  "H080": {
+   "wall_U": 0.3580971676547601,
+   "roof_U": 0.5879228127031645,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.6225381441835243,
+   "roof_Rc_simulated": 1.5609035512709193,
+   "wall_Rc_real_element": 2.6225381441835243,
+   "roof_Rc_real_element": 1.5609035512709193,
+   "variants": {
+    "base": {
+     "wall_kWh": 503.30746768378935,
+     "roof_kWh": 735.6378521618063,
+     "wall_WK": 40.99324797138555,
+     "roof_WK": 54.309983068303026,
+     "heating_kWh": 2031.3125575387223
+    },
+    "tplus1": {
+     "wall_kWh": 537.018492212771,
+     "roof_kWh": 779.6426663367517,
+     "wall_WK": 40.99324797138555,
+     "roof_WK": 54.309983068303026,
+     "heating_kWh": 2175.4012616317063
+    },
+    "tminus1": {
+     "wall_kWh": 469.8735350093068,
+     "roof_kWh": 692.0041869292563,
+     "wall_WK": 40.99324797138555,
+     "roof_WK": 54.309983068303026,
+     "heating_kWh": 1888.4352108823305
+    },
+    "leak167": {
+     "wall_kWh": 501.8609335436186,
+     "roof_kWh": 733.8626295478186,
+     "wall_WK": 40.99324797138555,
+     "roof_WK": 54.309983068303026,
+     "heating_kWh": 2445.8946749000606
+    },
+    "leak059": {
+     "wall_kWh": 504.98622687540734,
+     "roof_kWh": 737.7501626835015,
+     "wall_WK": 40.99324797138555,
+     "roof_WK": 54.309983068303026,
+     "heating_kWh": 1779.6083120106427
+    }
+   }
+  },
+  "H081": {
+   "wall_U": 0.4603454712890597,
+   "roof_U": 0.5713906215219403,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 2.0022816066807376,
+   "roof_Rc_simulated": 1.6101162293081175,
+   "wall_Rc_real_element": 2.0022816066807376,
+   "roof_Rc_real_element": 1.6101162293081175,
+   "variants": {
+    "base": {
+     "wall_kWh": 741.5087133052634,
+     "roof_kWh": 813.6120451517203,
+     "wall_WK": 52.69814386035657,
+     "roof_WK": 52.78280466369917,
+     "heating_kWh": 2505.3196937998323
+    },
+    "tplus1": {
+     "wall_kWh": 785.3882514188177,
+     "roof_kWh": 857.0944229283591,
+     "wall_WK": 52.69814386035657,
+     "roof_WK": 52.78280466369917,
+     "heating_kWh": 2660.4386353372174
+    },
+    "tminus1": {
+     "wall_kWh": 697.809527210195,
+     "roof_kWh": 770.3080728715715,
+     "wall_WK": 52.69814386035657,
+     "roof_WK": 52.78280466369917,
+     "heating_kWh": 2350.85775762838
+    },
+    "leak167": {
+     "wall_kWh": 741.2290483207223,
+     "roof_kWh": 813.3582806000591,
+     "wall_WK": 52.69814386035657,
+     "roof_WK": 52.78280466369917,
+     "heating_kWh": 2989.90631373834
+    },
+    "leak059": {
+     "wall_kWh": 741.9593379354952,
+     "roof_kWh": 814.0525076505842,
+     "wall_WK": 52.69814386035657,
+     "roof_WK": 52.78280466369917,
+     "heating_kWh": 2209.587160364004
+    }
+   }
+  },
+  "H082": {
+   "wall_U": 1.0591972251329043,
+   "roof_U": 1.2636263680503568,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7741112346895769,
+   "roof_Rc_simulated": 0.6513731663758293,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.5360164392036108,
+   "variants": {
+    "base": {
+     "wall_kWh": 1525.0896034103134,
+     "roof_kWh": 1601.4753851986873,
+     "wall_WK": 121.2518233105312,
+     "roof_WK": 116.72880379983721,
+     "heating_kWh": 3909.570942730785
+    },
+    "tplus1": {
+     "wall_kWh": 1619.5178196631596,
+     "roof_kWh": 1690.4079219889331,
+     "wall_WK": 121.2518233105312,
+     "roof_WK": 116.72880379983721,
+     "heating_kWh": 4150.318392252488
+    },
+    "tminus1": {
+     "wall_kWh": 1431.0558483111759,
+     "roof_kWh": 1512.9215311233302,
+     "wall_WK": 121.2518233105312,
+     "roof_WK": 116.72880379983721,
+     "heating_kWh": 3669.691821365874
+    },
+    "leak167": {
+     "wall_kWh": 1525.0896387712244,
+     "roof_kWh": 1601.4754146676319,
+     "wall_WK": 121.2518233105312,
+     "roof_WK": 116.72880379983721,
+     "heating_kWh": 4395.052820177464
+    },
+    "leak059": {
+     "wall_kWh": 1525.0895628352214,
+     "roof_kWh": 1601.4753470108726,
+     "wall_WK": 121.2518233105312,
+     "roof_WK": 116.72880379983721,
+     "heating_kWh": 3612.4848779910235
+    }
+   }
+  },
+  "H083": {
+   "wall_U": 0.42660445021071663,
+   "roof_U": 0.5260538749618622,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 2.1740918150433286,
+   "roof_Rc_simulated": 1.760945982143935,
+   "wall_Rc_real_element": 2.1740918150433286,
+   "roof_Rc_real_element": 1.760945982143935,
+   "variants": {
+    "base": {
+     "wall_kWh": 654.4543660090776,
+     "roof_kWh": 715.9146105135837,
+     "wall_WK": 48.83563343356158,
+     "roof_WK": 48.594775410796295,
+     "heating_kWh": 2257.2895407195783
+    },
+    "tplus1": {
+     "wall_kWh": 695.4665775569495,
+     "roof_kWh": 756.3061032265998,
+     "wall_WK": 48.83563343356158,
+     "roof_WK": 48.594775410796295,
+     "heating_kWh": 2406.688686422293
+    },
+    "tminus1": {
+     "wall_kWh": 613.5748003449853,
+     "roof_kWh": 675.6538870355819,
+     "wall_WK": 48.83563343356158,
+     "roof_WK": 48.594775410796295,
+     "heating_kWh": 2108.399815244017
+    },
+    "leak167": {
+     "wall_kWh": 654.4536468821373,
+     "roof_kWh": 715.9139749686374,
+     "wall_WK": 48.83563343356158,
+     "roof_WK": 48.594775410796295,
+     "heating_kWh": 2717.180047902003
+    },
+    "leak059": {
+     "wall_kWh": 654.4888113375957,
+     "roof_kWh": 715.9443854113833,
+     "wall_WK": 48.83563343356158,
+     "roof_WK": 48.594775410796295,
+     "heating_kWh": 1975.9751869683796
+    }
+   }
+  },
+  "H084": {
+   "wall_U": 0.7632578790475193,
+   "roof_U": 0.970873786407767,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.140173176656774,
+   "roof_Rc_simulated": 0.89,
+   "wall_Rc_real_element": 1.140173176656774,
+   "roof_Rc_real_element": 0.89,
+   "variants": {
+    "base": {
+     "wall_kWh": 1092.694349490984,
+     "roof_kWh": 1227.4374192095404,
+     "wall_WK": 87.37410493029587,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 3059.171596695528
+    },
+    "tplus1": {
+     "wall_kWh": 1162.8478773504648,
+     "roof_kWh": 1298.1486702575712,
+     "wall_WK": 87.37410493029587,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 3257.8393186160674
+    },
+    "tminus1": {
+     "wall_kWh": 1022.7980564496944,
+     "roof_kWh": 1156.991746837773,
+     "wall_WK": 87.37410493029587,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2861.1242871130216
+    },
+    "leak167": {
+     "wall_kWh": 1092.6943783954966,
+     "roof_kWh": 1227.43744425633,
+     "wall_WK": 87.37410493029587,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 3519.579302848373
+    },
+    "leak059": {
+     "wall_kWh": 1092.6943169706885,
+     "roof_kWh": 1227.4373870718882,
+     "wall_WK": 87.37410493029587,
+     "roof_WK": 89.68547870906808,
+     "heating_kWh": 2777.429433916416
+    }
+   }
+  },
+  "H085": {
+   "wall_U": 0.6178915689177849,
+   "roof_U": 1.0616539913711047,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.4484069346527328,
+   "roof_Rc_simulated": 0.8019264733404526,
+   "wall_Rc_real_element": 1.4484069346527328,
+   "roof_Rc_real_element": 0.8019264733404526,
+   "variants": {
+    "base": {
+     "wall_kWh": 900.8441252528307,
+     "roof_kWh": 1352.0769648006205,
+     "wall_WK": 70.73326625273721,
+     "roof_WK": 98.07139483269566,
+     "heating_kWh": 3000.3470333429905
+    },
+    "tplus1": {
+     "wall_kWh": 957.7917417137544,
+     "roof_kWh": 1429.0948170841025,
+     "wall_WK": 70.73326625273721,
+     "roof_WK": 98.07139483269566,
+     "heating_kWh": 3191.8917783089573
+    },
+    "tminus1": {
+     "wall_kWh": 844.2128929898222,
+     "roof_kWh": 1275.5190098595363,
+     "wall_WK": 70.73326625273721,
+     "roof_WK": 98.07139483269566,
+     "heating_kWh": 2809.843596077166
+    },
+    "leak167": {
+     "wall_kWh": 900.513714406214,
+     "roof_kWh": 1351.6268525590594,
+     "wall_WK": 70.73326625273721,
+     "roof_WK": 98.07139483269566,
+     "heating_kWh": 3462.5293231350497
+    },
+    "leak059": {
+     "wall_kWh": 901.3848016690154,
+     "roof_kWh": 1352.8126280372555,
+     "wall_WK": 70.73326625273721,
+     "roof_WK": 98.07139483269566,
+     "heating_kWh": 2718.466495732741
+    }
+   }
+  },
+  "H086": {
+   "wall_U": 0.44948327759660417,
+   "roof_U": 0.9870921130010504,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.054776871226488,
+   "roof_Rc_simulated": 0.8730766792976452,
+   "wall_Rc_real_element": 2.054776871226488,
+   "roof_Rc_real_element": 0.8730766792976452,
+   "variants": {
+    "base": {
+     "wall_kWh": 633.3773215433583,
+     "roof_kWh": 1218.6414738340561,
+     "wall_WK": 51.45469197140631,
+     "roof_WK": 91.18366354497806,
+     "heating_kWh": 2552.08306099488
+    },
+    "tplus1": {
+     "wall_kWh": 675.1814230859636,
+     "roof_kWh": 1290.7721007751816,
+     "wall_WK": 51.45469197140631,
+     "roof_WK": 91.18366354497806,
+     "heating_kWh": 2723.409549304385
+    },
+    "tminus1": {
+     "wall_kWh": 591.8384362004981,
+     "roof_kWh": 1147.0149206393658,
+     "wall_WK": 51.45469197140631,
+     "roof_WK": 91.18366354497806,
+     "heating_kWh": 2381.848222719809
+    },
+    "leak167": {
+     "wall_kWh": 632.5959260413753,
+     "roof_kWh": 1217.3350853878655,
+     "wall_WK": 51.45469197140631,
+     "roof_WK": 91.18366354497806,
+     "heating_kWh": 2987.6431238448076
+    },
+    "leak059": {
+     "wall_kWh": 634.2839198737036,
+     "roof_kWh": 1220.2278833790613,
+     "wall_WK": 51.45469197140631,
+     "roof_WK": 91.18366354497806,
+     "heating_kWh": 2286.8009228360825
+    }
+   }
+  },
+  "H087": {
+   "wall_U": 1.0487024596511434,
+   "roof_U": 0.35067866604138537,
+   "true_scope": 1,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.783559315892761,
+   "roof_Rc_simulated": 2.7116134479705845,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 2.7116134479705845,
+   "variants": {
+    "base": {
+     "wall_kWh": 1399.247004541435,
+     "roof_kWh": 440.16427933010664,
+     "wall_WK": 120.05043284265089,
+     "roof_WK": 32.394307558088435,
+     "heating_kWh": 2427.2117818421484
+    },
+    "tplus1": {
+     "wall_kWh": 1496.0580822449788,
+     "roof_kWh": 466.67180890681175,
+     "wall_WK": 120.05043284265089,
+     "roof_WK": 32.394307558088435,
+     "heating_kWh": 2600.8785680546252
+    },
+    "tminus1": {
+     "wall_kWh": 1302.9510961771687,
+     "roof_kWh": 413.7592890541718,
+     "wall_WK": 120.05043284265089,
+     "roof_WK": 32.394307558088435,
+     "heating_kWh": 2254.2470077397165
+    },
+    "leak167": {
+     "wall_kWh": 1399.1941151539882,
+     "roof_kWh": 440.15067554490656,
+     "wall_WK": 120.05043284265089,
+     "roof_WK": 32.394307558088435,
+     "heating_kWh": 2855.4464443445854
+    },
+    "leak059": {
+     "wall_kWh": 1399.346016213669,
+     "roof_kWh": 440.1887731617901,
+     "wall_WK": 120.05043284265089,
+     "roof_WK": 32.394307558088435,
+     "heating_kWh": 2165.2560328301215
+    }
+   }
+  },
+  "H088": {
+   "wall_U": 1.04885537374154,
+   "roof_U": 1.322156595355469,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 0.7834202951477854,
+   "roof_Rc_simulated": 0.6163400610130788,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1490.798660265646,
+     "roof_kWh": 1651.7243603008549,
+     "wall_WK": 120.06793771504908,
+     "roof_WK": 122.13559459829106,
+     "heating_kWh": 4049.30401557672
+    },
+    "tplus1": {
+     "wall_kWh": 1583.6279346162407,
+     "roof_kWh": 1743.890487545376,
+     "wall_WK": 120.06793771504908,
+     "roof_WK": 122.13559459829106,
+     "heating_kWh": 4300.475458768947
+    },
+    "tminus1": {
+     "wall_kWh": 1398.3746631864412,
+     "roof_kWh": 1559.9615010714274,
+     "wall_WK": 120.06793771504908,
+     "roof_WK": 122.13559459829106,
+     "heating_kWh": 3799.1367141401383
+    },
+    "leak167": {
+     "wall_kWh": 1490.7986964143615,
+     "roof_kWh": 1651.7243950472334,
+     "wall_WK": 120.06793771504908,
+     "roof_WK": 122.13559459829106,
+     "heating_kWh": 4532.393815459386
+    },
+    "leak059": {
+     "wall_kWh": 1490.798613352135,
+     "roof_kWh": 1651.7243140498772,
+     "wall_WK": 120.06793771504908,
+     "roof_WK": 122.13559459829106,
+     "heating_kWh": 3753.681626288978
+    }
+   }
+  },
+  "H089": {
+   "wall_U": 0.6896392743437171,
+   "roof_U": 1.210735196042252,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.2800334264628885,
+   "roof_Rc_simulated": 0.6859444371228984,
+   "wall_Rc_real_element": 1.2800334264628885,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1048.668757249361,
+     "roof_kWh": 1591.0460055199203,
+     "wall_WK": 78.9465997989515,
+     "roof_WK": 111.84292661637576,
+     "heating_kWh": 3333.606884903692
+    },
+    "tplus1": {
+     "wall_kWh": 1112.3204992182539,
+     "roof_kWh": 1678.7360423523985,
+     "wall_WK": 78.9465997989515,
+     "roof_WK": 111.84292661637576,
+     "heating_kWh": 3535.205204230526
+    },
+    "tminus1": {
+     "wall_kWh": 985.2205482381386,
+     "roof_kWh": 1503.6930625850873,
+     "wall_WK": 78.9465997989515,
+     "roof_WK": 111.84292661637576,
+     "heating_kWh": 3132.5855859794674
+    },
+    "leak167": {
+     "wall_kWh": 1048.6687816887147,
+     "roof_kWh": 1591.0460335228684,
+     "wall_WK": 78.9465997989515,
+     "roof_WK": 111.84292661637576,
+     "heating_kWh": 3821.1793579815244
+    },
+    "leak059": {
+     "wall_kWh": 1048.668732465565,
+     "roof_kWh": 1591.0459722334886,
+     "wall_WK": 78.9465997989515,
+     "roof_WK": 111.84292661637576,
+     "heating_kWh": 3035.2415750217083
+    }
+   }
+  },
+  "H090": {
+   "wall_U": 0.5483566054528497,
+   "roof_U": 0.6376076296303671,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.6536308089590155,
+   "roof_Rc_simulated": 1.4283626630686936,
+   "wall_Rc_real_element": 1.6536308089590155,
+   "roof_Rc_real_element": 1.4283626630686936,
+   "variants": {
+    "base": {
+     "wall_kWh": 882.2673976037471,
+     "roof_kWh": 903.7583373244714,
+     "wall_WK": 62.77323680411716,
+     "roof_WK": 58.89966985671226,
+     "heating_kWh": 2745.5513274467457
+    },
+    "tplus1": {
+     "wall_kWh": 934.2481879979835,
+     "roof_kWh": 951.9795495602334,
+     "wall_WK": 62.77323680411716,
+     "roof_WK": 58.89966985671226,
+     "heating_kWh": 2913.5968282391414
+    },
+    "tminus1": {
+     "wall_kWh": 830.4423589100295,
+     "roof_kWh": 855.679690242159,
+     "wall_WK": 62.77323680411716,
+     "roof_WK": 58.89966985671226,
+     "heating_kWh": 2578.016626342533
+    },
+    "leak167": {
+     "wall_kWh": 882.26742310306,
+     "roof_kWh": 903.7583566882338,
+     "wall_WK": 62.77323680411716,
+     "roof_WK": 58.89966985671226,
+     "heating_kWh": 3237.1822834852205
+    },
+    "leak059": {
+     "wall_kWh": 882.2802438275037,
+     "roof_kWh": 903.7688418245461,
+     "wall_WK": 62.77323680411716,
+     "roof_WK": 58.89966985671226,
+     "heating_kWh": 2444.73980716577
+    }
+   }
+  },
+  "H091": {
+   "wall_U": 0.43678312356328264,
+   "roof_U": 1.019649224222805,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.1194657463914504,
+   "roof_Rc_simulated": 0.8407294275756626,
+   "wall_Rc_real_element": 2.1194657463914504,
+   "roof_Rc_real_element": 0.8407294275756626,
+   "variants": {
+    "base": {
+     "wall_kWh": 635.5972978964809,
+     "roof_kWh": 1286.012454477528,
+     "wall_WK": 50.00083918901103,
+     "roof_WK": 94.19116065344473,
+     "heating_kWh": 2646.387167794797
+    },
+    "tplus1": {
+     "wall_kWh": 676.7755908434967,
+     "roof_kWh": 1361.3639252861901,
+     "wall_WK": 50.00083918901103,
+     "roof_WK": 94.19116065344473,
+     "heating_kWh": 2820.9946746442465
+    },
+    "tminus1": {
+     "wall_kWh": 594.5521289448321,
+     "roof_kWh": 1210.9614937199426,
+     "wall_WK": 50.00083918901103,
+     "roof_WK": 94.19116065344473,
+     "heating_kWh": 2472.3350242271945
+    },
+    "leak167": {
+     "wall_kWh": 635.5973170196803,
+     "roof_kWh": 1286.0124827832224,
+     "wall_WK": 50.00083918901103,
+     "roof_WK": 94.19116065344473,
+     "heating_kWh": 3097.5678478394457
+    },
+    "leak059": {
+     "wall_kWh": 635.605821078179,
+     "roof_kWh": 1286.0269114589262,
+     "wall_WK": 50.00083918901103,
+     "roof_WK": 94.19116065344473,
+     "heating_kWh": 2370.3242368670294
+    }
+   }
+  },
+  "H092": {
+   "wall_U": 0.46826758073082797,
+   "roof_U": 0.4334559242839987,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.9655311389255137,
+   "roof_Rc_simulated": 2.1670396411165527,
+   "wall_Rc_real_element": 1.9655311389255137,
+   "roof_Rc_real_element": 2.1670396411165527,
+   "variants": {
+    "base": {
+     "wall_kWh": 756.2769978381871,
+     "roof_kWh": 623.7695762383097,
+     "wall_WK": 53.605028991366474,
+     "roof_WK": 40.04094313075275,
+     "heating_kWh": 2325.6350819436125
+    },
+    "tplus1": {
+     "wall_kWh": 801.4331889494669,
+     "roof_kWh": 657.2902956328282,
+     "wall_WK": 53.605028991366474,
+     "roof_WK": 40.04094313075275,
+     "heating_kWh": 2472.54255603834
+    },
+    "tminus1": {
+     "wall_kWh": 711.2502971830954,
+     "roof_kWh": 590.338097307859,
+     "wall_WK": 53.605028991366474,
+     "roof_WK": 40.04094313075275,
+     "heating_kWh": 2179.1735725345343
+    },
+    "leak167": {
+     "wall_kWh": 756.2770204165201,
+     "roof_kWh": 623.7695909180071,
+     "wall_WK": 53.605028991366474,
+     "roof_WK": 40.04094313075275,
+     "heating_kWh": 2807.9941797333213
+    },
+    "leak059": {
+     "wall_kWh": 756.2979967962414,
+     "roof_kWh": 623.7838410194472,
+     "wall_WK": 53.605028991366474,
+     "roof_WK": 40.04094313075275,
+     "heating_kWh": 2030.5213966454905
+    }
+   }
+  },
+  "H093": {
+   "wall_U": 1.1425190517170878,
+   "roof_U": 0.724396474052312,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7052589276275993,
+   "roof_Rc_simulated": 1.2404595077692018,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.2404595077692018,
+   "variants": {
+    "base": {
+     "wall_kWh": 1636.1747689083525,
+     "roof_kWh": 945.1680848340611,
+     "wall_WK": 130.7901067908608,
+     "roof_WK": 66.9168798870589,
+     "heating_kWh": 3345.099429372186
+    },
+    "tplus1": {
+     "wall_kWh": 1739.4067720632884,
+     "roof_kWh": 997.9719727709794,
+     "wall_WK": 130.7901067908608,
+     "roof_WK": 66.9168798870589,
+     "heating_kWh": 3558.815907149183
+    },
+    "tminus1": {
+     "wall_kWh": 1533.3958442736416,
+     "roof_kWh": 892.546465505916,
+     "wall_WK": 130.7901067908608,
+     "roof_WK": 66.9168798870589,
+     "heating_kWh": 3132.1168368322697
+    },
+    "leak167": {
+     "wall_kWh": 1636.1747932876447,
+     "roof_kWh": 945.1680982014321,
+     "wall_WK": 130.7901067908608,
+     "roof_WK": 66.9168798870589,
+     "heating_kWh": 3818.325750199287
+    },
+    "leak059": {
+     "wall_kWh": 1636.1747260563347,
+     "roof_kWh": 945.1680606097204,
+     "wall_WK": 130.7901067908608,
+     "roof_WK": 66.9168798870589,
+     "heating_kWh": 3055.5130854989725
+    }
+   }
+  },
+  "H094": {
+   "wall_U": 1.0917938358567214,
+   "roof_U": 0.5056410974734749,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7459238375945842,
+   "roof_Rc_simulated": 1.8376873458203393,
+   "wall_Rc_real_element": 0.7459238375945842,
+   "roof_Rc_real_element": 1.8376873458203393,
+   "variants": {
+    "base": {
+     "wall_kWh": 1401.9175226444556,
+     "roof_kWh": 607.6391192375386,
+     "wall_WK": 124.98332712325173,
+     "roof_WK": 46.70912379834376,
+     "heating_kWh": 2666.6189359726395
+    },
+    "tplus1": {
+     "wall_kWh": 1500.9114110815597,
+     "roof_kWh": 644.9814480266,
+     "wall_WK": 124.98332712325173,
+     "roof_WK": 46.70912379834376,
+     "heating_kWh": 2860.593913820373
+    },
+    "tminus1": {
+     "wall_kWh": 1303.4766408058304,
+     "roof_kWh": 570.4569779700491,
+     "wall_WK": 124.98332712325173,
+     "roof_WK": 46.70912379834376,
+     "heating_kWh": 2473.5038214222604
+    },
+    "leak167": {
+     "wall_kWh": 1401.8026974619036,
+     "roof_kWh": 607.5991684203636,
+     "wall_WK": 124.98332712325173,
+     "roof_WK": 46.70912379834376,
+     "heating_kWh": 3087.698476057059
+    },
+    "leak059": {
+     "wall_kWh": 1402.0581745485658,
+     "roof_kWh": 607.6884037929817,
+     "wall_WK": 124.98332712325173,
+     "roof_WK": 46.70912379834376,
+     "heating_kWh": 2409.040108039574
+    }
+   }
+  },
+  "H095": {
+   "wall_U": 0.5647687854999097,
+   "roof_U": 0.5612909509071653,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6006361004261982,
+   "roof_Rc_simulated": 1.6416072010136413,
+   "wall_Rc_real_element": 1.6006361004261982,
+   "roof_Rc_real_element": 1.6416072010136413,
+   "variants": {
+    "base": {
+     "wall_kWh": 782.3330566778382,
+     "roof_kWh": 702.6892721108975,
+     "wall_WK": 64.65202453881601,
+     "roof_WK": 51.84983705599246,
+     "heating_kWh": 2287.0583676643537
+    },
+    "tplus1": {
+     "wall_kWh": 835.031912102113,
+     "roof_kWh": 744.6229894413352,
+     "wall_WK": 64.65202453881601,
+     "roof_WK": 51.84983705599246,
+     "heating_kWh": 2448.412350725386
+    },
+    "tminus1": {
+     "wall_kWh": 730.0065980045542,
+     "roof_kWh": 661.0417981285012,
+     "wall_WK": 64.65202453881601,
+     "roof_WK": 51.84983705599246,
+     "heating_kWh": 2126.829976533658
+    },
+    "leak167": {
+     "wall_kWh": 781.4148834543503,
+     "roof_kWh": 701.9710302532014,
+     "wall_WK": 64.65202453881601,
+     "roof_WK": 51.84983705599246,
+     "heating_kWh": 2711.7780411647755
+    },
+    "leak059": {
+     "wall_kWh": 783.5424247862064,
+     "roof_kWh": 703.6311988148871,
+     "wall_WK": 64.65202453881601,
+     "roof_WK": 51.84983705599246,
+     "heating_kWh": 2028.6278362991427
+    }
+   }
+  },
+  "H096": {
+   "wall_U": 1.0493917787354146,
+   "roof_U": 0.5844408591943878,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7829329467446993,
+   "roof_Rc_simulated": 1.5710371122553484,
+   "wall_Rc_real_element": 0.19,
+   "roof_Rc_real_element": 1.5710371122553484,
+   "variants": {
+    "base": {
+     "wall_kWh": 1503.9800109375738,
+     "roof_kWh": 767.9020719498163,
+     "wall_WK": 120.1293427886245,
+     "roof_WK": 53.98833398100735,
+     "heating_kWh": 3158.5850225964136
+    },
+    "tplus1": {
+     "wall_kWh": 1599.4426116648347,
+     "roof_kWh": 810.9172979081395,
+     "wall_WK": 120.1293427886245,
+     "roof_WK": 53.98833398100735,
+     "heating_kWh": 3363.997665886415
+    },
+    "tminus1": {
+     "wall_kWh": 1408.9783897495704,
+     "roof_kWh": 725.0506896800002,
+     "wall_WK": 120.1293427886245,
+     "roof_WK": 53.98833398100735,
+     "heating_kWh": 2954.037993517685
+    },
+    "leak167": {
+     "wall_kWh": 1503.9800465589124,
+     "roof_kWh": 767.902091192665,
+     "wall_WK": 120.1293427886245,
+     "roof_WK": 53.98833398100735,
+     "heating_kWh": 3626.6192874429516
+    },
+    "leak059": {
+     "wall_kWh": 1504.0142047741779,
+     "roof_kWh": 767.9163254149596,
+     "wall_WK": 120.1293427886245,
+     "roof_WK": 53.98833398100735,
+     "heating_kWh": 2872.246060934183
+    }
+   }
+  },
+  "H097": {
+   "wall_U": 0.408489553248711,
+   "roof_U": 1.2580353459513687,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.2780430210442733,
+   "roof_Rc_simulated": 0.6548902256349295,
+   "wall_Rc_real_element": 2.2780430210442733,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 647.0845987231243,
+     "roof_kWh": 1688.5037803938872,
+     "wall_WK": 46.76192682481364,
+     "roof_WK": 116.21232730161387,
+     "heating_kWh": 3146.8598541935253
+    },
+    "tplus1": {
+     "wall_kWh": 685.4385651768289,
+     "roof_kWh": 1780.3977920894895,
+     "wall_WK": 46.76192682481364,
+     "roof_WK": 116.21232730161387,
+     "heating_kWh": 3335.1640717057476
+    },
+    "tminus1": {
+     "wall_kWh": 608.8286152800906,
+     "roof_kWh": 1596.946971080836,
+     "wall_WK": 46.76192682481364,
+     "roof_WK": 116.21232730161387,
+     "heating_kWh": 2959.0867164461188
+    },
+    "leak167": {
+     "wall_kWh": 647.0846175947855,
+     "roof_kWh": 1688.5038135068662,
+     "wall_WK": 46.76192682481364,
+     "roof_WK": 116.21232730161387,
+     "heating_kWh": 3639.653902993493
+    },
+    "leak059": {
+     "wall_kWh": 647.084580599368,
+     "roof_kWh": 1688.5037379855526,
+     "wall_WK": 46.76192682481364,
+     "roof_WK": 116.21232730161387,
+     "heating_kWh": 2845.299181671679
+    }
+   }
+  },
+  "H098": {
+   "wall_U": 0.5144016111984495,
+   "roof_U": 0.5816767021088068,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.774006352682696,
+   "roof_Rc_simulated": 1.5791680470863052,
+   "wall_Rc_real_element": 1.774006352682696,
+   "roof_Rc_real_element": 1.5791680470863052,
+   "variants": {
+    "base": {
+     "wall_kWh": 695.3673041056866,
+     "roof_kWh": 707.9337973388679,
+     "wall_WK": 58.88623175335522,
+     "roof_WK": 53.73299208701654,
+     "heating_kWh": 1963.7212008682113
+    },
+    "tplus1": {
+     "wall_kWh": 744.5734429529948,
+     "roof_kWh": 752.4065067164672,
+     "wall_WK": 58.88623175335522,
+     "roof_WK": 53.73299208701654,
+     "heating_kWh": 2107.9449785642955
+    },
+    "tminus1": {
+     "wall_kWh": 646.3482787081797,
+     "roof_kWh": 663.6267781184497,
+     "wall_WK": 58.88623175335522,
+     "roof_WK": 53.73299208701654,
+     "heating_kWh": 1819.9185955846553
+    },
+    "leak167": {
+     "wall_kWh": 695.340392394934,
+     "roof_kWh": 707.9116554086629,
+     "wall_WK": 58.88623175335522,
+     "roof_WK": 53.73299208701654,
+     "heating_kWh": 2375.4755679972577
+    },
+    "leak059": {
+     "wall_kWh": 695.4402680595308,
+     "roof_kWh": 707.9926613514426,
+     "wall_WK": 58.88623175335522,
+     "roof_WK": 53.73299208701654,
+     "heating_kWh": 1711.8840410201237
+    }
+   }
+  },
+  "H099": {
+   "wall_U": 0.6577481546260967,
+   "roof_U": 0.6709021438014569,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3503387390246038,
+   "roof_Rc_simulated": 1.3505303392441306,
+   "wall_Rc_real_element": 1.3503387390246038,
+   "roof_Rc_real_element": 1.3505303392441306,
+   "variants": {
+    "base": {
+     "wall_kWh": 900.7546382618935,
+     "roof_kWh": 827.4642407647145,
+     "wall_WK": 75.29585721634069,
+     "roof_WK": 61.9752853317869,
+     "heating_kWh": 2407.2804152075905
+    },
+    "tplus1": {
+     "wall_kWh": 962.3775676313812,
+     "roof_kWh": 877.6935540958209,
+     "wall_WK": 75.29585721634069,
+     "roof_WK": 61.9752853317869,
+     "heating_kWh": 2577.191204473431
+    },
+    "tminus1": {
+     "wall_kWh": 839.3922694631489,
+     "roof_kWh": 777.4352335825481,
+     "wall_WK": 75.29585721634069,
+     "roof_WK": 61.9752853317869,
+     "heating_kWh": 2237.9756146215377
+    },
+    "leak167": {
+     "wall_kWh": 900.7539758575904,
+     "roof_kWh": 827.4637588649192,
+     "wall_WK": 75.29585721634069,
+     "roof_WK": 61.9752853317869,
+     "heating_kWh": 2836.520017569539
+    },
+    "leak059": {
+     "wall_kWh": 900.7824327509975,
+     "roof_kWh": 827.4839071311427,
+     "wall_WK": 75.29585721634069,
+     "roof_WK": 61.9752853317869,
+     "heating_kWh": 2144.678167510574
+    }
+   }
+  },
+  "H100": {
+   "wall_U": 0.5576167483571569,
+   "roof_U": 0.6596207783453649,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 1.62334642107897,
+   "roof_Rc_simulated": 1.3760225887796684,
+   "wall_Rc_real_element": 1.62334642107897,
+   "roof_Rc_real_element": 1.3760225887796684,
+   "variants": {
+    "base": {
+     "wall_kWh": 777.5169237812152,
+     "roof_kWh": 822.7647793694299,
+     "wall_WK": 63.83329359488381,
+     "roof_WK": 60.933157430522705,
+     "heating_kWh": 2190.410337571528
+    },
+    "tplus1": {
+     "wall_kWh": 830.5482063808269,
+     "roof_kWh": 872.8214510350846,
+     "wall_WK": 63.83329359488381,
+     "roof_WK": 60.933157430522705,
+     "heating_kWh": 2344.026800420319
+    },
+    "tminus1": {
+     "wall_kWh": 724.6744115304625,
+     "roof_kWh": 772.8848448980909,
+     "wall_WK": 63.83329359488381,
+     "roof_WK": 60.933157430522705,
+     "heating_kWh": 2037.2183678390859
+    },
+    "leak167": {
+     "wall_kWh": 777.5169434240111,
+     "roof_kWh": 822.7647970830549,
+     "wall_WK": 63.83329359488381,
+     "roof_WK": 60.933157430522705,
+     "heating_kWh": 2618.836928917616
+    },
+    "leak059": {
+     "wall_kWh": 777.5278243200894,
+     "roof_kWh": 822.7740235115618,
+     "wall_WK": 63.83329359488381,
+     "roof_WK": 60.933157430522705,
+     "heating_kWh": 1928.2669792490556
+    }
+   }
+  },
+  "H101": {
+   "wall_U": 1.0858200520432426,
+   "roof_U": 0.5699789327410092,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7509629147281349,
+   "roof_Rc_simulated": 1.614450809595776,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 1.614450809595776,
+   "variants": {
+    "base": {
+     "wall_kWh": 1512.9381107880952,
+     "roof_kWh": 730.4572294810332,
+     "wall_WK": 124.2994769749884,
+     "roof_WK": 52.65239844006996,
+     "heating_kWh": 3100.824548064392
+    },
+    "tplus1": {
+     "wall_kWh": 1611.2976458413114,
+     "roof_kWh": 772.3288067703435,
+     "wall_WK": 124.2994769749884,
+     "roof_WK": 52.65239844006996,
+     "heating_kWh": 3307.8655569293537
+    },
+    "tminus1": {
+     "wall_kWh": 1415.0246258028276,
+     "roof_kWh": 688.72874419167,
+     "wall_WK": 124.2994769749884,
+     "roof_WK": 52.65239844006996,
+     "heating_kWh": 2894.577637307629
+    },
+    "leak167": {
+     "wall_kWh": 1512.9381494630875,
+     "roof_kWh": 730.4572468970217,
+     "wall_WK": 124.2994769749884,
+     "roof_WK": 52.65239844006996,
+     "heating_kWh": 3557.4230355341156
+    },
+    "leak059": {
+     "wall_kWh": 1512.9380627000628,
+     "roof_kWh": 730.4572067091013,
+     "wall_WK": 124.2994769749884,
+     "roof_WK": 52.65239844006996,
+     "heating_kWh": 2821.4132965218987
+    }
+   }
+  },
+  "H102": {
+   "wall_U": 0.4488382359897673,
+   "roof_U": 0.30134693032554655,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.0579741782578393,
+   "roof_Rc_simulated": 3.178434333874565,
+   "wall_Rc_real_element": 2.0579741782578393,
+   "roof_Rc_real_element": 3.178434333874565,
+   "variants": {
+    "base": {
+     "wall_kWh": 695.9090813095779,
+     "roof_kWh": 421.99382389657393,
+     "wall_WK": 51.380850698898904,
+     "roof_WK": 27.83723701486747,
+     "heating_kWh": 1761.3328443119733
+    },
+    "tplus1": {
+     "wall_kWh": 740.0309583907277,
+     "roof_kWh": 445.89976620890354,
+     "wall_WK": 51.380850698898904,
+     "roof_WK": 27.83723701486747,
+     "heating_kWh": 1880.2201883457767
+    },
+    "tminus1": {
+     "wall_kWh": 651.9156644739769,
+     "roof_kWh": 398.14722639828136,
+     "wall_WK": 51.380850698898904,
+     "roof_WK": 27.83723701486747,
+     "heating_kWh": 1642.6958822003514
+    },
+    "leak167": {
+     "wall_kWh": 695.9090984985714,
+     "roof_kWh": 421.9938340475644,
+     "wall_WK": 51.380850698898904,
+     "roof_WK": 27.83723701486747,
+     "heating_kWh": 2214.6723905959393
+    },
+    "leak059": {
+     "wall_kWh": 695.9424686174254,
+     "roof_kWh": 422.01012051905093,
+     "wall_WK": 51.380850698898904,
+     "roof_WK": 27.83723701486747,
+     "heating_kWh": 1483.9954180585787
+    }
+   }
+  },
+  "H103": {
+   "wall_U": 0.5526787045509544,
+   "roof_U": 0.31955688142674055,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6393695157161692,
+   "roof_Rc_simulated": 2.9893333303769056,
+   "wall_Rc_real_element": 1.6393695157161692,
+   "roof_Rc_real_element": 2.9893333303769056,
+   "variants": {
+    "base": {
+     "wall_kWh": 798.8960657896282,
+     "roof_kWh": 423.28090636119896,
+     "wall_WK": 63.26801000002337,
+     "roof_WK": 29.519400242100154,
+     "heating_kWh": 1922.8148863378287
+    },
+    "tplus1": {
+     "wall_kWh": 851.4374384324831,
+     "roof_kWh": 447.85870183847396,
+     "wall_WK": 63.26801000002337,
+     "roof_WK": 29.519400242100154,
+     "heating_kWh": 2057.7506758571526
+    },
+    "tminus1": {
+     "wall_kWh": 746.698438860921,
+     "roof_kWh": 398.8492259892861,
+     "wall_WK": 63.26801000002337,
+     "roof_WK": 29.519400242100154,
+     "heating_kWh": 1788.6992002909126
+    },
+    "leak167": {
+     "wall_kWh": 797.6414075287554,
+     "roof_kWh": 422.68917082714506,
+     "wall_WK": 63.26801000002337,
+     "roof_WK": 29.519400242100154,
+     "heating_kWh": 2353.4004005726165
+    },
+    "leak059": {
+     "wall_kWh": 800.7789964446331,
+     "roof_kWh": 424.1597099785812,
+     "wall_WK": 63.26801000002337,
+     "roof_WK": 29.519400242100154,
+     "heating_kWh": 1661.3828566710972
+    }
+   }
+  },
+  "H104": {
+   "wall_U": 1.143559956417768,
+   "roof_U": 1.25624227132855,
+   "true_scope": 3,
+   "stand_in_wall": true,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.7044622390701109,
+   "roof_Rc_simulated": 0.6560247977823905,
+   "wall_Rc_real_element": 0.33,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1379.4889677561923,
+     "roof_kWh": 1368.721510195673,
+     "wall_WK": 130.90926457361854,
+     "roof_WK": 116.04669016302802,
+     "heating_kWh": 3305.984222620275
+    },
+    "tplus1": {
+     "wall_kWh": 1480.0672005295392,
+     "roof_kWh": 1456.1738422143073,
+     "wall_WK": 130.90926457361854,
+     "roof_WK": 116.04669016302802,
+     "heating_kWh": 3543.888298674848
+    },
+    "tminus1": {
+     "wall_kWh": 1279.5480782096838,
+     "roof_kWh": 1281.7974964931382,
+     "wall_WK": 130.90926457361854,
+     "roof_WK": 116.04669016302802,
+     "heating_kWh": 3069.345418373444
+    },
+    "leak167": {
+     "wall_kWh": 1379.4836825830973,
+     "roof_kWh": 1368.717090953884,
+     "wall_WK": 130.90926457361854,
+     "roof_WK": 116.04669016302802,
+     "heating_kWh": 3723.198079096701
+    },
+    "leak059": {
+     "wall_kWh": 1379.533695294252,
+     "roof_kWh": 1368.7586599913075,
+     "wall_WK": 130.90926457361854,
+     "roof_WK": 116.04669016302802,
+     "heating_kWh": 3050.76419871866
+    }
+   }
+  },
+  "H105": {
+   "wall_U": 0.33088326316089683,
+   "roof_U": 0.383730568561916,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": true
+   },
+   "wall_Rc_simulated": 2.8522139084554885,
+   "roof_Rc_simulated": 2.4659951484908795,
+   "wall_Rc_real_element": 2.8522139084554885,
+   "roof_Rc_real_element": 2.4659951484908795,
+   "variants": {
+    "base": {
+     "wall_kWh": 495.74149853345864,
+     "roof_kWh": 512.8755487957139,
+     "wall_WK": 37.877930577247234,
+     "roof_WK": 35.447511528881655,
+     "heating_kWh": 1712.8090149756877
+    },
+    "tplus1": {
+     "wall_kWh": 528.159311923367,
+     "roof_kWh": 543.0199841169009,
+     "wall_WK": 37.877930577247234,
+     "roof_WK": 35.447511528881655,
+     "heating_kWh": 1834.007920630813
+    },
+    "tminus1": {
+     "wall_kWh": 463.44451317673935,
+     "roof_kWh": 482.8401089833079,
+     "wall_WK": 37.877930577247234,
+     "roof_WK": 35.447511528881655,
+     "heating_kWh": 1592.015006441573
+    },
+    "leak167": {
+     "wall_kWh": 495.6491689912047,
+     "roof_kWh": 512.7931187243154,
+     "wall_WK": 37.877930577247234,
+     "roof_WK": 35.447511528881655,
+     "heating_kWh": 2147.0065664690096
+    },
+    "leak059": {
+     "wall_kWh": 495.9596745123528,
+     "roof_kWh": 513.0603586233431,
+     "wall_WK": 37.877930577247234,
+     "roof_WK": 35.447511528881655,
+     "heating_kWh": 1447.5680605266084
+    }
+   }
+  },
+  "H106": {
+   "wall_U": 0.26706684860526175,
+   "roof_U": 0.38222528218118446,
+   "true_scope": 0,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 3.5743808740112497,
+   "roof_Rc_simulated": 2.476258124772538,
+   "wall_Rc_real_element": 3.5743808740112497,
+   "roof_Rc_real_element": 2.476258124772538,
+   "variants": {
+    "base": {
+     "wall_kWh": 435.4097808475857,
+     "roof_kWh": 550.0836794969844,
+     "wall_WK": 30.57253320798906,
+     "roof_WK": 35.308459129342,
+     "heating_kWh": 1909.6697835775253
+    },
+    "tplus1": {
+     "wall_kWh": 461.67910656597405,
+     "roof_kWh": 580.1449026464848,
+     "wall_WK": 30.57253320798906,
+     "roof_WK": 35.308459129342,
+     "heating_kWh": 2034.5162139308852
+    },
+    "tminus1": {
+     "wall_kWh": 409.23124062896625,
+     "roof_kWh": 520.1269844074968,
+     "wall_WK": 30.57253320798906,
+     "roof_WK": 35.308459129342,
+     "heating_kWh": 1785.3227465588839
+    },
+    "leak167": {
+     "wall_kWh": 435.3617941225774,
+     "roof_kWh": 550.0299816224356,
+     "wall_WK": 30.57253320798906,
+     "roof_WK": 35.308459129342,
+     "heating_kWh": 2379.457667018321
+    },
+    "leak059": {
+     "wall_kWh": 435.5830549984949,
+     "roof_kWh": 550.2696478014137,
+     "wall_WK": 30.57253320798906,
+     "roof_WK": 35.308459129342,
+     "heating_kWh": 1622.734305424246
+    }
+   }
+  },
+  "H107": {
+   "wall_U": 0.6828010946929688,
+   "roof_U": 0.7572904041179294,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": false,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.294555355538298,
+   "roof_Rc_simulated": 1.1804973872140527,
+   "wall_Rc_real_element": 1.294555355538298,
+   "roof_Rc_real_element": 1.1804973872140527,
+   "variants": {
+    "base": {
+     "wall_kWh": 970.9237331261975,
+     "roof_kWh": 963.4366310389553,
+     "wall_WK": 78.16379775689161,
+     "roof_WK": 69.95549098755312,
+     "heating_kWh": 2556.771569104002
+    },
+    "tplus1": {
+     "wall_kWh": 1034.8557148515201,
+     "roof_kWh": 1019.9894181343942,
+     "wall_WK": 78.16379775689161,
+     "roof_WK": 69.95549098755312,
+     "heating_kWh": 2727.621344599704
+    },
+    "tminus1": {
+     "wall_kWh": 907.2956023078926,
+     "roof_kWh": 907.1449878165295,
+     "wall_WK": 78.16379775689161,
+     "roof_WK": 69.95549098755312,
+     "heating_kWh": 2386.597035371212
+    },
+    "leak167": {
+     "wall_kWh": 970.8600465711901,
+     "roof_kWh": 963.3808821682311,
+     "wall_WK": 78.16379775689161,
+     "roof_WK": 69.95549098755312,
+     "heating_kWh": 3003.4761092361905
+    },
+    "leak059": {
+     "wall_kWh": 971.1266582045063,
+     "roof_kWh": 963.6122894793053,
+     "wall_WK": 78.16379775689161,
+     "roof_WK": 69.95549098755312,
+     "heating_kWh": 2283.793795272578
+    }
+   }
+  },
+  "H108": {
+   "wall_U": 0.7872635138574962,
+   "roof_U": 1.263358933581849,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": true,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": true,
+    "typical": true,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.1002227175499608,
+   "roof_Rc_simulated": 0.6515406884129286,
+   "wall_Rc_real_element": 1.1002227175499608,
+   "roof_Rc_real_element": 0.22,
+   "variants": {
+    "base": {
+     "wall_kWh": 1022.7401320298598,
+     "roof_kWh": 1444.9790549997615,
+     "wall_WK": 90.1221549830811,
+     "roof_WK": 116.70409926185583,
+     "heating_kWh": 3049.9606701913604
+    },
+    "tplus1": {
+     "wall_kWh": 1093.6870377988284,
+     "roof_kWh": 1534.311512423329,
+     "wall_WK": 90.1221549830811,
+     "roof_WK": 116.70409926185583,
+     "heating_kWh": 3260.067742071763
+    },
+    "tminus1": {
+     "wall_kWh": 952.2804610236697,
+     "roof_kWh": 1356.296681186726,
+     "wall_WK": 90.1221549830811,
+     "roof_WK": 116.70409926185583,
+     "heating_kWh": 2841.191624363349
+    },
+    "leak167": {
+     "wall_kWh": 1022.4101374320369,
+     "roof_kWh": 1444.5578365546917,
+     "wall_WK": 90.1221549830811,
+     "roof_WK": 116.70409926185583,
+     "heating_kWh": 3477.3721479742817
+    },
+    "leak059": {
+     "wall_kWh": 1023.3026308115373,
+     "roof_kWh": 1445.683687753564,
+     "wall_WK": 90.1221549830811,
+     "roof_WK": 116.70409926185583,
+     "heating_kWh": 2789.277937983046
+    }
+   }
+  },
+  "X01": {
+   "wall_U": 1.923076923076923,
+   "roof_U": 2.0408163265306123,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.35,
+   "roof_Rc_simulated": 0.35,
+   "wall_Rc_real_element": 0.35,
+   "roof_Rc_real_element": 0.35,
+   "variants": {
+    "base": {
+     "wall_kWh": 2269.7557778999612,
+     "roof_kWh": 2147.5222259895895,
+     "wall_WK": 220.1446319501308,
+     "roof_WK": 188.52253687824515,
+     "heating_kWh": 5029.008242474934
+    }
+   }
+  },
+  "X02": {
+   "wall_U": 1.923076923076923,
+   "roof_U": 0.3787878787878788,
+   "true_scope": 1,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.35,
+   "roof_Rc_simulated": 2.5,
+   "wall_Rc_real_element": 0.35,
+   "roof_Rc_real_element": 2.5,
+   "variants": {
+    "base": {
+     "wall_kWh": 2470.6808916451255,
+     "roof_kWh": 473.33789635913513,
+     "wall_WK": 220.1446319501308,
+     "roof_WK": 34.99092540543186,
+     "heating_kWh": 3568.111821811325
+    }
+   }
+  },
+  "X03": {
+   "wall_U": 1.6666666666666667,
+   "roof_U": 1.0,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.43,
+   "roof_Rc_simulated": 0.86,
+   "wall_Rc_real_element": 0.43,
+   "roof_Rc_real_element": 0.86,
+   "variants": {
+    "base": {
+     "wall_kWh": 2118.1969857842514,
+     "roof_kWh": 1178.5990979306898,
+     "wall_WK": 190.79201435678004,
+     "roof_WK": 92.37604307034012,
+     "heating_kWh": 3917.519010932379
+    }
+   }
+  },
+  "X04": {
+   "wall_U": 0.5649717514124294,
+   "roof_U": 2.0408163265306123,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.6,
+   "roof_Rc_simulated": 0.35,
+   "wall_Rc_real_element": 1.6,
+   "roof_Rc_real_element": 0.35,
+   "variants": {
+    "base": {
+     "wall_kWh": 767.7127986573053,
+     "roof_kWh": 2303.0595009685426,
+     "wall_WK": 64.67525910399324,
+     "roof_WK": 188.52253687824515,
+     "heating_kWh": 3693.385335968068
+    }
+   }
+  },
+  "X05": {
+   "wall_U": 0.9803921568627451,
+   "roof_U": 1.0101010101010102,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 0.85,
+   "roof_Rc_simulated": 0.85,
+   "wall_Rc_real_element": 0.85,
+   "roof_Rc_real_element": 0.85,
+   "variants": {
+    "base": {
+     "wall_kWh": 1341.3496541958962,
+     "roof_kWh": 1236.2761686514282,
+     "wall_WK": 112.23059668045885,
+     "roof_WK": 93.30913441448497,
+     "heating_kWh": 3204.5075752386547
+    }
+   }
+  },
+  "X06": {
+   "wall_U": 0.6802721088435374,
+   "roof_U": 0.6944444444444444,
+   "true_scope": 3,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": false,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": true,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 1.3,
+   "roof_Rc_simulated": 1.3,
+   "wall_Rc_real_element": 1.3,
+   "roof_Rc_real_element": 1.3,
+   "variants": {
+    "base": {
+     "wall_kWh": 986.636702948897,
+     "roof_kWh": 900.9710449506226,
+     "wall_WK": 77.87429157419594,
+     "roof_WK": 64.1500299099584,
+     "heating_kWh": 2521.05483842167
+    }
+   }
+  },
+  "X07": {
+   "wall_U": 0.4608294930875576,
+   "roof_U": 0.4672897196261682,
+   "true_scope": 2,
+   "stand_in_wall": false,
+   "stand_in_roof": false,
+   "tags": {
+    "near_threshold": true,
+    "stand_in": false,
+    "typical": null,
+    "nearly_equal": false,
+    "nearly_equal_WK_provisional": false
+   },
+   "wall_Rc_simulated": 2.0,
+   "roof_Rc_simulated": 2.0,
+   "wall_Rc_real_element": 2.0,
+   "roof_Rc_real_element": 2.0,
+   "variants": {
+    "base": {
+     "wall_kWh": 702.0711418600272,
+     "roof_kWh": 636.3090940807423,
+     "wall_WK": 52.75355235671338,
+     "roof_WK": 43.16637526651407,
+     "heating_kWh": 1977.5810417048062
+    }
+   }
+  }
+ },
+ "fields": {
+  "wall_U, roof_U": "U of the simulated element, W/m2K (for a stand-in house: the stand-in value that was simulated). Decides the true scope.",
+  "wall_Rc_simulated, roof_Rc_simulated": "Rc of the simulated element, m2K/W (stand-in value where there is one).",
+  "wall_Rc_real_element, roof_Rc_real_element": "Rc of the real element the house was drawn with, m2K/W; differs from the simulated Rc only for stand-in houses.",
+  "true_scope": "true scope from the simulated U: 0 neither, 1 wall only, 2 roof only, 3 wall and roof.",
+  "stand_in_wall, stand_in_roof": "true when that element was simulated at a stand-in value (the weakest insulation the model covers).",
+  "tags": "tags fixed before scoring (near threshold, stand-in, typical, nearly equal).",
+  "variants.{base,tplus1,tminus1,leak167,leak059}": "true heat loss per element over the 40 test days: wall_kWh, roof_kWh; the same as W/K: wall_WK, roof_WK; and heating_kWh."
+ },
+ "note": "Simulated hidden values, unlocked only after NEST's answers were saved."
+}

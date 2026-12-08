@@ -1,0 +1,1203 @@
+id,set,period,arm,stand_in,true_scope,reliable,category_none,category_50,category_90,category_by_records_50,records_right_50,records_inconclusive_50,records_wall_within10,records_roof_within10,records_both_within10,both_within10_house,records_confidently_wrong,confidently_wrong_house,named_year_guess
+H001,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H002,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H003,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H004,headline,up to 1964,hourly,0,neither,1,right,right,inconclusive,right,21,3,25,24,24,1,1,0,
+H005,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H006,headline,1975-1991,hourly,0,roof only,1,wrong,wrong,inconclusive,wrong,14,1,25,19,19,1,5,1,
+H007,headline,up to 1964,hourly,1,wall only,1,wrong,wrong,inconclusive,wrong,10,0,25,18,18,1,3,1,
+H008,headline,1975-1991,hourly,0,neither,1,right,right,right,right,25,0,24,18,17,1,2,0,
+H009,headline,up to 1964,hourly,1,wall only,1,right,right,right,right,25,0,25,14,14,0,2,0,
+H010,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,23,23,21,1,4,1,
+H011,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,25,0,17,25,17,1,6,1,
+H012,headline,1975-1991,hourly,0,roof only,1,right,right,inconclusive,right,20,2,24,20,19,1,4,1,
+H013,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H014,headline,1975-1991,hourly,0,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H015,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,3,1,
+H016,headline,up to 1964,hourly,1,wall only,1,right,right,right,right,25,0,25,17,17,1,3,1,
+H017,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H018,headline,1975-1991,hourly,0,neither,1,right,right,inconclusive,right,23,0,22,15,14,0,3,1,
+H019,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H020,headline,1975-1991,hourly,0,roof only,1,right,right,inconclusive,right,21,0,15,21,13,0,7,1,
+H021,headline,up to 1964,hourly,1,wall and roof,1,right,right,inconclusive,right,25,0,24,25,24,1,1,0,
+H022,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,21,22,18,1,6,1,
+H023,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H024,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H025,headline,up to 1964,hourly,0,wall and roof,1,right,right,inconclusive,right,22,0,21,22,19,1,6,1,
+H026,headline,1975-1991,hourly,0,wall and roof,1,right,right,inconclusive,right,25,0,24,24,23,1,2,0,
+H027,headline,up to 1964,hourly,0,wall and roof,1,right,right,right,right,25,0,25,23,23,1,1,0,
+H028,headline,1975-1991,hourly,0,neither,1,right,right,right,right,25,0,24,16,16,0,6,1,
+H029,headline,up to 1964,hourly,1,wall only,1,right,right,inconclusive,right,24,0,25,15,15,0,5,1,
+H030,headline,1975-1991,hourly,0,neither,1,right,right,inconclusive,right,21,0,25,16,16,0,3,1,
+H031,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,23,25,23,1,2,0,
+H032,headline,1965-1974,hourly,1,wall only,1,right,right,right,right,25,0,25,17,17,1,2,0,
+H033,headline,1965-1974,hourly,1,roof only,1,right,right,right,right,25,0,24,25,24,1,1,0,
+H034,headline,1965-1974,hourly,0,wall only,1,right,right,right,right,25,0,25,17,17,1,0,0,
+H035,headline,up to 1964,hourly,1,wall only,1,right,right,inconclusive,right,18,0,25,22,22,1,1,0,
+H036,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,18,24,17,1,3,1,
+H037,headline,up to 1964,hourly,0,wall only,1,right,right,right,right,25,0,25,22,22,1,1,0,
+H038,headline,up to 1964,hourly,1,roof only,1,right,right,right,right,25,0,21,25,21,1,2,0,
+H039,headline,up to 1964,hourly,1,wall only,1,right,right,right,right,25,0,24,13,13,0,9,1,
+H040,headline,up to 1964,hourly,0,wall and roof,1,right,right,right,right,25,0,23,21,20,1,3,1,
+H041,headline,up to 1964,hourly,1,wall and roof,1,right,right,inconclusive,right,22,0,25,20,20,1,3,1,
+H042,headline,1975-1991,hourly,0,neither,1,right,right,inconclusive,right,22,0,25,21,21,1,3,1,
+H043,headline,1965-1974,hourly,0,roof only,1,right,right,inconclusive,right,24,0,22,24,21,1,4,1,
+H044,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,24,0,25,21,21,1,4,1,
+H045,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H046,headline,1975-1991,hourly,0,neither,1,wrong,wrong,inconclusive,wrong,15,0,24,21,21,1,3,1,
+H047,headline,up to 1964,hourly,0,wall only,1,wrong,wrong,inconclusive,wrong,13,1,23,17,16,0,3,1,
+H048,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H049,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,4,1,
+H050,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,22,24,21,1,3,1,
+H051,headline,1965-1974,hourly,0,wall only,1,right,right,right,right,25,0,24,20,19,1,2,0,
+H052,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,22,24,21,1,4,1,
+H053,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H054,headline,1965-1974,hourly,0,wall only,1,right,right,inconclusive,right,19,0,24,15,14,0,3,1,
+H055,headline,1965-1974,hourly,0,roof only,1,right,right,right,right,25,0,22,25,22,1,2,0,
+H056,headline,up to 1964,hourly,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,25,16,16,0,3,1,
+H057,headline,1975-1991,hourly,0,roof only,1,right,right,inconclusive,right,20,0,24,25,24,1,1,0,
+H058,headline,up to 1964,hourly,1,roof only,1,right,right,right,right,25,0,21,25,21,1,3,1,
+H059,headline,up to 1964,hourly,0,wall only,1,right,right,right,right,25,0,24,21,21,1,2,0,
+H060,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,24,0,22,24,21,1,1,0,
+H061,headline,up to 1964,hourly,0,wall and roof,1,right,right,right,right,25,0,22,19,17,1,7,1,
+H062,headline,up to 1964,hourly,1,roof only,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H063,headline,1975-1991,hourly,0,neither,1,right,right,right,right,23,0,16,18,12,0,5,1,
+H064,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H065,headline,1965-1974,hourly,1,wall and roof,1,wrong,wrong,inconclusive,wrong,15,0,24,21,20,1,4,1,
+H066,headline,1965-1974,hourly,0,neither,1,right,right,inconclusive,right,22,0,19,22,16,0,8,1,
+H067,headline,1965-1974,hourly,1,wall and roof,1,right,right,inconclusive,right,21,0,25,25,25,1,0,0,
+H068,headline,1965-1974,hourly,0,wall and roof,1,right,right,inconclusive,right,23,0,24,23,22,1,3,1,
+H069,headline,1975-1991,hourly,0,wall only,1,right,right,inconclusive,right,20,0,24,18,18,1,3,1,
+H070,headline,up to 1964,hourly,0,neither,1,wrong,wrong,inconclusive,wrong,12,0,20,21,20,1,4,1,
+H071,headline,up to 1964,hourly,1,wall and roof,1,right,right,inconclusive,right,24,0,22,24,22,1,2,0,
+H072,headline,up to 1964,hourly,0,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H073,headline,up to 1964,hourly,0,neither,1,wrong,wrong,inconclusive,wrong,10,0,24,19,18,1,4,1,
+H074,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H075,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H076,headline,1975-1991,hourly,0,wall only,1,right,right,inconclusive,right,20,0,25,14,14,0,3,1,
+H077,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H078,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,4,1,
+H079,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H080,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,25,0,23,22,21,1,4,1,
+H081,headline,1965-1974,hourly,0,roof only,1,right,right,right,right,25,0,24,22,21,1,1,0,
+H082,headline,1965-1974,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H083,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,24,0,18,18,14,0,6,1,
+H084,headline,1975-1991,hourly,0,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H085,headline,up to 1964,hourly,0,roof only,1,right,right,inconclusive,right,24,0,25,25,25,1,0,0,
+H086,headline,1965-1974,hourly,0,roof only,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H087,headline,up to 1964,hourly,1,wall only,1,right,right,right,right,25,0,25,17,17,1,2,0,
+H088,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H089,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,23,0,24,25,24,1,1,0,
+H090,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,18,22,15,0,6,1,
+H091,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,25,0,22,25,22,1,1,0,
+H092,headline,1975-1991,hourly,0,neither,1,wrong,wrong,inconclusive,wrong,15,0,24,18,17,1,5,1,
+H093,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,23,16,14,0,11,1,
+H094,headline,up to 1964,hourly,0,wall and roof,1,right,right,inconclusive,right,24,0,25,21,21,1,0,0,
+H095,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H096,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H097,headline,up to 1964,hourly,1,roof only,1,right,right,right,right,25,0,23,25,23,1,1,0,
+H098,headline,up to 1964,hourly,0,roof only,1,right,right,right,right,25,0,22,20,20,1,5,1,
+H099,headline,1975-1991,hourly,0,wall and roof,1,wrong,wrong,inconclusive,wrong,15,0,24,24,23,1,2,0,
+H100,headline,1975-1991,hourly,0,roof only,1,right,right,right,right,24,0,20,22,19,1,3,1,
+H101,headline,up to 1964,hourly,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,24,0,19,15,15,0,8,1,
+H102,headline,up to 1964,hourly,0,neither,1,right,right,right,right,25,0,21,16,16,0,5,1,
+H103,headline,1975-1991,hourly,0,neither,1,right,right,right,right,25,0,25,12,12,0,3,1,
+H104,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H105,headline,up to 1964,hourly,0,neither,1,right,right,inconclusive,right,22,0,10,16,7,0,1,0,
+H106,headline,up to 1964,hourly,0,neither,1,right,right,inconclusive,right,24,0,22,20,18,1,2,0,
+H107,headline,1975-1991,hourly,0,wall and roof,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H108,headline,up to 1964,hourly,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+X01,stress,,hourly,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+X02,stress,,hourly,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,22,0,0,8,0,0,25,1,
+X03,stress,,hourly,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,0,25,0,0,25,1,
+X04,stress,,hourly,0,roof only,0,no reliable answer,no reliable answer,no reliable answer,right,18,0,17,0,0,0,25,1,
+X05,reference,,hourly,0,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+X06,reference,,hourly,0,wall and roof,1,right,right,inconclusive,right,20,0,22,21,19,1,6,1,
+X07,reference,,hourly,0,roof only,1,right,right,inconclusive,right,17,0,18,18,16,0,6,1,
+H001,headline,up to 1964,leak059,0,roof only,0,no reliable answer,no reliable answer,no reliable answer,wrong,1,1,8,0,0,0,25,1,
+H002,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,12,3,1,0,24,1,
+H003,headline,1965-1974,leak059,1,wall and roof,1,right,right,right,right,25,0,18,2,0,0,25,1,
+H004,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,3,0,0,0,25,1,
+H005,headline,up to 1964,leak059,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,17,0,0,0,25,1,
+H006,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,wrong,wrong,0,0,6,0,0,0,25,1,
+H007,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,17,0,0,0,25,1,
+H008,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,7,0,0,0,25,1,
+H009,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,22,0,0,0,25,1,
+H010,headline,1965-1974,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,2,0,15,0,0,0,25,1,
+H011,headline,up to 1964,leak059,0,roof only,1,right,right,right,right,24,0,5,0,0,0,25,1,
+H012,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,wrong,wrong,0,0,12,0,0,0,25,1,
+H013,headline,1975-1991,leak059,0,roof only,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H014,headline,1975-1991,leak059,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,2,0,0,0,25,1,
+H015,headline,up to 1964,leak059,1,wall and roof,1,right,right,inconclusive,right,19,0,21,0,0,0,25,1,
+H016,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H017,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,5,0,1,0,0,0,25,1,
+H018,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,24,0,0,0,25,1,
+H019,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,17,0,0,0,25,1,
+H020,headline,1975-1991,leak059,0,roof only,1,right,right,inconclusive,right,20,0,16,0,0,0,25,1,
+H021,headline,up to 1964,leak059,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,wrong,1,0,6,0,0,0,25,1,
+H022,headline,1975-1991,leak059,0,roof only,1,right,right,inconclusive,right,23,0,0,0,0,0,25,1,
+H023,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,17,1,0,0,25,1,
+H024,headline,1965-1974,leak059,1,wall and roof,1,right,right,right,right,25,0,18,0,0,0,25,1,
+H025,headline,up to 1964,leak059,0,wall and roof,1,wrong,wrong,inconclusive,wrong,4,6,18,0,0,0,25,1,
+H026,headline,1975-1991,leak059,0,wall and roof,1,wrong,wrong,inconclusive,wrong,1,0,13,0,0,0,25,1,
+H027,headline,up to 1964,leak059,0,wall and roof,1,wrong,wrong,wrong,wrong,0,1,8,0,0,0,25,1,
+H028,headline,1975-1991,leak059,0,neither,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,1,0,0,0,25,1,
+H029,headline,up to 1964,leak059,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,22,0,0,0,25,1,
+H030,headline,1975-1991,leak059,0,neither,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,7,0,0,0,25,1,
+H031,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,21,0,0,0,25,1,
+H032,headline,1965-1974,leak059,1,wall only,1,right,right,right,right,25,0,17,0,0,0,25,1,
+H033,headline,1965-1974,leak059,1,roof only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,2,2,0,0,25,1,
+H034,headline,1965-1974,leak059,0,wall only,1,right,right,right,right,25,0,21,0,0,0,25,1,
+H035,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,20,0,0,0,25,1,
+H036,headline,1975-1991,leak059,0,roof only,1,right,right,right,right,25,0,9,0,0,0,25,1,
+H037,headline,up to 1964,leak059,0,wall only,1,right,right,right,right,25,0,23,0,0,0,25,1,
+H038,headline,up to 1964,leak059,1,roof only,1,right,right,right,right,25,0,0,5,0,0,25,1,
+H039,headline,up to 1964,leak059,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,22,0,0,0,25,1,
+H040,headline,up to 1964,leak059,0,wall and roof,1,wrong,wrong,inconclusive,wrong,5,0,8,0,0,0,25,1,
+H041,headline,up to 1964,leak059,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,19,0,0,0,25,1,
+H042,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H043,headline,1965-1974,leak059,0,roof only,1,right,right,right,right,22,1,7,0,0,0,25,1,
+H044,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,23,0,0,0,25,1,
+H045,headline,1965-1974,leak059,1,wall and roof,1,right,right,right,right,25,0,15,0,0,0,25,1,
+H046,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H047,headline,up to 1964,leak059,0,wall only,1,wrong,wrong,wrong,wrong,0,0,7,0,0,0,25,1,
+H048,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,12,0,5,0,0,0,25,1,
+H049,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,22,0,0,0,25,1,
+H050,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,21,1,0,0,25,1,
+H051,headline,1965-1974,leak059,0,wall only,1,right,right,right,right,25,0,20,0,0,0,25,1,
+H052,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,17,1,0,0,25,1,
+H053,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,14,4,1,0,24,1,
+H054,headline,1965-1974,leak059,0,wall only,1,wrong,wrong,wrong,wrong,1,0,15,0,0,0,25,1,
+H055,headline,1965-1974,leak059,0,roof only,1,right,right,right,right,25,0,0,1,0,0,25,1,
+H056,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,21,0,0,0,25,1,
+H057,headline,1975-1991,leak059,0,roof only,1,right,right,right,right,25,0,1,0,0,0,25,1,
+H058,headline,up to 1964,leak059,1,roof only,1,right,right,right,right,25,0,0,1,0,0,25,1,
+H059,headline,up to 1964,leak059,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,24,0,15,0,0,0,25,1,
+H060,headline,up to 1964,leak059,0,roof only,1,wrong,wrong,wrong,wrong,0,0,2,0,0,0,25,1,
+H061,headline,up to 1964,leak059,0,wall and roof,1,right,right,inconclusive,right,23,0,17,3,0,0,25,1,
+H062,headline,up to 1964,leak059,1,roof only,1,right,right,right,right,25,0,0,1,0,0,25,1,
+H063,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,15,0,0,0,25,1,
+H064,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,2,0,3,0,0,0,25,1,
+H065,headline,1965-1974,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,20,0,0,0,25,1,
+H066,headline,1965-1974,leak059,0,neither,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H067,headline,1965-1974,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,4,1,0,0,25,1,
+H068,headline,1965-1974,leak059,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,5,0,0,0,25,1,
+H069,headline,1975-1991,leak059,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,1,0,0,0,25,1,
+H070,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H071,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,7,0,7,2,0,0,25,1,
+H072,headline,up to 1964,leak059,0,wall and roof,1,right,right,right,right,25,0,6,0,0,0,25,1,
+H073,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,1,0,0,0,25,1,
+H074,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,inconclusive,wrong,8,0,20,0,0,0,25,1,
+H075,headline,1965-1974,leak059,1,wall and roof,1,right,right,right,right,25,0,16,0,0,0,25,1,
+H076,headline,1975-1991,leak059,0,wall only,1,wrong,wrong,wrong,wrong,0,0,6,0,0,0,25,1,
+H077,headline,up to 1964,leak059,1,wall and roof,1,right,right,inconclusive,right,24,0,20,0,0,0,25,1,
+H078,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,1,0,22,0,0,0,25,1,
+H079,headline,up to 1964,leak059,1,wall and roof,1,right,right,inconclusive,right,18,0,21,0,0,0,25,1,
+H080,headline,up to 1964,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,11,0,0,0,0,0,25,1,
+H081,headline,1965-1974,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,3,0,0,0,0,0,25,1,
+H082,headline,1965-1974,leak059,1,wall and roof,1,right,right,right,right,25,0,16,0,0,0,25,1,
+H083,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,wrong,wrong,1,0,14,1,0,0,25,1,
+H084,headline,1975-1991,leak059,0,wall and roof,1,right,right,inconclusive,right,17,0,5,0,0,0,25,1,
+H085,headline,up to 1964,leak059,0,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H086,headline,1965-1974,leak059,0,roof only,1,right,right,right,right,25,0,0,1,0,0,25,1,
+H087,headline,up to 1964,leak059,1,wall only,1,right,right,right,right,25,0,19,0,0,0,25,1,
+H088,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,16,0,0,0,25,1,
+H089,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,4,0,0,0,25,1,
+H090,headline,1975-1991,leak059,0,roof only,0,no reliable answer,no reliable answer,no reliable answer,wrong,14,0,4,0,0,0,25,1,
+H091,headline,up to 1964,leak059,0,roof only,1,right,right,right,right,25,0,3,0,0,0,25,1,
+H092,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H093,headline,up to 1964,leak059,1,wall and roof,1,right,right,inconclusive,right,18,0,22,0,0,0,25,1,
+H094,headline,up to 1964,leak059,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H095,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H096,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,3,0,18,0,0,0,25,1,
+H097,headline,up to 1964,leak059,1,roof only,1,right,right,right,right,25,0,1,2,0,0,25,1,
+H098,headline,up to 1964,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,3,0,4,0,0,0,25,1,
+H099,headline,1975-1991,leak059,0,wall and roof,1,wrong,wrong,inconclusive,wrong,0,1,6,0,0,0,25,1,
+H100,headline,1975-1991,leak059,0,roof only,1,wrong,wrong,inconclusive,wrong,13,0,15,0,0,0,25,1,
+H101,headline,up to 1964,leak059,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,22,0,0,0,25,1,
+H102,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,16,0,0,0,25,1,
+H103,headline,1975-1991,leak059,0,neither,1,right,right,right,right,25,0,3,0,0,0,25,1,
+H104,headline,up to 1964,leak059,1,wall and roof,1,right,right,right,right,25,0,23,0,0,0,25,1,
+H105,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,6,0,0,0,25,1,
+H106,headline,up to 1964,leak059,0,neither,1,right,right,right,right,25,0,6,0,0,0,25,1,
+H107,headline,1975-1991,leak059,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,2,0,0,0,25,1,
+H108,headline,up to 1964,leak059,1,wall and roof,1,right,right,inconclusive,right,24,0,8,3,0,0,25,1,
+H001,headline,up to 1964,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H002,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H003,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H004,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H005,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,20,0,0,0,25,1,
+H006,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H007,headline,up to 1964,leak167,1,wall only,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H008,headline,1975-1991,leak167,0,neither,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,25,1,
+H009,headline,up to 1964,leak167,1,wall only,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H010,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H011,headline,up to 1964,leak167,0,roof only,1,wrong,wrong,inconclusive,wrong,8,0,3,0,0,0,25,1,
+H012,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,1,0,1,0,0,0,25,1,
+H013,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H014,headline,1975-1991,leak167,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H015,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,24,0,19,0,0,0,25,1,
+H016,headline,up to 1964,leak167,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,23,0,0,0,25,1,
+H017,headline,1975-1991,leak167,0,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H018,headline,1975-1991,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H019,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,25,16,16,0,9,1,
+H020,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H021,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H022,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H023,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,1,0,0,0,25,1,
+H024,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,3,0,0,0,25,1,
+H025,headline,up to 1964,leak167,0,wall and roof,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H026,headline,1975-1991,leak167,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H027,headline,up to 1964,leak167,0,wall and roof,1,right,right,right,right,25,0,1,0,0,0,25,1,
+H028,headline,1975-1991,leak167,0,neither,1,wrong,wrong,inconclusive,wrong,0,1,0,0,0,0,25,1,
+H029,headline,up to 1964,leak167,1,wall only,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H030,headline,1975-1991,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H031,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,13,25,13,0,12,1,
+H032,headline,1965-1974,leak167,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,19,0,0,0,25,1,
+H033,headline,1965-1974,leak167,1,roof only,1,wrong,wrong,inconclusive,wrong,5,0,0,0,0,0,25,1,
+H034,headline,1965-1974,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,1,0,0,0,25,1,
+H035,headline,up to 1964,leak167,1,wall only,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H036,headline,1975-1991,leak167,0,roof only,1,right,right,inconclusive,right,19,0,0,0,0,0,25,1,
+H037,headline,up to 1964,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,15,0,0,0,25,1,
+H038,headline,up to 1964,leak167,1,roof only,1,wrong,wrong,wrong,wrong,4,0,0,0,0,0,25,1,
+H039,headline,up to 1964,leak167,1,wall only,1,wrong,wrong,wrong,wrong,0,0,25,0,0,0,25,1,
+H040,headline,up to 1964,leak167,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,1,0,0,0,25,1,
+H041,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,11,0,0,0,25,1,
+H042,headline,1975-1991,leak167,0,neither,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,25,1,
+H043,headline,1965-1974,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H044,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,13,0,0,0,25,1,
+H045,headline,1965-1974,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,24,0,24,0,0,0,25,1,
+H046,headline,1975-1991,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H047,headline,up to 1964,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H048,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H049,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,19,0,0,0,25,1,
+H050,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H051,headline,1965-1974,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,6,0,0,0,25,1,
+H052,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,12,25,12,0,13,1,
+H053,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,13,25,13,0,12,1,
+H054,headline,1965-1974,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H055,headline,1965-1974,leak167,0,roof only,1,right,right,inconclusive,right,17,0,0,0,0,0,25,1,
+H056,headline,up to 1964,leak167,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,12,0,0,0,25,1,
+H057,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H058,headline,up to 1964,leak167,1,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H059,headline,up to 1964,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,1,0,0,0,25,1,
+H060,headline,up to 1964,leak167,0,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H061,headline,up to 1964,leak167,0,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H062,headline,up to 1964,leak167,1,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H063,headline,1975-1991,leak167,0,neither,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,25,1,
+H064,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H065,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H066,headline,1965-1974,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H067,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,0,3,0,0,25,1,
+H068,headline,1965-1974,leak167,0,wall and roof,1,right,right,right,right,24,0,0,0,0,0,25,1,
+H069,headline,1975-1991,leak167,0,wall only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H070,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H071,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,0,15,0,0,25,1,
+H072,headline,up to 1964,leak167,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H073,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H074,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,25,0,0,0,25,1,
+H075,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,1,0,0,0,25,1,
+H076,headline,1975-1991,leak167,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,0,0,0,0,25,1,
+H077,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,11,0,0,0,25,1,
+H078,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,22,0,0,0,25,1,
+H079,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,17,0,0,0,25,1,
+H080,headline,up to 1964,leak167,0,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H081,headline,1965-1974,leak167,0,roof only,1,wrong,wrong,wrong,wrong,1,0,0,0,0,0,25,1,
+H082,headline,1965-1974,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H083,headline,1975-1991,leak167,0,roof only,1,right,right,inconclusive,right,23,0,0,0,0,0,25,1,
+H084,headline,1975-1991,leak167,0,wall and roof,1,right,right,right,right,25,0,2,0,0,0,25,1,
+H085,headline,up to 1964,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H086,headline,1965-1974,leak167,0,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H087,headline,up to 1964,leak167,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,wrong,0,0,18,0,0,0,25,1,
+H088,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,7,13,2,0,23,1,
+H089,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H090,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,inconclusive,wrong,4,0,2,0,0,0,25,1,
+H091,headline,up to 1964,leak167,0,roof only,1,wrong,wrong,inconclusive,wrong,16,0,0,0,0,0,25,1,
+H092,headline,1975-1991,leak167,0,neither,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,25,1,
+H093,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H094,headline,up to 1964,leak167,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,18,0,0,0,25,1,
+H095,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H096,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,19,0,0,0,25,1,
+H097,headline,up to 1964,leak167,1,roof only,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H098,headline,up to 1964,leak167,0,roof only,1,wrong,wrong,inconclusive,wrong,9,0,1,0,0,0,25,1,
+H099,headline,1975-1991,leak167,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H100,headline,1975-1991,leak167,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H101,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,25,0,0,0,25,1,
+H102,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,2,0,0,0,25,1,
+H103,headline,1975-1991,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H104,headline,up to 1964,leak167,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,23,0,0,0,25,1,
+H105,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,6,0,0,0,25,1,
+H106,headline,up to 1964,leak167,0,neither,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+H107,headline,1975-1991,leak167,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,21,0,0,0,0,0,25,1,
+H108,headline,up to 1964,leak167,1,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+H001,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,25,0,17,21,15,0,9,1,
+H002,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,24,25,24,1,1,0,
+H003,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,25,0,5,17,5,0,15,1,
+H004,headline,up to 1964,tminus1,0,neither,1,right,right,right,right,25,0,22,24,22,1,3,1,
+H005,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H006,headline,1975-1991,tminus1,0,roof only,1,wrong,wrong,inconclusive,wrong,5,0,22,19,17,1,6,1,
+H007,headline,up to 1964,tminus1,1,wall only,1,right,right,inconclusive,right,22,0,22,20,18,1,5,1,
+H008,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,13,17,10,0,14,1,
+H009,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,23,12,11,0,4,1,
+H010,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,24,0,17,21,14,0,11,1,
+H011,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,25,0,6,25,6,0,19,1,
+H012,headline,1975-1991,tminus1,0,roof only,1,wrong,wrong,inconclusive,wrong,11,0,13,20,10,0,14,1,
+H013,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,10,23,8,0,17,1,
+H014,headline,1975-1991,tminus1,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,23,25,23,1,2,0,
+H015,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,19,19,1,6,1,
+H016,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,25,10,10,0,11,1,
+H017,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,16,23,15,0,10,1,
+H018,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,20,15,13,0,3,1,
+H019,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,19,25,19,1,6,1,
+H020,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,21,23,19,1,6,1,
+H021,headline,up to 1964,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,1,0,13,25,13,0,12,1,
+H022,headline,1975-1991,tminus1,0,roof only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,10,20,8,0,17,1,
+H023,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H024,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,25,0,21,25,21,1,4,1,
+H025,headline,up to 1964,tminus1,0,wall and roof,1,wrong,wrong,inconclusive,wrong,6,0,19,23,17,1,6,1,
+H026,headline,1975-1991,tminus1,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,wrong,1,0,14,24,14,0,9,1,
+H027,headline,up to 1964,tminus1,0,wall and roof,1,right,right,right,right,24,0,24,23,22,1,2,0,
+H028,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,21,14,11,0,9,1,
+H029,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,25,16,16,0,5,1,
+H030,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,22,14,11,0,9,1,
+H031,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,22,24,22,1,3,1,
+H032,headline,1965-1974,tminus1,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,24,0,24,16,16,0,1,0,
+H033,headline,1965-1974,tminus1,1,roof only,1,right,right,right,right,25,0,3,24,3,0,21,1,
+H034,headline,1965-1974,tminus1,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,25,12,12,0,9,1,
+H035,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,23,0,25,19,19,1,4,1,
+H036,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,12,24,12,0,6,1,
+H037,headline,up to 1964,tminus1,0,wall only,1,right,right,right,right,25,0,25,17,17,1,5,1,
+H038,headline,up to 1964,tminus1,1,roof only,1,right,right,right,right,25,0,4,25,4,0,18,1,
+H039,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,24,14,13,0,7,1,
+H040,headline,up to 1964,tminus1,0,wall and roof,1,right,right,right,right,25,0,23,21,20,1,3,1,
+H041,headline,up to 1964,tminus1,1,wall and roof,1,wrong,wrong,inconclusive,wrong,7,0,25,12,12,0,8,1,
+H042,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,22,20,19,1,4,1,
+H043,headline,1965-1974,tminus1,0,roof only,1,right,right,right,right,23,0,9,23,9,0,12,1,
+H044,headline,up to 1964,tminus1,1,wall and roof,1,right,right,inconclusive,right,19,0,25,20,20,1,5,1,
+H045,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H046,headline,1975-1991,tminus1,0,neither,0,no reliable answer,no reliable answer,no reliable answer,right,22,0,19,19,15,0,7,1,
+H047,headline,up to 1964,tminus1,0,wall only,1,wrong,wrong,wrong,wrong,0,0,21,13,10,0,4,1,
+H048,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,18,22,15,0,9,1,
+H049,headline,up to 1964,tminus1,1,wall and roof,1,right,right,inconclusive,right,21,0,25,23,23,1,2,0,
+H050,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,21,25,21,1,4,1,
+H051,headline,1965-1974,tminus1,0,wall only,1,right,right,right,right,25,0,21,16,14,0,6,1,
+H052,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,9,23,9,0,13,1,
+H053,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,20,25,20,1,5,1,
+H054,headline,1965-1974,tminus1,0,wall only,1,wrong,wrong,wrong,wrong,1,0,22,17,15,0,6,1,
+H055,headline,1965-1974,tminus1,0,roof only,1,right,right,right,right,25,0,2,24,2,0,20,1,
+H056,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,25,14,14,0,4,1,
+H057,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,16,24,16,0,9,1,
+H058,headline,up to 1964,tminus1,1,roof only,1,right,right,right,right,25,0,1,25,1,0,24,1,
+H059,headline,up to 1964,tminus1,0,wall only,1,wrong,wrong,inconclusive,wrong,16,0,20,18,15,0,4,1,
+H060,headline,up to 1964,tminus1,0,roof only,0,no reliable answer,no reliable answer,no reliable answer,right,19,0,2,24,2,0,18,1,
+H061,headline,up to 1964,tminus1,0,wall and roof,1,right,right,right,right,25,0,19,13,12,0,10,1,
+H062,headline,up to 1964,tminus1,1,roof only,1,right,right,right,right,25,0,5,25,5,0,20,1,
+H063,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,15,15,9,0,11,1,
+H064,headline,up to 1964,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,6,25,6,0,19,1,
+H065,headline,1965-1974,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,2,0,24,15,14,0,5,1,
+H066,headline,1965-1974,tminus1,0,neither,1,right,right,inconclusive,right,24,0,3,21,3,0,21,1,
+H067,headline,1965-1974,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,0,0,8,25,8,0,17,1,
+H068,headline,1965-1974,tminus1,0,wall and roof,1,wrong,wrong,inconclusive,wrong,0,1,20,23,19,1,5,1,
+H069,headline,1975-1991,tminus1,0,wall only,1,wrong,wrong,wrong,wrong,0,0,18,17,16,0,7,1,
+H070,headline,up to 1964,tminus1,0,neither,1,right,right,inconclusive,right,18,0,0,16,0,0,21,1,
+H071,headline,up to 1964,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,3,0,10,24,9,0,14,1,
+H072,headline,up to 1964,tminus1,0,wall and roof,1,right,right,right,right,25,0,11,25,11,0,14,1,
+H073,headline,up to 1964,tminus1,0,neither,1,right,right,inconclusive,right,17,0,13,18,10,0,11,1,
+H074,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,24,22,21,1,4,1,
+H075,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H076,headline,1975-1991,tminus1,0,wall only,1,wrong,wrong,inconclusive,wrong,5,0,18,15,11,0,4,1,
+H077,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H078,headline,up to 1964,tminus1,1,wall and roof,1,right,right,inconclusive,right,23,0,25,17,17,1,7,1,
+H079,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,25,17,17,1,8,1,
+H080,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,25,0,1,19,1,0,23,1,
+H081,headline,1965-1974,tminus1,0,roof only,1,right,right,right,right,25,0,7,24,7,0,18,1,
+H082,headline,1965-1974,tminus1,1,wall and roof,1,right,right,right,right,25,0,20,25,20,1,5,1,
+H083,headline,1975-1991,tminus1,0,roof only,1,right,right,inconclusive,right,20,0,11,15,8,0,10,1,
+H084,headline,1975-1991,tminus1,0,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,wrong,14,0,15,24,15,0,10,1,
+H085,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,25,0,22,25,22,1,3,1,
+H086,headline,1965-1974,tminus1,0,roof only,1,right,right,right,right,25,0,9,24,9,0,16,1,
+H087,headline,up to 1964,tminus1,1,wall only,1,right,right,right,right,25,0,25,14,14,0,4,1,
+H088,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,24,25,24,1,1,0,
+H089,headline,up to 1964,tminus1,1,wall and roof,1,wrong,wrong,wrong,wrong,1,0,13,25,13,0,12,1,
+H090,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,12,23,12,0,13,1,
+H091,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,25,0,8,25,8,0,16,1,
+H092,headline,1975-1991,tminus1,0,neither,1,right,right,inconclusive,right,21,0,8,18,6,0,18,1,
+H093,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,25,0,22,19,17,1,7,1,
+H094,headline,up to 1964,tminus1,0,wall and roof,1,wrong,wrong,inconclusive,wrong,10,0,25,18,18,1,6,1,
+H095,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,21,22,18,1,7,1,
+H096,headline,up to 1964,tminus1,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,20,0,25,13,13,0,8,1,
+H097,headline,up to 1964,tminus1,1,roof only,1,right,right,right,right,25,0,2,24,2,0,21,1,
+H098,headline,up to 1964,tminus1,0,roof only,1,right,right,right,right,24,0,6,20,5,0,19,1,
+H099,headline,1975-1991,tminus1,0,wall and roof,1,wrong,wrong,wrong,wrong,0,0,14,23,13,0,12,1,
+H100,headline,1975-1991,tminus1,0,roof only,1,right,right,right,right,25,0,15,21,11,0,10,1,
+H101,headline,up to 1964,tminus1,1,wall and roof,1,right,right,right,right,24,0,17,18,13,0,9,1,
+H102,headline,up to 1964,tminus1,0,neither,1,right,right,right,right,25,0,16,13,8,0,9,1,
+H103,headline,1975-1991,tminus1,0,neither,1,right,right,right,right,25,0,25,13,13,0,7,1,
+H104,headline,up to 1964,tminus1,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,25,24,24,0,1,0,
+H105,headline,up to 1964,tminus1,0,neither,1,right,right,inconclusive,right,25,0,1,13,1,0,18,1,
+H106,headline,up to 1964,tminus1,0,neither,1,right,right,right,right,25,0,6,21,5,0,14,1,
+H107,headline,1975-1991,tminus1,0,wall and roof,1,wrong,wrong,inconclusive,wrong,3,0,25,23,23,1,2,0,
+H108,headline,up to 1964,tminus1,1,wall and roof,1,right,right,inconclusive,right,21,0,17,25,17,1,8,1,
+H001,headline,up to 1964,total,0,roof only,1,right,right,inconclusive,right,25,0,25,25,25,1,0,0,
+H002,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,24,25,24,1,0,0,
+H003,headline,1965-1974,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,0,0,
+H004,headline,up to 1964,total,0,neither,1,wrong,wrong,inconclusive,wrong,0,0,2,0,0,0,0,0,
+H005,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,1,0,
+H006,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,25,0,18,2,0,0,0,0,
+H007,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,17,0,0,0,0,8,1,
+H008,headline,1975-1991,total,0,neither,1,wrong,inconclusive,inconclusive,inconclusive,6,15,11,6,0,0,0,0,
+H009,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,25,0,0,0,0,3,1,
+H010,headline,1965-1974,total,1,wall and roof,1,right,inconclusive,inconclusive,inconclusive,13,12,0,0,0,0,0,0,
+H011,headline,up to 1964,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,0,20,0,0,0,0,0,0,
+H012,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,25,0,16,13,4,0,0,0,
+H013,headline,1975-1991,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,0,25,0,8,0,0,0,0,
+H014,headline,1975-1991,total,0,wall and roof,1,right,inconclusive,inconclusive,inconclusive,16,9,25,25,25,1,0,0,
+H015,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,24,1,0,0,0,0,0,0,
+H016,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,23,0,0,0,0,6,1,
+H017,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,23,2,2,5,0,0,0,0,
+H018,headline,1975-1991,total,0,neither,1,wrong,wrong,inconclusive,wrong,0,9,2,0,0,0,0,0,
+H019,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,24,25,24,1,0,0,
+H020,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,18,7,14,21,11,0,0,0,
+H021,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,4,0,0,0,0,
+H022,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,24,1,8,15,0,0,0,0,
+H023,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,24,25,24,1,0,0,
+H024,headline,1965-1974,total,1,wall and roof,1,right,right,right,right,25,0,25,24,24,1,0,0,
+H025,headline,up to 1964,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,0,25,25,17,17,1,0,0,
+H026,headline,1975-1991,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,6,19,25,24,24,1,0,0,
+H027,headline,up to 1964,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,0,20,0,0,0,0,0,0,
+H028,headline,1975-1991,total,0,neither,1,right,right,inconclusive,right,21,4,1,0,0,0,0,0,
+H029,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,25,0,0,0,0,1,0,
+H030,headline,1975-1991,total,0,neither,1,wrong,wrong,inconclusive,wrong,0,10,0,0,0,0,0,0,
+H031,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H032,headline,1965-1974,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,23,0,0,0,0,2,0,
+H033,headline,1965-1974,total,1,roof only,1,wrong,wrong,inconclusive,wrong,0,12,0,0,0,0,0,0,
+H034,headline,1965-1974,total,0,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,21,0,0,0,0,0,0,
+H035,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,18,0,0,0,0,4,1,
+H036,headline,1975-1991,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,8,17,0,0,0,0,0,0,
+H037,headline,up to 1964,total,0,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,24,0,0,0,0,2,0,
+H038,headline,up to 1964,total,1,roof only,1,wrong,wrong,inconclusive,wrong,0,7,0,0,0,0,0,0,
+H039,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,25,0,0,0,0,1,0,
+H040,headline,up to 1964,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,2,23,0,0,0,0,0,0,
+H041,headline,up to 1964,total,1,wall and roof,1,right,inconclusive,inconclusive,inconclusive,12,13,0,0,0,0,7,1,
+H042,headline,1975-1991,total,0,neither,1,wrong,wrong,inconclusive,wrong,0,12,22,12,9,0,0,0,
+H043,headline,1965-1974,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,0,25,0,14,0,0,0,0,
+H044,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,21,4,0,0,0,0,9,1,
+H045,headline,1965-1974,total,1,wall and roof,1,right,right,inconclusive,right,25,0,1,2,0,0,0,0,
+H046,headline,1975-1991,total,0,neither,1,wrong,wrong,inconclusive,wrong,0,2,10,6,0,0,0,0,
+H047,headline,up to 1964,total,0,wall only,1,wrong,wrong,inconclusive,wrong,0,4,0,0,0,0,0,0,
+H048,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,24,1,25,25,25,1,0,0,
+H049,headline,up to 1964,total,1,wall and roof,1,right,inconclusive,inconclusive,inconclusive,15,10,0,0,0,0,3,1,
+H050,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,23,19,17,1,0,0,
+H051,headline,1965-1974,total,0,wall only,0,no reliable answer,no reliable answer,no reliable answer,inconclusive,0,23,0,0,0,0,0,0,
+H052,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H053,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H054,headline,1965-1974,total,0,wall only,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,0,0,
+H055,headline,1965-1974,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,14,11,0,0,0,0,0,0,
+H056,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,24,0,0,0,0,1,0,
+H057,headline,1975-1991,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,1,23,21,16,12,0,0,0,
+H058,headline,up to 1964,total,1,roof only,1,right,inconclusive,inconclusive,inconclusive,0,25,0,0,0,0,1,0,
+H059,headline,up to 1964,total,0,wall only,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,0,0,
+H060,headline,up to 1964,total,0,roof only,1,wrong,inconclusive,inconclusive,inconclusive,0,17,0,0,0,0,0,0,
+H061,headline,up to 1964,total,0,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,0,0,
+H062,headline,up to 1964,total,1,roof only,1,right,inconclusive,inconclusive,inconclusive,1,21,0,0,0,0,0,0,
+H063,headline,1975-1991,total,0,neither,1,wrong,inconclusive,inconclusive,inconclusive,8,15,22,18,15,0,0,0,
+H064,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,8,11,0,0,0,0,
+H065,headline,1965-1974,total,1,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,3,22,0,0,0,0,2,0,
+H066,headline,1965-1974,total,0,neither,1,right,inconclusive,inconclusive,inconclusive,14,11,20,19,14,0,0,0,
+H067,headline,1965-1974,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,1,0,0,1,0,
+H068,headline,1965-1974,total,0,wall and roof,1,wrong,wrong,inconclusive,wrong,0,1,11,8,0,0,0,0,
+H069,headline,1975-1991,total,0,wall only,1,wrong,wrong,inconclusive,wrong,0,5,0,0,0,0,0,0,
+H070,headline,up to 1964,total,0,neither,1,right,right,inconclusive,right,24,1,0,2,0,0,0,0,
+H071,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,2,0,0,0,0,
+H072,headline,up to 1964,total,0,wall and roof,1,right,right,inconclusive,right,25,0,20,23,18,1,0,0,
+H073,headline,up to 1964,total,0,neither,1,wrong,wrong,inconclusive,wrong,1,9,24,22,22,1,0,0,
+H074,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,23,2,0,0,0,0,2,0,
+H075,headline,1965-1974,total,1,wall and roof,1,right,right,right,right,25,0,23,24,22,1,0,0,
+H076,headline,1975-1991,total,0,wall only,1,wrong,wrong,inconclusive,wrong,0,0,0,0,0,0,0,0,
+H077,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,6,1,
+H078,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,21,4,0,0,0,0,8,1,
+H079,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,3,1,
+H080,headline,up to 1964,total,0,roof only,1,right,right,inconclusive,right,22,3,0,0,0,0,0,0,
+H081,headline,1965-1974,total,0,roof only,1,right,right,inconclusive,right,25,0,11,12,0,0,0,0,
+H082,headline,1965-1974,total,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H083,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,21,4,6,16,0,0,0,0,
+H084,headline,1975-1991,total,0,wall and roof,1,right,right,inconclusive,right,23,2,25,25,25,1,0,0,
+H085,headline,up to 1964,total,0,roof only,1,wrong,wrong,inconclusive,wrong,0,12,6,9,0,0,0,0,
+H086,headline,1965-1974,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,2,23,0,0,0,0,0,0,
+H087,headline,up to 1964,total,1,wall only,1,wrong,inconclusive,inconclusive,inconclusive,0,24,0,0,0,0,2,0,
+H088,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H089,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,5,0,0,0,0,
+H090,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,23,2,18,21,14,0,0,0,
+H091,headline,up to 1964,total,0,roof only,1,right,inconclusive,inconclusive,inconclusive,0,25,0,0,0,0,0,0,
+H092,headline,1975-1991,total,0,neither,1,wrong,inconclusive,inconclusive,inconclusive,0,13,24,22,21,1,0,0,
+H093,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,0,0,0,0,9,1,
+H094,headline,up to 1964,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,12,13,0,0,0,0,3,1,
+H095,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,24,1,24,23,23,1,0,0,
+H096,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,17,8,0,0,0,0,2,0,
+H097,headline,up to 1964,total,1,roof only,1,wrong,wrong,inconclusive,wrong,0,8,0,0,0,0,0,0,
+H098,headline,up to 1964,total,0,roof only,1,right,right,inconclusive,right,25,0,23,21,19,1,0,0,
+H099,headline,1975-1991,total,0,wall and roof,1,wrong,wrong,inconclusive,wrong,0,11,25,18,18,1,0,0,
+H100,headline,1975-1991,total,0,roof only,1,right,right,inconclusive,right,22,3,20,16,11,0,0,0,
+H101,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,22,3,0,0,0,0,8,1,
+H102,headline,up to 1964,total,0,neither,1,right,right,inconclusive,right,23,2,4,1,0,0,0,0,
+H103,headline,1975-1991,total,0,neither,1,wrong,inconclusive,inconclusive,inconclusive,1,19,0,0,0,0,0,0,
+H104,headline,up to 1964,total,1,wall and roof,1,right,right,right,right,25,0,21,19,15,0,2,0,
+H105,headline,up to 1964,total,0,neither,1,right,right,inconclusive,right,25,0,7,12,0,0,0,0,
+H106,headline,up to 1964,total,0,neither,1,right,right,inconclusive,right,25,0,0,1,0,0,0,0,
+H107,headline,1975-1991,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,0,24,25,13,13,0,0,0,
+H108,headline,up to 1964,total,1,wall and roof,1,right,right,inconclusive,right,25,0,13,12,0,0,0,0,
+X01,stress,,total,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+X02,stress,,total,0,wall only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+X03,stress,,total,0,wall and roof,1,right,right,right,right,25,0,0,0,0,0,25,1,
+X04,stress,,total,0,roof only,1,wrong,wrong,wrong,wrong,0,0,0,0,0,0,25,1,
+X05,reference,,total,0,wall and roof,1,right,right,inconclusive,right,25,0,12,9,0,0,0,0,
+X06,reference,,total,0,wall and roof,1,wrong,inconclusive,inconclusive,inconclusive,0,22,25,18,18,1,0,0,
+X07,reference,,total,0,roof only,1,right,right,inconclusive,right,18,7,25,23,23,1,0,0,
+H001,headline,up to 1964,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,15,0,20,22,17,1,8,1,
+H002,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H003,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,22,8,8,0,12,1,
+H004,headline,up to 1964,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,0,6,25,24,24,1,1,0,
+H005,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H006,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,9,4,25,20,20,1,5,1,
+H007,headline,up to 1964,tplus1,1,wall only,1,wrong,wrong,wrong,wrong,1,0,25,11,11,0,7,1,
+H008,headline,1975-1991,tplus1,0,neither,1,right,right,inconclusive,right,24,0,15,17,9,0,13,1,
+H009,headline,up to 1964,tplus1,1,wall only,0,no reliable answer,no reliable answer,no reliable answer,right,24,0,25,11,11,0,7,1,
+H010,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H011,headline,up to 1964,tplus1,0,roof only,1,right,right,inconclusive,right,22,0,20,25,20,1,3,1,
+H012,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,1,3,13,20,11,0,13,1,
+H013,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,9,0,19,25,19,1,6,1,
+H014,headline,1975-1991,tplus1,0,wall and roof,1,right,right,right,right,25,0,24,25,24,1,1,0,
+H015,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H016,headline,up to 1964,tplus1,1,wall only,1,right,right,right,right,25,0,25,20,20,1,3,1,
+H017,headline,1975-1991,tplus1,0,roof only,1,right,right,right,right,25,0,12,23,11,0,14,1,
+H018,headline,1975-1991,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,8,8,20,14,11,0,6,1,
+H019,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H020,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,6,0,17,22,16,0,9,1,
+H021,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,12,25,12,0,13,1,
+H022,headline,1975-1991,tplus1,0,roof only,1,right,right,inconclusive,right,18,0,16,22,15,0,10,1,
+H023,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H024,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H025,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,20,24,19,1,6,1,
+H026,headline,1975-1991,tplus1,0,wall and roof,1,right,right,right,right,25,0,6,24,5,0,20,1,
+H027,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H028,headline,1975-1991,tplus1,0,neither,1,right,right,right,right,25,0,20,17,14,0,9,1,
+H029,headline,up to 1964,tplus1,1,wall only,1,right,right,inconclusive,right,21,0,25,14,14,0,2,0,
+H030,headline,1975-1991,tplus1,0,neither,1,wrong,wrong,wrong,wrong,1,0,21,17,14,0,7,1,
+H031,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,24,24,1,1,0,
+H032,headline,1965-1974,tplus1,1,wall only,1,right,right,inconclusive,right,23,0,25,12,12,0,5,1,
+H033,headline,1965-1974,tplus1,1,roof only,1,right,right,right,right,25,0,15,25,15,0,10,1,
+H034,headline,1965-1974,tplus1,0,wall only,1,right,right,right,right,25,0,25,17,17,1,4,1,
+H035,headline,up to 1964,tplus1,1,wall only,1,wrong,wrong,inconclusive,wrong,7,0,25,19,19,1,3,1,
+H036,headline,1975-1991,tplus1,0,roof only,1,right,right,right,right,25,0,7,24,6,0,19,1,
+H037,headline,up to 1964,tplus1,0,wall only,1,right,right,inconclusive,right,19,0,25,19,19,1,1,0,
+H038,headline,up to 1964,tplus1,1,roof only,1,right,right,right,right,25,0,6,25,6,0,19,1,
+H039,headline,up to 1964,tplus1,1,wall only,1,right,right,inconclusive,right,21,0,25,12,12,0,10,1,
+H040,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,25,19,19,1,6,1,
+H041,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,15,15,0,9,1,
+H042,headline,1975-1991,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,12,0,25,21,21,1,4,1,
+H043,headline,1965-1974,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,5,0,17,24,17,1,8,1,
+H044,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H045,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H046,headline,1975-1991,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,0,5,24,19,19,1,4,1,
+H047,headline,up to 1964,tplus1,0,wall only,1,right,right,right,right,24,1,25,16,16,0,4,1,
+H048,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,wrong,wrong,0,0,19,23,18,1,7,1,
+H049,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H050,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H051,headline,1965-1974,tplus1,0,wall only,1,right,right,right,right,24,0,25,22,22,1,2,0,
+H052,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H053,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H054,headline,1965-1974,tplus1,0,wall only,1,right,right,right,right,25,0,22,14,12,0,6,1,
+H055,headline,1965-1974,tplus1,0,roof only,1,right,right,right,right,25,0,6,24,6,0,19,1,
+H056,headline,up to 1964,tplus1,1,wall only,1,right,right,inconclusive,right,18,0,25,11,11,0,8,1,
+H057,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,wrong,wrong,0,0,12,22,10,0,15,1,
+H058,headline,up to 1964,tplus1,1,roof only,1,right,right,right,right,25,0,1,25,1,0,24,1,
+H059,headline,up to 1964,tplus1,0,wall only,1,right,right,inconclusive,right,23,0,23,18,16,0,5,1,
+H060,headline,up to 1964,tplus1,0,roof only,1,right,right,right,right,25,0,12,24,12,0,10,1,
+H061,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,24,17,17,1,7,1,
+H062,headline,up to 1964,tplus1,1,roof only,1,right,right,right,right,25,0,1,25,1,0,24,1,
+H063,headline,1975-1991,tplus1,0,neither,1,right,right,inconclusive,right,22,1,11,19,7,0,14,1,
+H064,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,16,25,16,0,9,1,
+H065,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,18,18,1,4,1,
+H066,headline,1965-1974,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,12,0,16,22,13,0,11,1,
+H067,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,5,25,5,0,20,1,
+H068,headline,1965-1974,tplus1,0,wall and roof,1,right,right,right,right,25,0,22,24,21,1,4,1,
+H069,headline,1975-1991,tplus1,0,wall only,1,right,right,right,right,25,0,25,8,8,0,8,1,
+H070,headline,up to 1964,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,6,0,11,22,9,0,15,1,
+H071,headline,up to 1964,tplus1,1,wall and roof,0,no reliable answer,no reliable answer,no reliable answer,right,25,0,20,25,20,0,4,1,
+H072,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,15,24,14,0,11,1,
+H073,headline,up to 1964,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,3,0,16,20,12,0,12,1,
+H074,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H075,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H076,headline,1975-1991,tplus1,0,wall only,1,right,right,right,right,25,0,24,10,10,0,5,1,
+H077,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,22,22,1,3,1,
+H078,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H079,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H080,headline,up to 1964,tplus1,0,roof only,1,right,right,right,right,25,0,15,24,15,0,10,1,
+H081,headline,1965-1974,tplus1,0,roof only,1,right,right,right,right,25,0,15,24,14,0,11,1,
+H082,headline,1965-1974,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H083,headline,1975-1991,tplus1,0,roof only,1,right,right,right,right,25,0,16,19,12,0,8,1,
+H084,headline,1975-1991,tplus1,0,wall and roof,1,right,right,right,right,25,0,21,24,20,1,4,1,
+H085,headline,up to 1964,tplus1,0,roof only,1,wrong,wrong,wrong,wrong,0,0,25,25,25,1,0,0,
+H086,headline,1965-1974,tplus1,0,roof only,1,right,right,right,right,25,0,11,24,10,0,15,1,
+H087,headline,up to 1964,tplus1,1,wall only,1,right,right,inconclusive,right,18,0,25,11,11,0,7,1,
+H088,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H089,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,19,25,19,1,6,1,
+H090,headline,1975-1991,tplus1,0,roof only,1,right,right,inconclusive,right,19,0,22,20,18,1,7,1,
+H091,headline,up to 1964,tplus1,0,roof only,1,right,right,right,right,25,0,9,25,9,0,14,1,
+H092,headline,1975-1991,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,6,0,17,19,12,0,11,1,
+H093,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,23,23,1,2,0,
+H094,headline,up to 1964,tplus1,0,wall and roof,1,right,right,right,right,25,0,25,13,13,0,10,1,
+H095,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,5,0,25,23,23,1,2,0,
+H096,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,20,20,1,5,1,
+H097,headline,up to 1964,tplus1,1,roof only,1,right,right,right,right,25,0,10,25,10,0,15,1,
+H098,headline,up to 1964,tplus1,0,roof only,1,right,right,inconclusive,right,24,0,22,20,19,1,6,1,
+H099,headline,1975-1991,tplus1,0,wall and roof,1,right,right,right,right,25,0,21,24,20,1,5,1,
+H100,headline,1975-1991,tplus1,0,roof only,1,wrong,wrong,inconclusive,wrong,12,0,18,25,18,1,3,1,
+H101,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,6,6,0,18,1,
+H102,headline,up to 1964,tplus1,0,neither,1,right,right,right,right,25,0,18,17,12,0,10,1,
+H103,headline,1975-1991,tplus1,0,neither,1,right,right,inconclusive,right,17,0,23,17,17,1,7,1,
+H104,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,21,21,1,4,1,
+H105,headline,up to 1964,tplus1,0,neither,1,wrong,wrong,inconclusive,wrong,15,0,15,15,9,0,10,1,
+H106,headline,up to 1964,tplus1,0,neither,1,right,right,inconclusive,right,21,0,4,21,3,0,12,1,
+H107,headline,1975-1991,tplus1,0,wall and roof,1,right,right,right,right,25,0,24,23,22,1,3,1,
+H108,headline,up to 1964,tplus1,1,wall and roof,1,right,right,right,right,25,0,25,25,25,1,0,0,
+H001,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H001,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H001,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H001,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H001,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H002,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H002,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H002,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H002,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H002,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H003,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H003,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H003,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H003,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H003,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H004,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H004,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H004,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H004,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H004,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H005,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H005,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H005,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H005,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H005,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H006,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H006,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H006,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H006,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H006,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H007,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H007,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H007,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H007,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H007,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H008,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H008,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H008,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H008,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H008,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H009,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H009,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H009,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H009,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H009,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H010,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H010,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H010,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H010,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H010,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H011,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H011,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H011,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H011,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H011,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H012,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H012,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H012,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H012,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H012,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H013,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H013,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H013,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H013,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H013,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H014,headline,1975-1991,year_guess:range_of_rc,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H014,headline,1975-1991,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H014,headline,1975-1991,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H014,headline,1975-1991,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H014,headline,1975-1991,year_guess:upper_bound,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H015,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H015,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H015,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H015,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H015,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H016,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H016,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H016,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H016,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H016,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H017,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H017,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H017,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H017,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H017,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H018,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H018,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H018,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H018,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H018,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H019,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H019,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H019,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H019,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H019,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H020,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H020,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H020,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H020,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H020,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H021,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H021,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H021,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H021,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H021,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H022,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H022,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H022,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H022,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H022,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H023,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H023,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H023,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H023,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H023,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H024,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H024,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H024,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H024,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H024,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H025,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H025,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H025,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H025,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H025,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H026,headline,1975-1991,year_guess:range_of_rc,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H026,headline,1975-1991,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H026,headline,1975-1991,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H026,headline,1975-1991,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H026,headline,1975-1991,year_guess:upper_bound,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H027,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H027,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H027,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H027,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H027,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H028,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H028,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H028,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H028,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H028,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H029,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H029,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H029,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H029,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H029,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H030,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H030,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H030,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H030,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H030,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H031,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H031,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H031,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H031,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H031,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H032,headline,1965-1974,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H032,headline,1965-1974,year_guess:one_value,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H032,headline,1965-1974,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H032,headline,1965-1974,year_guess:reference_house,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H032,headline,1965-1974,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H033,headline,1965-1974,year_guess:range_of_rc,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H033,headline,1965-1974,year_guess:one_value,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H033,headline,1965-1974,year_guess:label_default,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H033,headline,1965-1974,year_guess:reference_house,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H033,headline,1965-1974,year_guess:upper_bound,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H034,headline,1965-1974,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H034,headline,1965-1974,year_guess:one_value,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H034,headline,1965-1974,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H034,headline,1965-1974,year_guess:reference_house,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H034,headline,1965-1974,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H035,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H035,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H035,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H035,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H035,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H036,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H036,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H036,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H036,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H036,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H037,headline,up to 1964,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H037,headline,up to 1964,year_guess:one_value,0,wall only,1,,right,,,,,,,,,,,wall only
+H037,headline,up to 1964,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H037,headline,up to 1964,year_guess:reference_house,0,wall only,1,,right,,,,,,,,,,,wall only
+H037,headline,up to 1964,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H038,headline,up to 1964,year_guess:range_of_rc,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H038,headline,up to 1964,year_guess:one_value,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H038,headline,up to 1964,year_guess:label_default,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H038,headline,up to 1964,year_guess:reference_house,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H038,headline,up to 1964,year_guess:upper_bound,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H039,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H039,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H039,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H039,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H039,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H040,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H040,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H040,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H040,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H040,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H041,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H041,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H041,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H041,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H041,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H042,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H042,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H042,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H042,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H042,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H043,headline,1965-1974,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H043,headline,1965-1974,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H043,headline,1965-1974,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H043,headline,1965-1974,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H043,headline,1965-1974,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H044,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H044,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H044,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H044,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H044,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H045,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H045,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H045,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H045,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H045,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H046,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H046,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H046,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H046,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H046,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H047,headline,up to 1964,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H047,headline,up to 1964,year_guess:one_value,0,wall only,1,,right,,,,,,,,,,,wall only
+H047,headline,up to 1964,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H047,headline,up to 1964,year_guess:reference_house,0,wall only,1,,right,,,,,,,,,,,wall only
+H047,headline,up to 1964,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H048,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H048,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H048,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H048,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H048,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H049,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H049,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H049,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H049,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H049,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H050,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H050,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H050,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H050,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H050,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H051,headline,1965-1974,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H051,headline,1965-1974,year_guess:one_value,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H051,headline,1965-1974,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H051,headline,1965-1974,year_guess:reference_house,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H051,headline,1965-1974,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H052,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H052,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H052,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H052,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H052,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H053,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H053,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H053,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H053,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H053,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H054,headline,1965-1974,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H054,headline,1965-1974,year_guess:one_value,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H054,headline,1965-1974,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H054,headline,1965-1974,year_guess:reference_house,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H054,headline,1965-1974,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H055,headline,1965-1974,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H055,headline,1965-1974,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H055,headline,1965-1974,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H055,headline,1965-1974,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H055,headline,1965-1974,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H056,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H056,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H056,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H056,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H056,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H057,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H057,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H057,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H057,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H057,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H058,headline,up to 1964,year_guess:range_of_rc,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H058,headline,up to 1964,year_guess:one_value,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H058,headline,up to 1964,year_guess:label_default,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H058,headline,up to 1964,year_guess:reference_house,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H058,headline,up to 1964,year_guess:upper_bound,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H059,headline,up to 1964,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H059,headline,up to 1964,year_guess:one_value,0,wall only,1,,right,,,,,,,,,,,wall only
+H059,headline,up to 1964,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H059,headline,up to 1964,year_guess:reference_house,0,wall only,1,,right,,,,,,,,,,,wall only
+H059,headline,up to 1964,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H060,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H060,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H060,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H060,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H060,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H061,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H061,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H061,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H061,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H061,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H062,headline,up to 1964,year_guess:range_of_rc,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H062,headline,up to 1964,year_guess:one_value,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H062,headline,up to 1964,year_guess:label_default,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H062,headline,up to 1964,year_guess:reference_house,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H062,headline,up to 1964,year_guess:upper_bound,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H063,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H063,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H063,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H063,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H063,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H064,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H064,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H064,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H064,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H064,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H065,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H065,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H065,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H065,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H065,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H066,headline,1965-1974,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H066,headline,1965-1974,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H066,headline,1965-1974,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H066,headline,1965-1974,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H066,headline,1965-1974,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H067,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H067,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H067,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H067,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H067,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H068,headline,1965-1974,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H068,headline,1965-1974,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H068,headline,1965-1974,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H068,headline,1965-1974,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H068,headline,1965-1974,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H069,headline,1975-1991,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,roof only
+H069,headline,1975-1991,year_guess:one_value,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H069,headline,1975-1991,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H069,headline,1975-1991,year_guess:reference_house,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H069,headline,1975-1991,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,roof only
+H070,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H070,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H070,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H070,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H070,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H071,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H071,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H071,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H071,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H071,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H072,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H072,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H072,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H072,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H072,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H073,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H073,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H073,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H073,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H073,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H074,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H074,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H074,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H074,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H074,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H075,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H075,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H075,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H075,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H075,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H076,headline,1975-1991,year_guess:range_of_rc,0,wall only,1,,wrong,,,,,,,,,,,roof only
+H076,headline,1975-1991,year_guess:one_value,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H076,headline,1975-1991,year_guess:label_default,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H076,headline,1975-1991,year_guess:reference_house,0,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H076,headline,1975-1991,year_guess:upper_bound,0,wall only,1,,wrong,,,,,,,,,,,roof only
+H077,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H077,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H077,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H077,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H077,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H078,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H078,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H078,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H078,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H078,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H079,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H079,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H079,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H079,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H079,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H080,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H080,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H080,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H080,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H080,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H081,headline,1965-1974,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H081,headline,1965-1974,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H081,headline,1965-1974,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H081,headline,1965-1974,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H081,headline,1965-1974,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H082,headline,1965-1974,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H082,headline,1965-1974,year_guess:one_value,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H082,headline,1965-1974,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H082,headline,1965-1974,year_guess:reference_house,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H082,headline,1965-1974,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H083,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H083,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H083,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H083,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H083,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H084,headline,1975-1991,year_guess:range_of_rc,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H084,headline,1975-1991,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H084,headline,1975-1991,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H084,headline,1975-1991,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H084,headline,1975-1991,year_guess:upper_bound,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H085,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H085,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H085,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H085,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H085,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H086,headline,1965-1974,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H086,headline,1965-1974,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H086,headline,1965-1974,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H086,headline,1965-1974,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H086,headline,1965-1974,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H087,headline,up to 1964,year_guess:range_of_rc,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H087,headline,up to 1964,year_guess:one_value,1,wall only,1,,right,,,,,,,,,,,wall only
+H087,headline,up to 1964,year_guess:label_default,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H087,headline,up to 1964,year_guess:reference_house,1,wall only,1,,right,,,,,,,,,,,wall only
+H087,headline,up to 1964,year_guess:upper_bound,1,wall only,1,,wrong,,,,,,,,,,,wall and roof
+H088,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H088,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H088,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H088,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H088,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H089,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H089,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H089,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H089,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H089,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H090,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H090,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H090,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H090,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H090,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H091,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H091,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H091,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H091,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H091,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H092,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H092,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H092,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H092,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H092,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H093,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H093,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H093,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H093,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H093,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H094,headline,up to 1964,year_guess:range_of_rc,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H094,headline,up to 1964,year_guess:one_value,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H094,headline,up to 1964,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H094,headline,up to 1964,year_guess:reference_house,0,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H094,headline,up to 1964,year_guess:upper_bound,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H095,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H095,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H095,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H095,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H095,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H096,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H096,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H096,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H096,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H096,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H097,headline,up to 1964,year_guess:range_of_rc,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H097,headline,up to 1964,year_guess:one_value,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H097,headline,up to 1964,year_guess:label_default,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H097,headline,up to 1964,year_guess:reference_house,1,roof only,1,,wrong,,,,,,,,,,,wall only
+H097,headline,up to 1964,year_guess:upper_bound,1,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H098,headline,up to 1964,year_guess:range_of_rc,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H098,headline,up to 1964,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H098,headline,up to 1964,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H098,headline,up to 1964,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall only
+H098,headline,up to 1964,year_guess:upper_bound,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H099,headline,1975-1991,year_guess:range_of_rc,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H099,headline,1975-1991,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H099,headline,1975-1991,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H099,headline,1975-1991,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H099,headline,1975-1991,year_guess:upper_bound,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H100,headline,1975-1991,year_guess:range_of_rc,0,roof only,1,,right,,,,,,,,,,,roof only
+H100,headline,1975-1991,year_guess:one_value,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H100,headline,1975-1991,year_guess:label_default,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H100,headline,1975-1991,year_guess:reference_house,0,roof only,1,,wrong,,,,,,,,,,,wall and roof
+H100,headline,1975-1991,year_guess:upper_bound,0,roof only,1,,right,,,,,,,,,,,roof only
+H101,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H101,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H101,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H101,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H101,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H102,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H102,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H102,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H102,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H102,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H103,headline,1975-1991,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,roof only
+H103,headline,1975-1991,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H103,headline,1975-1991,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H103,headline,1975-1991,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H103,headline,1975-1991,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,roof only
+H104,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H104,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H104,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H104,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H104,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H105,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H105,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H105,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H105,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H105,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H106,headline,up to 1964,year_guess:range_of_rc,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H106,headline,up to 1964,year_guess:one_value,0,neither,1,,wrong,,,,,,,,,,,wall only
+H106,headline,up to 1964,year_guess:label_default,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H106,headline,up to 1964,year_guess:reference_house,0,neither,1,,wrong,,,,,,,,,,,wall only
+H106,headline,up to 1964,year_guess:upper_bound,0,neither,1,,wrong,,,,,,,,,,,wall and roof
+H107,headline,1975-1991,year_guess:range_of_rc,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H107,headline,1975-1991,year_guess:one_value,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H107,headline,1975-1991,year_guess:label_default,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H107,headline,1975-1991,year_guess:reference_house,0,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H107,headline,1975-1991,year_guess:upper_bound,0,wall and roof,1,,wrong,,,,,,,,,,,roof only
+H108,headline,up to 1964,year_guess:range_of_rc,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H108,headline,up to 1964,year_guess:one_value,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H108,headline,up to 1964,year_guess:label_default,1,wall and roof,1,,right,,,,,,,,,,,wall and roof
+H108,headline,up to 1964,year_guess:reference_house,1,wall and roof,1,,wrong,,,,,,,,,,,wall only
+H108,headline,up to 1964,year_guess:upper_bound,1,wall and roof,1,,right,,,,,,,,,,,wall and roof

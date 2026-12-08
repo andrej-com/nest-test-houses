@@ -1,0 +1,116 @@
+id,set,period,block,year,class,history
+H001,headline,up to 1964,before 1945,1928,both_insulated,wall insulated later; roof insulated later
+H002,headline,up to 1964,1945-1964,1945,both_as_built,wall as built; roof as built
+H003,headline,1965-1974,1965-1974,1972,both_insulated,wall insulated later; roof insulated later
+H004,headline,up to 1964,before 1945,1923,both_insulated,wall insulated later; roof insulated later
+H005,headline,up to 1964,1945-1964,1956,roof_insulated_only,wall as built; roof insulated later
+H006,headline,1975-1991,1975-1991,1975,both_insulated,wall insulated as built; roof insulated later
+H007,headline,up to 1964,before 1945,1936,roof_insulated_only,wall as built; roof insulated later
+H008,headline,1975-1991,1975-1991,1987,both_insulated,wall insulated as built; roof insulated later
+H009,headline,up to 1964,before 1945,1938,roof_insulated_only,wall as built; roof insulated later
+H010,headline,1965-1974,1965-1974,1967,roof_insulated_only,wall as built; roof insulated later
+H011,headline,up to 1964,before 1945,1928,both_insulated,wall insulated later; roof insulated later
+H012,headline,1975-1991,1975-1991,1982,both_insulated,wall insulated as built; roof insulated later
+H013,headline,1975-1991,1975-1991,1981,both_insulated,wall insulated as built; roof insulated later
+H014,headline,1975-1991,1975-1991,1988,wall_insulated_only,wall insulated as built; roof as built
+H015,headline,up to 1964,1945-1964,1945,roof_insulated_only,wall as built; roof insulated later
+H016,headline,up to 1964,before 1945,1923,roof_insulated_only,wall as built; roof insulated later
+H017,headline,1975-1991,1975-1991,1978,both_insulated,wall insulated as built; roof insulated later
+H018,headline,1975-1991,1975-1991,1977,both_insulated,wall insulated as built; roof insulated later
+H019,headline,up to 1964,before 1945,1942,both_as_built,wall as built; roof as built
+H020,headline,1975-1991,1975-1991,1978,both_insulated,wall insulated as built; roof insulated later
+H021,headline,up to 1964,1945-1964,1960,wall_insulated_only,wall insulated later; roof as built
+H022,headline,1975-1991,1975-1991,1988,both_insulated,wall insulated as built; roof insulated later
+H023,headline,up to 1964,before 1945,1931,both_as_built,wall as built; roof as built
+H024,headline,1965-1974,1965-1974,1966,both_as_built,wall as built; roof as built
+H025,headline,up to 1964,before 1945,1937,both_insulated,wall insulated later; roof insulated later
+H026,headline,1975-1991,1975-1991,1978,both_insulated,wall insulated as built; roof insulated later
+H027,headline,up to 1964,before 1945,1939,both_insulated,wall insulated later; roof insulated later
+H028,headline,1975-1991,1975-1991,1979,both_insulated,wall insulated as built; roof insulated later
+H029,headline,up to 1964,1945-1964,1961,roof_insulated_only,wall as built; roof insulated later
+H030,headline,1975-1991,1975-1991,1987,both_insulated,wall insulated as built; roof insulated later
+H031,headline,up to 1964,1945-1964,1963,both_as_built,wall as built; roof as built
+H032,headline,1965-1974,1965-1974,1967,roof_insulated_only,wall as built; roof insulated later
+H033,headline,1965-1974,1965-1974,1967,wall_insulated_only,wall insulated later; roof as built
+H034,headline,1965-1974,1965-1974,1973,both_insulated,wall insulated later; roof insulated later
+H035,headline,up to 1964,before 1945,1942,roof_insulated_only,wall as built; roof insulated later
+H036,headline,1975-1991,1975-1991,1977,wall_insulated_only,wall insulated as built; roof as built
+H037,headline,up to 1964,before 1945,1927,both_insulated,wall insulated later; roof insulated later
+H038,headline,up to 1964,before 1945,1931,wall_insulated_only,wall insulated later; roof as built
+H039,headline,up to 1964,before 1945,1941,roof_insulated_only,wall as built; roof insulated later
+H040,headline,up to 1964,before 1945,1942,both_insulated,wall insulated later; roof insulated later
+H041,headline,up to 1964,before 1945,1939,roof_insulated_only,wall as built; roof insulated later
+H042,headline,1975-1991,1975-1991,1977,both_insulated,wall insulated as built; roof insulated later
+H043,headline,1965-1974,1965-1974,1965,both_insulated,wall insulated later; roof insulated later
+H044,headline,up to 1964,before 1945,1928,both_insulated,wall insulated later; roof insulated later
+H045,headline,1965-1974,1965-1974,1971,roof_insulated_only,wall as built; roof insulated later
+H046,headline,1975-1991,1975-1991,1987,both_insulated,wall insulated as built; roof insulated later
+H047,headline,up to 1964,1945-1964,1955,both_insulated,wall insulated later; roof insulated later
+H048,headline,1975-1991,1975-1991,1978,both_insulated,wall insulated as built; roof insulated later
+H049,headline,up to 1964,1945-1964,1946,both_insulated,wall insulated later; roof insulated later
+H050,headline,up to 1964,before 1945,1927,both_as_built,wall as built; roof as built
+H051,headline,1965-1974,1965-1974,1968,both_insulated,wall insulated later; roof insulated later
+H052,headline,up to 1964,before 1945,1935,wall_insulated_only,wall insulated later; roof as built
+H053,headline,up to 1964,before 1945,1930,both_as_built,wall as built; roof as built
+H054,headline,1965-1974,1965-1974,1970,both_insulated,wall insulated later; roof insulated later
+H055,headline,1965-1974,1965-1974,1968,both_insulated,wall insulated later; roof insulated later
+H056,headline,up to 1964,1945-1964,1953,roof_insulated_only,wall as built; roof insulated later
+H057,headline,1975-1991,1975-1991,1979,both_insulated,wall insulated as built; roof insulated later
+H058,headline,up to 1964,1945-1964,1962,wall_insulated_only,wall insulated later; roof as built
+H059,headline,up to 1964,before 1945,1934,both_insulated,wall insulated later; roof insulated later
+H060,headline,up to 1964,before 1945,1939,both_insulated,wall insulated later; roof insulated later
+H061,headline,up to 1964,1945-1964,1964,both_insulated,wall insulated later; roof insulated later
+H062,headline,up to 1964,before 1945,1940,wall_insulated_only,wall insulated later; roof as built
+H063,headline,1975-1991,1975-1991,1988,both_insulated,wall insulated as built; roof insulated later
+H064,headline,up to 1964,before 1945,1936,wall_insulated_only,wall insulated later; roof as built
+H065,headline,1965-1974,1965-1974,1972,both_insulated,wall insulated later; roof insulated later
+H066,headline,1965-1974,1965-1974,1972,both_insulated,wall insulated later; roof insulated later
+H067,headline,1965-1974,1965-1974,1967,wall_insulated_only,wall insulated later; roof as built
+H068,headline,1965-1974,1965-1974,1968,both_insulated,wall insulated later; roof insulated later
+H069,headline,1975-1991,1975-1991,1985,both_insulated,wall insulated as built; roof insulated later
+H070,headline,up to 1964,1945-1964,1949,both_insulated,wall insulated later; roof insulated later
+H071,headline,up to 1964,before 1945,1939,wall_insulated_only,wall insulated later; roof as built
+H072,headline,up to 1964,before 1945,1939,both_insulated,wall insulated later; roof insulated later
+H073,headline,up to 1964,before 1945,1921,both_insulated,wall insulated later; roof insulated later
+H074,headline,up to 1964,before 1945,1926,roof_insulated_only,wall as built; roof insulated later
+H075,headline,1965-1974,1965-1974,1965,wall_insulated_only,wall insulated later; roof as built
+H076,headline,1975-1991,1975-1991,1984,both_insulated,wall insulated as built; roof insulated later
+H077,headline,up to 1964,before 1945,1940,roof_insulated_only,wall as built; roof insulated later
+H078,headline,up to 1964,1945-1964,1951,roof_insulated_only,wall as built; roof insulated later
+H079,headline,up to 1964,before 1945,1938,roof_insulated_only,wall as built; roof insulated later
+H080,headline,up to 1964,1945-1964,1959,both_insulated,wall insulated later; roof insulated later
+H081,headline,1965-1974,1965-1974,1968,both_insulated,wall insulated later; roof insulated later
+H082,headline,1965-1974,1965-1974,1974,roof_insulated_only,wall as built; roof insulated later
+H083,headline,1975-1991,1975-1991,1986,both_insulated,wall insulated as built; roof insulated later
+H084,headline,1975-1991,1975-1991,1988,wall_insulated_only,wall insulated as built; roof as built
+H085,headline,up to 1964,before 1945,1923,both_insulated,wall insulated later; roof insulated later
+H086,headline,1965-1974,1965-1974,1965,both_insulated,wall insulated later; roof insulated later
+H087,headline,up to 1964,before 1945,1931,roof_insulated_only,wall as built; roof insulated later
+H088,headline,up to 1964,before 1945,1925,both_as_built,wall as built; roof as built
+H089,headline,up to 1964,before 1945,1942,wall_insulated_only,wall insulated later; roof as built
+H090,headline,1975-1991,1975-1991,1981,both_insulated,wall insulated as built; roof insulated later
+H091,headline,up to 1964,1945-1964,1960,both_insulated,wall insulated later; roof insulated later
+H092,headline,1975-1991,1975-1991,1991,both_insulated,wall insulated as built; roof insulated later
+H093,headline,up to 1964,before 1945,1925,roof_insulated_only,wall as built; roof insulated later
+H094,headline,up to 1964,before 1945,1921,both_insulated,wall insulated later; roof insulated later
+H095,headline,1975-1991,1975-1991,1982,both_insulated,wall insulated as built; roof insulated later
+H096,headline,up to 1964,before 1945,1939,roof_insulated_only,wall as built; roof insulated later
+H097,headline,up to 1964,1945-1964,1953,wall_insulated_only,wall insulated later; roof as built
+H098,headline,up to 1964,1945-1964,1949,both_insulated,wall insulated later; roof insulated later
+H099,headline,1975-1991,1975-1991,1978,both_insulated,wall insulated as built; roof insulated later
+H100,headline,1975-1991,1975-1991,1987,both_insulated,wall insulated as built; roof insulated later
+H101,headline,up to 1964,1945-1964,1956,roof_insulated_only,wall as built; roof insulated later
+H102,headline,up to 1964,before 1945,1933,both_insulated,wall insulated later; roof insulated later
+H103,headline,1975-1991,1975-1991,1989,both_insulated,wall insulated as built; roof insulated later
+H104,headline,up to 1964,1945-1964,1946,both_as_built,wall as built; roof as built
+H105,headline,up to 1964,before 1945,1920,both_insulated,wall insulated later; roof insulated later
+H106,headline,up to 1964,1945-1964,1947,both_insulated,wall insulated later; roof insulated later
+H107,headline,1975-1991,1975-1991,1987,both_insulated,wall insulated as built; roof insulated later
+H108,headline,up to 1964,before 1945,1927,wall_insulated_only,wall insulated later; roof as built
+X01,stress,,,,,
+X02,stress,,,,,
+X03,stress,,,,,
+X04,stress,,,,,
+X05,reference,,,,,
+X06,reference,,,,,
+X07,reference,,,,,

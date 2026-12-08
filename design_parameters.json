@@ -1,0 +1,331 @@
+{
+ "meta": {
+  "label": "REAL",
+  "script": "house generator (not published)",
+  "script_sha256": "2008745ddee75bffe498ba440b243167180f7e5b4d4d11fb8e2c5be9787e503c",
+  "design_file": "year-guess design table (Rc distribution per period; not published)",
+  "design_sha256": "9943aae114a4f5dfb729823b84d27218bd213bb97295a94b19e691d99f095dc1",
+  "seed": 2026120701,
+  "glazing_passed": [
+   2,
+   3,
+   4
+  ],
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "machine": "aarch64",
+  "started": "2026-12-07 19:14:09 CET",
+  "finished": "2026-12-07 19:14:09 CET"
+ },
+ "row_filter": {
+  "regime": "replace_insulation",
+  "dependence": "independent",
+  "block": "N",
+  "combination": "triangular x triangular"
+ },
+ "periods": [
+  "up to 1964",
+  "1965-1974",
+  "1975-1991"
+ ],
+ "design": [
+  {
+   "period": "up to 1964",
+   "houses": 418000.0,
+   "best_rule_scope_in_file": "wall and roof",
+   "blocks": [
+    {
+     "index": 1,
+     "label": "before 1945",
+     "weight": 0.672645675510717,
+     "wall": {
+      "nieman_block": "tot 1945",
+      "share_insulated": 0.58,
+      "uninsulated_rc": 0.19,
+      "lower": 0.19,
+      "mode": 1.017931034482758,
+      "upper": 3.5,
+      "status": "feasible"
+     },
+     "roof": {
+      "nieman_block": "tot 1945",
+      "share_insulated": 0.7,
+      "uninsulated_rc": 0.22,
+      "lower": 0.22,
+      "mode": 2.0828571428571427,
+      "upper": 3.5,
+      "status": "feasible"
+     }
+    },
+    {
+     "index": 2,
+     "label": "1945-1964",
+     "weight": 0.32735432448928303,
+     "wall": {
+      "nieman_block": "1945-1965",
+      "share_insulated": 0.58,
+      "uninsulated_rc": 0.33,
+      "lower": 0.33,
+      "mode": 0.33,
+      "upper": 4.312758620689656,
+      "status": "feasible"
+     },
+     "roof": {
+      "nieman_block": "1945-1965",
+      "share_insulated": 0.7,
+      "uninsulated_rc": 0.22,
+      "lower": 0.22,
+      "mode": 1.4971428571428573,
+      "upper": 4.0,
+      "status": "feasible"
+     }
+    }
+   ]
+  },
+  {
+   "period": "1965-1974",
+   "houses": 128500.0,
+   "best_rule_scope_in_file": "wall and roof",
+   "blocks": [
+    {
+     "index": 1,
+     "label": "1965-1974",
+     "weight": 1.0,
+     "wall": {
+      "nieman_block": "1945-1965",
+      "share_insulated": 0.73,
+      "uninsulated_rc": 0.33,
+      "lower": 0.33,
+      "mode": 0.33,
+      "upper": 3.4943835616438363,
+      "status": "feasible"
+     },
+     "roof": {
+      "nieman_block": "1945-1965",
+      "share_insulated": 0.76,
+      "uninsulated_rc": 0.22,
+      "lower": 0.22,
+      "mode": 1.0978947368421048,
+      "upper": 4.0,
+      "status": "feasible"
+     }
+    }
+   ]
+  },
+  {
+   "period": "1975-1991",
+   "houses": 201000.0,
+   "best_rule_scope_in_file": "roof only",
+   "blocks": [
+    {
+     "index": 1,
+     "label": "1975-1991",
+     "weight": 1.0,
+     "wall": {
+      "nieman_block": "1975-1995",
+      "share_insulated": 1.0,
+      "uninsulated_rc": null,
+      "lower": 1.03,
+      "mode": 1.46,
+      "upper": 2.58,
+      "status": "feasible"
+     },
+     "roof": {
+      "nieman_block": "1975-1995",
+      "share_insulated": 0.89,
+      "uninsulated_rc": 0.89,
+      "lower": 0.89,
+      "mode": 0.89,
+      "upper": 4.024831460674158,
+      "status": "feasible"
+     }
+    }
+   ]
+  }
+ ],
+ "n_headline": 108,
+ "period_counts": {
+  "up to 1964": 60,
+  "1965-1974": 19,
+  "1975-1991": 29
+ },
+ "block_class_counts": [
+  {
+   "period": "up to 1964",
+   "block": "before 1945",
+   "houses": 40,
+   "class_shares": [
+    0.12600000000000003,
+    0.17400000000000002,
+    0.294,
+    0.40599999999999997
+   ],
+   "classes": [
+    5,
+    7,
+    12,
+    16
+   ]
+  },
+  {
+   "period": "up to 1964",
+   "block": "1945-1964",
+   "houses": 20,
+   "class_shares": [
+    0.12600000000000003,
+    0.17400000000000002,
+    0.294,
+    0.40599999999999997
+   ],
+   "classes": [
+    3,
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "period": "1965-1974",
+   "block": "1965-1974",
+   "houses": 19,
+   "class_shares": [
+    0.0648,
+    0.1752,
+    0.20520000000000002,
+    0.5548
+   ],
+   "classes": [
+    1,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "period": "1975-1991",
+   "block": "1975-1991",
+   "houses": 29,
+   "class_shares": [
+    0.0,
+    0.10999999999999999,
+    0.0,
+    0.89
+   ],
+   "classes": [
+    0,
+    3,
+    0,
+    26
+   ]
+  }
+ ],
+ "classes": [
+  "both_as_built",
+  "wall_insulated_only",
+  "roof_insulated_only",
+  "both_insulated"
+ ],
+ "rules": {
+  "film": {
+   "wall": 0.17,
+   "roof": 0.14
+  },
+  "lowest_simulated_rc": {
+   "wall": 0.7,
+   "roof": 0.6
+  },
+  "stand_in_rc": {
+   "wall": [
+    0.7,
+    0.8
+   ],
+   "roof": [
+    0.6,
+    0.7
+   ]
+  },
+  "rc_max_redraw_above": 4.5,
+  "setpoint_C": [
+   18.4,
+   21.6
+  ],
+  "leakage_ach": 0.35,
+  "years": {
+   "before 1945": [
+    1920,
+    1944
+   ],
+   "1945-1964": [
+    1945,
+    1964
+   ],
+   "1965-1974": [
+    1965,
+    1974
+   ],
+   "1975-1991": [
+    1975,
+    1991
+   ]
+  },
+  "u_limit_wall_roof": [
+   0.6369426751592357,
+   0.4464285714285714
+  ],
+  "year_guess_primary": {
+   "up to 1964": "wall and roof",
+   "1965-1974": "wall and roof",
+   "1975-1991": "roof only"
+  },
+  "glazing": "equal chance among --glazing",
+  "ids": "permutation of the same stream after all draws",
+  "extras": [
+   [
+    "X01",
+    "stress",
+    0.35,
+    0.35
+   ],
+   [
+    "X02",
+    "stress",
+    0.35,
+    2.5
+   ],
+   [
+    "X03",
+    "stress",
+    0.43,
+    0.86
+   ],
+   [
+    "X04",
+    "stress",
+    1.6,
+    0.35
+   ],
+   [
+    "X05",
+    "reference",
+    0.85,
+    0.85
+   ],
+   [
+    "X06",
+    "reference",
+    1.3,
+    1.3
+   ],
+   [
+    "X07",
+    "reference",
+    2.0,
+    2.0
+   ]
+  ],
+  "extras_fixed": {
+   "setpoint_C": 20.0,
+   "glazing": "4 (HR++) if passed, else first passed"
+  }
+ }
+}
